@@ -3,10 +3,11 @@
   "locked": true,
   "created_at": "2026-11-28",
   "spent": false,
-  "measurement_note": "PRIMARY read = views from the five T1 countries (US, GB, CA, AU, DE) by day 7, pulled from the Analytics API. Baseline: the median November upload has 18 LIFETIME views from them. Secondary: engaged views and AVD% at matched age (1.5hr ~20%, 3hr ~17%).",
+  "measurement_note": "PRIMARY read = views from the five T1 countries (US, GB, CA, AU, DE) by day 7, pulled from the Analytics API. Baseline: the median November upload has 18 LIFETIME views from them. Secondary: engaged views and AVD% at matched age (1.5hr ~20%, 3hr ~17%). This ship also runs the notifications-off test: compare non-subscriber views with Friday's ship, not total views.",
   "ab_design": "THUMBNAIL-ONLY test, one fixed title. Arm A = evolved look (painted, no border, deep colour, large light text); Arm B = current parchment look, same scene. The week's variable is the look; the short-A vs long-B title rule is suspended for this week (user locked 2026-11-28).",
   "runtime_note": "90 min (user rule: 90 or 180 only).",
   "pending": [
+    "USER at upload: UNTICK 'Publish to subscriptions feed and notify subscribers' (notifications-off test)",
     "USER: generate the music to the music_direction spec",
     "USER: Arm A thumbnail DONE (evolved look, 'RESET'); still generate Arm B - current bordered look, same scene, text 'RESET'",
     "Launch Test & compare at publish: THUMBNAIL A vs THUMBNAIL B, one fixed title (no title test this week)",
@@ -79,5 +80,6 @@
   "thumbnail_style": "evolved_look_vs_current (teal)",
   "playlist_placement": "Healing & Anxiety Relief: directly after 'Sitar for Nervous System Healing'. Meditation: mid-list. Never next to 'Morning Energy Music'.",
   "routing_note": "End screen -> 'Sitar for Nervous System Healing' (same instrument, hero routing).",
-  "gate_overrides": "Documented 2026-11-28: 'nervous system' free since Nov 25 (20d after Nov 5). Title is a deliberate sibling of hero #4 'Sitar for Nervous System Healing' - user rule against top-10 look-alikes noted; wording and look differ (second-person lead, evolved thumbnail). Sitar x stress 1.5hr is FLOP on the 28d table only (lifetime caveat)."
+  "gate_overrides": "Documented 2026-11-28: 'nervous system' free since Nov 25 (20d after Nov 5). Title is a deliberate sibling of hero #4 'Sitar for Nervous System Healing' - user rule against top-10 look-alikes noted; wording and look differ (second-person lead, evolved thumbnail). Sitar x stress 1.5hr is FLOP on the 28d table only (lifetime caveat).",
+  "distribution_note": "NOTIFICATIONS OFF TEST (user 2026-11-29): publish with 'Publish to subscriptions feed and notify subscribers' UNTICKED. Pair = Friday's Sitar 1.5hr ship (setting left ON; differs in slot, 06:30 vs 19:00). Expect ~130 fewer views by design (Subscriptions feed ~120 + notifications ~12 per upload). Read at d7 on NON-SUBSCRIBER impressions/views and five-country T1 views, not total views."
 }

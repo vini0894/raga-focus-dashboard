@@ -35,7 +35,8 @@
       "hypothesis": "h_2026-11-30_western_register_t1_reach",
       "suno_prompt_rule": "Instrumental only, no vocals, no humming - gentle Indian classical sitar in Raga Khamaj, warm plucked tone with long meend glides, very light tabla, steady tanpura drone, 64 BPM, alpha 10 Hz binaural at -20 dB, unhurried and grounding, seamless loop.",
       "status": "LOCKED",
-      "brief": "v_2026-11-30_your_nervous_system_needs_this_sitar"
+      "brief": "v_2026-11-30_your_nervous_system_needs_this_sitar",
+      "notifications": "OFF (test)"
     },
     {
       "date": "2026-12-01",
@@ -121,7 +122,8 @@
     "routing": "Every ship's end screen + playlist slot points to a hero (NSH, Dopamine Reset, Sound Sleep, Start Your Morning Right).",
     "hero_protection": "No 'Morning Energy' words; nothing routed to or placed next to 'Morning Energy Music'. No edits to earning videos.",
     "not_doing": "No Krishna / Hindi framing, no Shorts, no 60-min runtime (that idea came from the Indian pool), no '(No Ads)' title claim.",
-    "thumbnails": "Arm A finals approved 2026-11-28: borderless miniature painting, one palette per day (Mon teal, Tue dawn blue, Wed violet, Thu indigo, Fri terracotta, Sat dark indigo), bold cream serif text, flowering branch in a top corner as the shared motif. Friday's words changed PUT IT DOWN -> EXHALE ('SET IT DOWN' already shipped). Thursday figure = woman (user preference). Orange palette tried and rejected by user."
+    "thumbnails": "Arm A finals approved 2026-11-28: borderless miniature painting, one palette per day (Mon teal, Tue dawn blue, Wed violet, Thu indigo, Fri terracotta, Sat dark indigo), bold cream serif text, flowering branch in a top corner as the shared motif. Friday's words changed PUT IT DOWN -> EXHALE ('SET IT DOWN' already shipped). Thursday figure = woman (user preference). Orange palette tried and rejected by user.",
+    "notifications_test": "Mon 30 Nov publishes with subscriptions feed + notifications OFF (user 2026-11-29); other ships ON unless the user adds more. Baseline funnel measured 2026-11-29: ~600-730 push notifications per upload -> 0.5-0.8% click -> 3-6 views; Subscriptions feed ~120 views; subscribers = 39% of a new upload's views."
   },
   "preflight_pending": [
     "claim_check on Tue + Sat Bansuri clips",
