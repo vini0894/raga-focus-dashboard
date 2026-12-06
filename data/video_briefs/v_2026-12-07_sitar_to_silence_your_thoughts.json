@@ -1,0 +1,81 @@
+{
+  "status": "APPROVED",
+  "locked": true,
+  "created_at": "2026-12-06",
+  "spent": false,
+  "measurement_note": "PRIMARY read at day 7 (2026-12-14): views from YouTube search and impressions, against this week's sitar ship 'Your Nervous System Needs This' (47 search views, 7.6K impressions at day 3). SECONDARY: views from the US (best new ship so far: 104) and from US, GB, CA, AU, DE together, via the Analytics API.",
+  "ab_design": "TITLE test, one fixed thumbnail. A = short, lead 'Sitar to Silence Your Thoughts'; B = long, lead 'Sitar for a Tired Brain' with 'Dopamine Reset' in the body. Both use the sentence shape shared by the channel's two sitar hits and by the top US results for 'sitar music': 'Sitar for/to <brain outcome> | Indian Classical Music for <state>'.",
+  "runtime_note": "90 min (user 2026-12-06: no 3-hour morning piece).",
+  "pending": [
+    "USER: generate the music to the music_direction spec",
+    "USER: generate the thumbnail (dark scene, one glowing focal point, text 'YOUR BRAIN NEEDS A RESET', small tag 'Sitar · Dopamine Reset')",
+    "Launch Test & compare at publish: TITLE A vs TITLE B, one fixed thumbnail",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description before publishing (VIDEO_ID placeholder)",
+    "Playlist slot per playlist_placement (directly after 'Sitar for Dopamine Reset')",
+    "Log both Test & compare arms to ab_raw_data.csv at publish",
+    "d7 read 2026-12-14: search views, impressions, US and five-country views"
+  ],
+  "id": "v_2026-12-07_sitar_to_silence_your_thoughts",
+  "planned_date": "2026-12-07",
+  "planned_slot": "06:30 IST AM · Mon",
+  "hypothesis_id": "h_2026-11-30_western_register_t1_reach",
+  "lane": "cognitive",
+  "daypart": "day",
+  "instrument": "Sitar",
+  "raga": "Bhimpalasi",
+  "title_variants": {
+    "A": "Sitar to Silence Your Thoughts | Indian Classical Music for a Calm Mind | 1.5 Hours",
+    "B": "Sitar for a Tired Brain 🌿 Indian Classical Music for Dopamine Reset, Deep Calm and Mental Rest | 1.5 Hours"
+  },
+  "title_note": "Locked by user 2026-12-06 ('ok can you lock this'). Basis: 'Sitar for Dopamine Reset' gets 38% of its views from YouTube search, led by 'sitar music', 'sitar music instrumental', 'classical music', 'sitar', 'indian classical music'; it ranks #2 in the US for 'sitar music' and the results around it share this sentence shape. 'Indian Classical' kept on purpose (the hit carries it and still draws its US, CA, AU, GB views). Both leads lead_prescreen FRESH 2026-12-06; VidIQ unscored. Avoided: 'quiet mind' (live 12 days ago), 'unclog your brain' (lost A/B #35), 'deep focus' (dead lane).",
+  "validated_keywords": [
+    "Lead 'Sitar to Silence Your Thoughts' - prescreened FRESH 2026-12-06, unscored",
+    "Lead 'Sitar for a Tired Brain' - prescreened FRESH 2026-12-06, unscored",
+    "'dopamine reset' = 68 (bank), used in title B body only"
+  ],
+  "thumbnail_text_main": "YOUR BRAIN NEEDS A RESET",
+  "thumbnail_text_variants": [
+    {
+      "label": "Fixed thumbnail",
+      "text": "YOUR BRAIN NEEDS A RESET",
+      "strategy": "Hook on the image, plain search title beside it. Second-person line in the same construction as 'Your Nervous System Needs This' (best US result of wk_2026-11-30). Small tag: 'Sitar · Dopamine Reset'. Not used on any shipped thumbnail."
+    }
+  ],
+  "thumbnail_prompt": "16:9 YouTube thumbnail, painted / illustrated, dark overall with ONE glowing focal point. A sitar resting upright in the foreground in near-silhouette, warm rim light on its neck and gourd, in front of a very large glowing full moon low over still water; deep indigo and black sky, amber and gold glow, a few drifting embers of light. No border, no parchment panel, no people's faces. Left third kept dark for text. Text, large cream serif, stacked: \"YOUR BRAIN NEEDS A RESET\" with \"RESET\" in warm amber. Small line beneath in plain white: \"Sitar · Dopamine Reset\".",
+  "playlists": [
+    "Meditation Music",
+    "Peaceful Music"
+  ],
+  "music_direction": "Same sound as 'Sitar for Dopamine Reset': calm sitar in Raga Bhimpalasi, slow meditative 45-55 BPM, gentle tanpura drone throughout, sparse tabla at low volume, soft reverb, warm analog tone, long sustained phrases, no abrupt changes. Steady enough to sit in the background for 25 minutes or more on a TV or at a desk. Sound from 0:00, no fade-in.",
+  "suno_prompt": "Calming Indian classical sitar instrumental, Raga Bhimpalasi, slow meditative tempo 45-55 BPM, gentle tanpura drone throughout, sparse tabla at low volume, soft reverb, introspective and deeply peaceful mood, dopamine reset, inner stillness, no vocals, no humming, no human voice, no chanting, purely instrumental, warm analog tone, smooth melodic phrases with long sustain, no abrupt changes, continuous flowing composition",
+  "experiment": "Does a new sitar ship written in the hit's own search grammar, with the hit's sound, placed directly behind the hit in its playlists, earn search views and impressions that the mood-led titles do not. d7 read 2026-12-14. Ledger entry not yet written.",
+  "production_spec": {
+    "duration_minutes": 90,
+    "format": "1.5hr",
+    "publish": "2026-12-07 06:30 IST",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "slot_note": "AM 06:30 IST (user called it a morning piece, 2026-12-06). Monday = hero-instrument day.",
+  "tags": [
+    "sitar music",
+    "sitar music instrumental",
+    "indian classical music",
+    "indian classical music instrumental",
+    "sitar instrumental",
+    "dopamine reset music",
+    "sitar meditation music",
+    "silence your thoughts",
+    "calm mind music",
+    "relaxing sitar music",
+    "raga music",
+    "raga focus"
+  ],
+  "description": "Sitar to Silence Your Thoughts | Indian Classical Music for a Calm Mind | 1.5 Hours\n\nToo many thoughts, all at once. Let the sitar take over for a while.\n\nNinety minutes of slow Indian classical sitar music with a soft tanpura drone and very light tabla: steady, warm and unhurried, made to quiet a busy mind, rest a tired brain and give you a gentle dopamine reset while you work, read or simply sit.\n\n▶ Keep going - the full Meditation Music playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199nvhUBCx5L9ROrDP44H4JzN\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for quieting your thoughts, mental rest, dopamine reset, calm background music for work.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Sitar, tanpura drone and light tabla\nRaga: Bhimpalasi\nStyle: Indian classical instrumental, meditative\nMood: Calm, warm, inward\nAtmosphere: A full moon, still water, a quiet room\nDuration: 1 hour 30 minutes\n\n⏱ CHAPTERS\n0:00 Arriving\n9:00 Slow breath\n18:00 Thoughts slow down\n27:00 Settling\n36:00 Deep exhale\n45:00 Quiet mind\n54:00 Held\n1:03:00 Clear head\n1:12:00 Resting\n1:21:00 Stillness\n\n⏱ BEST FOR\n• Quieting your thoughts\n• Resting a tired brain\n• Dopamine reset\n• Calm background music for work\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#SitarMusic #IndianClassicalMusic #DopamineReset #CalmMind #RelaxingMusic",
+  "title": "Sitar to Silence Your Thoughts | Indian Classical Music for a Calm Mind | 1.5 Hours",
+  "thumbnail_style": "dark_glowing_illustrated",
+  "playlist_placement": "Meditation Music and Peaceful Music: directly after 'Sitar for Dopamine Reset' (the hit leads both). Never next to 'Morning Energy Music'.",
+  "routing_note": "Playlists are the routing surface: the ledger measured end screens at about 101 views a month channel-wide. This ship's own end screen -> 'Sitar for Dopamine Reset'. Changing the hit's end screen is the user's call and is NOT assumed here.",
+  "gate_overrides": "Documented 2026-12-06 (user lock): track_record Sitar x cognitive x 1.5hr reads FLOP on 28d medians (n=4, lifetime caveat). 'dopamine reset' is USED (the hit; 2026-11-06 remake) - kept in title B body on purpose. packaging_clone FAIL: 3 days after 'You've Been Carrying Too Much | Slow Sitar' (2026-12-04, same instrument + format) - accepted for the Monday hero slot."
+}

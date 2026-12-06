@@ -1,0 +1,86 @@
+{
+  "status": "APPROVED",
+  "locked": true,
+  "created_at": "2026-12-05",
+  "spent": false,
+  "measurement_note": "PRIMARY read = average minutes watched per view at day 7, against the matched-age 3hr bar (~17% of 180 min = ~30 min). 40 min or more = signal. SECONDARY: views from US, GB, CA, AU, DE by day 7 (Analytics API), and the share of views arriving from YouTube search. One video is a single data point.",
+  "ab_design": "User locked 2026-12-05: title A (short, lead 'Awake at 3am?') vs title B (long, lead 'Sleep Music for Racing Thoughts'), and thumbnail arm A (dark photographic night scene, no text) vs arm B (current painted look). OPEN: one Test & compare cannot read both cleanly on ~7K impressions; user to choose which runs first.",
+  "runtime_note": "240 min. ONE-OFF exception approved by user 2026-12-05 ('may be we try 1 video with longer duration say 4hrs'). The 90 / 180 rule stands for every other ship.",
+  "pending": [
+    "USER: choose which test runs first - thumbnail (title A fixed) or title (one thumbnail fixed)",
+    "USER: confirm arm B thumbnail text (proposed: 'AWAKE AGAIN?')",
+    "USER: generate the music to the music_direction spec (fresh generation, user 2026-12-05)",
+    "USER: generate arm A (dark photographic) and arm B (current painted look) thumbnails",
+    "Run tools/claim_check.py on the Bansuri clips before render",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description before publishing (VIDEO_ID placeholder)",
+    "End screen + playlist slot per routing_note",
+    "Log both Test & compare arms to ab_raw_data.csv at publish",
+    "d7 read 2026-12-19: minutes per view, five-country views, search share"
+  ],
+  "id": "v_2026-12-12_awake_at_3am_bansuri_4hr",
+  "planned_date": "2026-12-12",
+  "planned_slot": "19:00 IST PM · Sat",
+  "hypothesis_id": "h_2026-11-30_western_register_t1_reach",
+  "lane": "sleep",
+  "daypart": "night",
+  "instrument": "Bansuri",
+  "raga": "Malkauns",
+  "title_variants": {
+    "A": "Awake at 3am? | Soft Flute | 4 Hours",
+    "B": "Sleep Music for Racing Thoughts 🌙 Soft Flute to Quiet Your Mind and Stay Asleep | 4 Hours"
+  },
+  "title_note": "Locked by user 2026-12-05 ('Lock Bansuri + titles'). Western register, no raga name, no 'Indian Classical'. Both leads lead_prescreen FRESH 2026-12-05; VidIQ unscored. Family note: 'Racing Thoughts' led an anxiety ship on 2026-08-12 (Veena) and was title B on 2026-11-23 (Sitar) - never used in the sleep lane. 'Awake at 3am' is the same concept as 'Fall Back Asleep' (2026-11-21), the best-clicking recent ship.",
+  "validated_keywords": [
+    "Lead 'Awake at 3am' - prescreened FRESH 2026-12-05, unscored",
+    "Lead 'Sleep Music for Racing Thoughts' - prescreened FRESH 2026-12-05, unscored"
+  ],
+  "thumbnail_text_main": "",
+  "thumbnail_text_variants": [
+    {
+      "label": "Arm A - dark photographic",
+      "text": "(no text)",
+      "strategy": "Category change: dark photographic night scene, no text, as the Western sleep channels use. Locked by user 2026-12-05."
+    },
+    {
+      "label": "Arm B - current painted look",
+      "text": "AWAKE AGAIN?",
+      "strategy": "Control: current Raga Focus bordered parchment miniature. Text PROPOSED, not yet confirmed by user. Not used on any shipped thumbnail."
+    }
+  ],
+  "thumbnail_prompt": "ARM A - DARK PHOTOGRAPHIC:\n16:9 YouTube thumbnail, realistic photograph, very dark overall. A bedroom at night seen from the bed: a window with deep blue moonlight, soft light falling across rumpled bedding, a bedside clock glowing faintly, no person's face visible. Near-black blues with one small warm point of light. Calm, still, quiet. NO TEXT, no logos, no border, no illustration or painting style.\n\nARM B - CURRENT LOOK (control): the usual Raga Focus Pichwai-Kangra miniature - ornate floral border, cream parchment text panel (right ~40%), dark indigo serif. A woman sitting up awake in bed at night, moon in the window, a bamboo flute on the bedside table, not played. Text in the panel: \"AWAKE AGAIN?\".",
+  "playlists": [
+    "Sleep Music"
+  ],
+  "music_direction": "Bansuri in Raga Malkauns (the raga behind 'Fall Back Asleep', the best-holding recent sleep ship): deep, low-register night flute, very slow phrases with long silences, soft breath tone, steady low tanpura drone, no percussion, 50-54 BPM. Delta 2 Hz binaural at -22 dB. Fresh generation. Build the 4hr from <= 4 long unique segments with crossfaded seams. Sound from 0:00, no fade-in.",
+  "suno_prompt": "Instrumental only, no vocals, no humming - very soft Indian bansuri bamboo flute in Raga Malkauns, deep low-register breathy tone, slow phrases with long silences, steady low tanpura drone, no percussion, 52 BPM, delta 2 Hz binaural at -22 dB, deep night sleep, seamless loop.",
+  "experiment": "One-off 4-hour runtime test inside h_2026-11-30_western_register_t1_reach: does a longer night video with a search-style title and a dark photographic thumbnail hold viewers longer and reach the five T1 countries. d7 read 2026-12-19.",
+  "production_spec": {
+    "duration_minutes": 240,
+    "format": "4hr",
+    "publish": "2026-12-12 19:00 IST",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "slot_note": "PM 19:00 IST (user 2026-12-05).",
+  "tags": [
+    "awake at 3am",
+    "sleep music for racing thoughts",
+    "music to fall back asleep",
+    "4 hour sleep music",
+    "soft flute music",
+    "sleep flute",
+    "deep sleep relaxation",
+    "calming night music",
+    "insomnia relief",
+    "bamboo flute music",
+    "quiet your mind",
+    "raga focus"
+  ],
+  "description": "Awake at 3am? | Soft Flute | 4 Hours\n\nIt is the middle of the night and your mind is wide awake. You don't have to solve anything now.\n\nFour hours of very soft flute music for sleep: slow, low, breathy phrases with long silences, made to quiet racing thoughts and carry you back to sleep - and long enough to stay with you until morning.\n\n▶ Keep going - the full Sleep Music playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199mx7da__pC4JseKqY856ABr\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for waking at 3am, falling back asleep, racing thoughts at night, sleeping through until morning.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Bansuri and tanpura drone\nRaga: Malkauns\nStyle: Indian instrumental, meditative\nMood: Deep, slow, still\nAtmosphere: A dark room, moonlight, a quiet house\nDuration: 4 hours\n\n⏱ CHAPTERS\n0:00 Arriving\n24:00 Slow breath\n48:00 Shoulders drop\n1:12:00 Settling\n1:36:00 Deep exhale\n2:00:00 Quiet mind\n2:24:00 Held\n2:48:00 Calm body\n3:12:00 Drifting\n3:36:00 Stillness\n\n⏱ BEST FOR\n• Waking at 3am\n• Falling back asleep\n• Racing thoughts at night\n• Sleeping through until morning\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#SleepMusic #FallBackAsleep #SleepFlute #RacingThoughts #DeepSleep",
+  "title": "Awake at 3am? | Soft Flute | 4 Hours",
+  "thumbnail_style": "dark_photographic_vs_current",
+  "playlist_placement": "Sleep Music: directly after 'Bansuri for Sound Sleep'.",
+  "routing_note": "End screen -> 'Bansuri for Sound Sleep' (same instrument, hero routing).",
+  "gate_overrides": "Documented 2026-12-05 (user): Bansuri x sleep 3hr 28d FLOP flag overridden (lifetime caveat; standing Sat Bansuri sleep slot). 240 min is a one-off outside the 90 / 180 rule; brief_gate has no 4hr format mapping. Raga Malkauns repeats 'Fall Back Asleep' (2026-11-21) on purpose. Run claim_check before render."
+}
