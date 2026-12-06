@@ -1,0 +1,123 @@
+{
+ "week_id": "wk_2026-12-07",
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-13",
+ "created": "2026-12-06",
+ "status": "LOCKED 2026-12-06 (user) - six ships Mon-Sat; Mon + Tue 06:30 IST, Wed-Sat 19:00 IST",
+ "notes": "Dec 5-6 analysis: 'Sitar for Dopamine Reset' gets 38% of its views from YouTube search, led by 'sitar music', 'sitar music instrumental', 'classical music', 'sitar' and 'indian classical music'; it holds 74% of the channel's search views and ranks #2 in the US for 'sitar music'. The top results around it share one sentence shape: '<Instrument> for/to <brain outcome> | Indian Classical Music for <state>'. US viewers watch on TV and desktop and stay about twice as long per view as viewers in India. Reference channels run 3-10 hour night videos, remake their own hits, and live on one to five videos each. The closest raga competitor shows the same fall in new-upload reach. July same-month check: 3-hour and 1.5-hour daytime ships had the same reach. Thumbnail test of wk_2026-11-30 (borderless palette vs bordered look) showed no clear winner.",
+ "hypothesis": {
+  "ids": [
+   "h_2026-11-30_western_register_t1_reach"
+  ],
+  "one_line": "A title in the hit's own search shape earns search views and impressions that mood-led titles do not; tested against a permission-style title on every weekday ship. Thumbnail style for Tue-Fri is still to be decided. Saturday tests one 4-hour sleep video with a dark photographic thumbnail.",
+  "baseline": "wk_2026-11-30 ships at day 3: about 50-80 search views and about 7K impressions each; best US views 104.",
+  "reads": {
+   "mon_d7": "2026-12-14",
+   "tue_d7": "2026-12-15",
+   "wed_d7": "2026-12-16",
+   "thu_d7": "2026-12-17",
+   "fri_d7": "2026-12-18",
+   "sat_d7": "2026-12-19",
+   "week": "2026-12-19"
+  }
+ },
+ "ships": [
+  {
+   "date": "2026-12-07",
+   "type": "search_shape_vs_permission",
+   "slot": "06:30",
+   "instrument": "Sitar",
+   "lane": "cognitive",
+   "runtime_min": 90,
+   "title_direction": "Sitar to Silence Your Thoughts | Indian Classical Music for a Calm Mind | 1.5 Hours  ||  B: Sitar for a Tired Brain 🌿 Indian Classical Music for Dopamine Reset, Deep Calm and Mental Rest | 1.5 Hours",
+   "thumb_text": "YOUR BRAIN NEEDS A RESET",
+   "hypothesis": "h_2026-11-30_western_register_t1_reach",
+   "suno_prompt_rule": "Calming Indian classical sitar instrumental, Raga Bhimpalasi, slow meditative tempo 45-55 BPM, gentle tanpura drone throughout, sparse tabla at low volume, soft reverb, introspective and deeply peaceful mood, dopamine reset, inner stillness, no vocals, no humming, no human voice, no chanting, purely instrumental, warm analog tone, smooth melodic phrases with long sustain, no abrupt changes, continuous flowing composition",
+   "status": "LOCKED",
+   "brief": "v_2026-12-07_sitar_to_silence_your_thoughts"
+  },
+  {
+   "date": "2026-12-08",
+   "type": "search_shape_vs_permission",
+   "slot": "06:30",
+   "instrument": "Bansuri",
+   "lane": "morning",
+   "runtime_min": 90,
+   "title_direction": "Gratitude Music | Soft Morning Flute | 1.5 Hours  ||  B: Flute for a Gentle Morning 🌿 Indian Classical Music to Start Your Day Calm and Clear | 1.5 Hours",
+   "thumb_text": "GRATEFUL TODAY (style pending)",
+   "hypothesis": "h_2026-11-30_western_register_t1_reach",
+   "suno_prompt_rule": "Instrumental only, no vocals, no humming - gentle Indian bansuri bamboo flute in Raga Bilawal, breath-driven tone with long sustained notes and natural breath pauses, steady tanpura drone, no percussion, 62 BPM, bright open thankful morning, seamless loop.",
+   "status": "LOCKED",
+   "brief": "v_2026-12-08_gratitude_music_bansuri"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "search_shape_vs_permission",
+   "slot": "19:00",
+   "instrument": "Sarangi",
+   "lane": "anxiety",
+   "runtime_min": 90,
+   "title_direction": "You Are Safe Now | Slow Sarangi | 1.5 Hours  ||  B: Sarangi to Feel Safe Again 🌿 Indian Classical Music for an Anxious Heart and Deep Calm | 1.5 Hours",
+   "thumb_text": "YOU ARE SAFE (style pending)",
+   "hypothesis": "h_2026-11-30_western_register_t1_reach",
+   "suno_prompt_rule": "Instrumental only, no vocals, no humming - gentle Indian sarangi in Raga Bageshri, expressive bowed tone like a human voice with slow emotional phrases, steady tanpura drone, no percussion, 58 BPM, theta 6 Hz binaural at -20 dB, tender and reassuring late evening, seamless loop.",
+   "status": "LOCKED",
+   "brief": "v_2026-12-09_you_are_safe_now_sarangi"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "search_shape_vs_permission",
+   "slot": "19:00",
+   "instrument": "Santoor",
+   "lane": "anxiety",
+   "runtime_min": 90,
+   "title_direction": "Nothing to Fix Today | Gentle Santoor | 1.5 Hours  ||  B: Santoor for an Anxious Mind 🌿 Indian Classical Music to Slow Down, Breathe and Feel Steady | 1.5 Hours",
+   "thumb_text": "UNCLENCH (style pending)",
+   "hypothesis": "h_2026-11-30_western_register_t1_reach",
+   "suno_prompt_rule": "Instrumental only, no vocals, no humming - gentle Indian classical santoor in Raga Yaman, soft hammered-dulcimer attack with warm resonant sustain and flowing unhurried phrases, steady tanpura drone, no percussion, 64 BPM, theta 6 Hz binaural at -20 dB, open and steadying evening calm, seamless loop.",
+   "status": "LOCKED",
+   "brief": "v_2026-12-10_nothing_to_fix_today_santoor"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "search_shape_vs_permission",
+   "slot": "19:00",
+   "instrument": "Surbahar",
+   "lane": "anxiety",
+   "runtime_min": 90,
+   "title_direction": "You Did Enough Today | Slow Surbahar | 1.5 Hours  ||  B: Surbahar for a Heavy Mind 🌿 Deep Indian Classical Music to Let Go and Feel Lighter | 1.5 Hours",
+   "thumb_text": "FEEL LIGHTER (style pending)",
+   "hypothesis": "h_2026-11-30_western_register_t1_reach",
+   "suno_prompt_rule": "Instrumental only, no vocals, no humming - very slow Indian surbahar bass sitar in Raga Darbari Kanada, deep resonant string tones with long meend slides and long pauses, steady low tanpura drone, no percussion, 54 BPM, theta 6 Hz binaural at -20 dB, heavy weight slowly lifting, seamless loop.",
+   "status": "LOCKED",
+   "brief": "v_2026-12-11_you_did_enough_today_surbahar"
+  },
+  {
+   "date": "2026-12-12",
+   "type": "search_shape_vs_permission",
+   "slot": "19:00",
+   "instrument": "Bansuri",
+   "lane": "sleep",
+   "runtime_min": 240,
+   "title_direction": "Awake at 3am? | Soft Flute | 4 Hours  ||  B: Sleep Music for Racing Thoughts 🌙 Soft Flute to Quiet Your Mind and Stay Asleep | 4 Hours",
+   "thumb_text": "Arm A dark photographic, no text  vs  Arm B current painted look",
+   "hypothesis": "h_2026-11-30_western_register_t1_reach",
+   "suno_prompt_rule": "Instrumental only, no vocals, no humming - very soft Indian bansuri bamboo flute in Raga Malkauns, deep low-register breathy tone, slow phrases with long silences, steady low tanpura drone, no percussion, 52 BPM, delta 2 Hz binaural at -22 dB, deep night sleep, seamless loop.",
+   "status": "LOCKED",
+   "brief": "v_2026-12-12_awake_at_3am_bansuri_4hr"
+  }
+ ],
+ "week_level_decisions": [
+  "Monday sitar ship is 90 min, not 3 hours (user 2026-12-06).",
+  "Saturday 4-hour runtime is a one-off (user 2026-12-05); the 90 / 180 rule stands otherwise.",
+  "Tuesday uses the user's 'Gratitude Music' lead in the title (affirmations-on-thumbnails-only rule set aside for this ship).",
+  "Three anxiety-lane ships Wed-Fri accepted: the gate passes no tested option in another lane.",
+  "No edits to working videos; routing is by playlist placement."
+ ],
+ "preflight_pending": [
+  "Tue-Fri thumbnail STYLE not decided (titles logged first, user 2026-12-06); Monday currently carries the dark glowing style.",
+  "Saturday: choose which test runs first (titles or thumbnails) and confirm arm B text ('AWAKE AGAIN?' proposed).",
+  "Hypothesis ledger entries for this week's tests are not yet written.",
+  "VidIQ scores absent for all new leads."
+ ]
+}

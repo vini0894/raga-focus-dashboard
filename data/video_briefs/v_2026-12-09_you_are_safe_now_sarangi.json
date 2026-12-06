@@ -1,0 +1,80 @@
+{
+  "status": "APPROVED",
+  "locked": true,
+  "created_at": "2026-12-06",
+  "spent": false,
+  "measurement_note": "Day-7 read (2026-12-16): which title family wins the test, plus search views, impressions and views from the US and from US, GB, CA, AU, DE together (Analytics API). Compare with wk_2026-11-30 ships at the same age.",
+  "ab_design": "TITLE test, one fixed thumbnail. A = short permission / affirmation lead; B = long title in the hit's search shape ('<Instrument> for/to <outcome> | Indian Classical Music ...'). Different lead keywords in each arm.",
+  "runtime_note": "90 min.",
+  "pending": [
+    "USER: generate the music to the music_direction spec",
+    "USER: decide the thumbnail style (usual bordered look or dark glowing), then generate it with the text 'YOU ARE SAFE'",
+    "Launch Test & compare at publish: TITLE A vs TITLE B, one fixed thumbnail",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description before publishing (VIDEO_ID placeholder)",
+    "End screen + playlist slot per routing_note",
+    "Log both Test & compare arms to ab_raw_data.csv at publish",
+    "d7 read 2026-12-16: test result, search views, impressions, US and five-country views"
+  ],
+  "id": "v_2026-12-09_you_are_safe_now_sarangi",
+  "planned_date": "2026-12-09",
+  "planned_slot": "19:00 IST PM · Wed",
+  "hypothesis_id": "h_2026-11-30_western_register_t1_reach",
+  "lane": "anxiety",
+  "daypart": "evening",
+  "instrument": "Sarangi",
+  "raga": "Bageshri",
+  "title_variants": {
+    "A": "You Are Safe Now | Slow Sarangi | 1.5 Hours",
+    "B": "Sarangi to Feel Safe Again 🌿 Indian Classical Music for an Anxious Heart and Deep Calm | 1.5 Hours"
+  },
+  "title_note": "Locked by user 2026-12-06. Both leads lead_prescreen FRESH 2026-12-06; VidIQ unscored.",
+  "validated_keywords": [
+    "Lead A - prescreened 2026-12-06, unscored",
+    "Lead B - prescreened 2026-12-06, unscored"
+  ],
+  "thumbnail_text_main": "YOU ARE SAFE",
+  "thumbnail_text_variants": [
+    {
+      "label": "Thumbnail - style pending",
+      "text": "YOU ARE SAFE",
+      "strategy": "Text locked by user 2026-12-06 and unused on any earlier thumbnail or test. STYLE NOT DECIDED: usual bordered look or the dark glowing look (untested). wk_2026-11-30 tests: bordered look ahead on the three oldest tests, tie on one, borderless ahead on the two youngest."
+    }
+  ],
+  "thumbnail_prompt": "STYLE PENDING (user to decide). Draft for the dark glowing option only: 16:9 YouTube thumbnail, painted / illustrated, dark overall with ONE glowing focal point: a dark room with one warm lamp glowing on a low table, a sarangi resting beside it in near-silhouette, deep brown and indigo shadows. No border, no parchment panel, no people's faces. Left third kept dark for text. Text, large cream serif: \"YOU ARE SAFE\".",
+  "playlists": [
+    "Healing & Anxiety Relief",
+    "Meditation"
+  ],
+  "music_direction": "Sarangi in Raga Bageshri: late-evening, introspective, tender; unhurried voice-like bowed phrases with long sustains, tanpura drone, no percussion, 56-60 BPM. Theta 6 Hz binaural at -20 dB. Sound from 0:00.",
+  "suno_prompt": "Instrumental only, no vocals, no humming - gentle Indian sarangi in Raga Bageshri, expressive bowed tone like a human voice with slow emotional phrases, steady tanpura drone, no percussion, 58 BPM, theta 6 Hz binaural at -20 dB, tender and reassuring late evening, seamless loop.",
+  "experiment": "wk_2026-12-07: permission-style title (A) against the hit's search-shape title (B) on the same video, with the dark glowing thumbnail style held fixed. Ledger entry not yet written.",
+  "production_spec": {
+    "duration_minutes": 90,
+    "format": "1.5hr",
+    "publish": "2026-12-09 19:00 IST",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "slot_note": "19:00 IST. Week split (user 2026-12-06): Mon + Tue morning, Wed-Sat evening.",
+  "tags": [
+    "anxiety relief music",
+    "calming music for anxiety",
+    "music to feel safe",
+    "sarangi music",
+    "indian classical music",
+    "relaxing music",
+    "deep calm music",
+    "nervous system calm",
+    "healing music",
+    "peaceful instrumental music",
+    "meditation music",
+    "raga focus"
+  ],
+  "description": "You Are Safe Now | Slow Sarangi | 1.5 Hours\n\nNothing is chasing you now. You are safe here.\n\nNinety minutes of slow, voice-like sarangi over a steady tanpura drone: tender and unhurried, made to settle an anxious heart and bring your body back to calm.\n\n▶ Keep going - the full Healing & Anxiety Relief playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199k-_9PNqaU2-Z_KhRN_X1hF\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for anxiety and a racing heart, feeling unsafe or on edge, slowing your breath, a quiet evening.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Sarangi and tanpura drone\nRaga: Bageshri\nStyle: Indian classical instrumental, meditative\nMood: Tender, reassuring, warm\nAtmosphere: One lamp, a quiet room, a long breath out\nDuration: 1 hour 30 minutes\n\n⏱ CHAPTERS\n0:00 Arriving\n9:00 Slow breath\n18:00 Shoulders drop\n27:00 Settling\n36:00 Deep exhale\n45:00 Quiet mind\n54:00 Held\n1:03:00 Calm body\n1:12:00 Resting\n1:21:00 Stillness\n\n⏱ BEST FOR\n• Anxiety and a racing heart\n• Feeling unsafe or on edge\n• Slowing your breath\n• A quiet evening\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#AnxietyRelief #CalmingMusic #Sarangi #IndianClassicalMusic #RelaxingMusic",
+  "title": "You Are Safe Now | Slow Sarangi | 1.5 Hours",
+  "thumbnail_style": "PENDING - style to be decided after titles are logged (user 2026-12-06)",
+  "playlist_placement": "Healing & Anxiety Relief: upper half, after 'Sitar for Nervous System Healing'. Meditation: mid-list. Never next to 'Morning Energy Music'.",
+  "routing_note": "End screen -> 'Sitar for Nervous System Healing' (hero routing).",
+  "gate_overrides": "Documented 2026-12-06 (user lock): Sarangi x anxiety is THIN (n=1, 555 views); soft clone flag vs 'Calm Your Overthinking | Sarangi' (2026-11-26, different lane)."
+}

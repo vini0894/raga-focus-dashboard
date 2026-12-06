@@ -1,0 +1,80 @@
+{
+  "status": "APPROVED",
+  "locked": true,
+  "created_at": "2026-12-06",
+  "spent": false,
+  "measurement_note": "Day-7 read (2026-12-18): which title family wins the test, plus search views, impressions and views from the US and from US, GB, CA, AU, DE together (Analytics API). Compare with wk_2026-11-30 ships at the same age.",
+  "ab_design": "TITLE test, one fixed thumbnail. A = short permission / affirmation lead; B = long title in the hit's search shape ('<Instrument> for/to <outcome> | Indian Classical Music ...'). Different lead keywords in each arm.",
+  "runtime_note": "90 min.",
+  "pending": [
+    "USER: generate the music to the music_direction spec",
+    "USER: decide the thumbnail style (usual bordered look or dark glowing), then generate it with the text 'FEEL LIGHTER'",
+    "Launch Test & compare at publish: TITLE A vs TITLE B, one fixed thumbnail",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description before publishing (VIDEO_ID placeholder)",
+    "End screen + playlist slot per routing_note",
+    "Log both Test & compare arms to ab_raw_data.csv at publish",
+    "d7 read 2026-12-18: test result, search views, impressions, US and five-country views"
+  ],
+  "id": "v_2026-12-11_you_did_enough_today_surbahar",
+  "planned_date": "2026-12-11",
+  "planned_slot": "19:00 IST PM · Fri",
+  "hypothesis_id": "h_2026-11-30_western_register_t1_reach",
+  "lane": "anxiety",
+  "daypart": "evening",
+  "instrument": "Surbahar",
+  "raga": "Darbari Kanada",
+  "title_variants": {
+    "A": "You Did Enough Today | Slow Surbahar | 1.5 Hours",
+    "B": "Surbahar for a Heavy Mind 🌿 Deep Indian Classical Music to Let Go and Feel Lighter | 1.5 Hours"
+  },
+  "title_note": "Locked by user 2026-12-06. Both leads lead_prescreen FRESH 2026-12-06; VidIQ unscored. 'Surbahar to end the day' was dropped: it belongs to the wind-down family, which is dead on this channel.",
+  "validated_keywords": [
+    "Lead A - prescreened 2026-12-06, unscored",
+    "Lead B - prescreened 2026-12-06, unscored"
+  ],
+  "thumbnail_text_main": "FEEL LIGHTER",
+  "thumbnail_text_variants": [
+    {
+      "label": "Thumbnail - style pending",
+      "text": "FEEL LIGHTER",
+      "strategy": "Text locked by user 2026-12-06 and unused on any earlier thumbnail or test. STYLE NOT DECIDED: usual bordered look or the dark glowing look (untested). wk_2026-11-30 tests: bordered look ahead on the three oldest tests, tie on one, borderless ahead on the two youngest."
+    }
+  ],
+  "thumbnail_prompt": "STYLE PENDING (user to decide). Draft for the dark glowing option only: 16:9 YouTube thumbnail, painted / illustrated, dark overall with ONE glowing focal point: a night sky with a very large low glowing moon, a surbahar standing in near-silhouette before it, deep indigo and black with amber light. No border, no parchment panel, no people's faces. Left third kept dark for text. Text, large cream serif: \"FEEL LIGHTER\".",
+  "playlists": [
+    "Healing & Anxiety Relief",
+    "Meditation"
+  ],
+  "music_direction": "Surbahar (bass sitar) in Raga Darbari Kanada: deep, grave, slowly releasing; very slow alap, deep meend slides with long pauses, low tanpura drone, no percussion, 52-56 BPM. Theta 6 Hz binaural at -20 dB. Sound from 0:00.",
+  "suno_prompt": "Instrumental only, no vocals, no humming - very slow Indian surbahar bass sitar in Raga Darbari Kanada, deep resonant string tones with long meend slides and long pauses, steady low tanpura drone, no percussion, 54 BPM, theta 6 Hz binaural at -20 dB, heavy weight slowly lifting, seamless loop.",
+  "experiment": "wk_2026-12-07: permission-style title (A) against the hit's search-shape title (B) on the same video, with the dark glowing thumbnail style held fixed. Ledger entry not yet written.",
+  "production_spec": {
+    "duration_minutes": 90,
+    "format": "1.5hr",
+    "publish": "2026-12-11 19:00 IST",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "slot_note": "19:00 IST. Week split (user 2026-12-06): Mon + Tue morning, Wed-Sat evening.",
+  "tags": [
+    "music for a heavy mind",
+    "anxiety relief music",
+    "surbahar music",
+    "indian classical music",
+    "deep relaxation music",
+    "let go music",
+    "calming music",
+    "stress relief music",
+    "evening relaxation music",
+    "healing music",
+    "bass sitar",
+    "raga focus"
+  ],
+  "description": "You Did Enough Today | Slow Surbahar | 1.5 Hours\n\nYou did enough today. The rest can wait.\n\nNinety minutes of very slow, deep surbahar over a low tanpura drone: grave at first, then slowly lighter, made to help a heavy mind let go.\n\n▶ Keep going - the full Healing & Anxiety Relief playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199k-_9PNqaU2-Z_KhRN_X1hF\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for a heavy, tired mind, letting go after a hard day, anxiety that sits in the body, a quiet evening.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Surbahar and tanpura drone\nRaga: Darbari Kanada\nStyle: Indian classical instrumental, meditative\nMood: Deep, grave, slowly lighter\nAtmosphere: A low moon, a dark sky, weight lifting\nDuration: 1 hour 30 minutes\n\n⏱ CHAPTERS\n0:00 Arriving\n9:00 Slow breath\n18:00 Shoulders drop\n27:00 Settling\n36:00 Deep exhale\n45:00 Quiet mind\n54:00 Held\n1:03:00 Calm body\n1:12:00 Resting\n1:21:00 Stillness\n\n⏱ BEST FOR\n• A heavy, tired mind\n• Letting go after a hard day\n• Anxiety that sits in the body\n• A quiet evening\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#AnxietyRelief #Surbahar #DeepRelaxation #IndianClassicalMusic #CalmingMusic",
+  "title": "You Did Enough Today | Slow Surbahar | 1.5 Hours",
+  "thumbnail_style": "PENDING - style to be decided after titles are logged (user 2026-12-06)",
+  "playlist_placement": "Healing & Anxiety Relief: mid-list, not adjacent to Wednesday's or Thursday's ship. Meditation: mid-list. Never next to 'Morning Energy Music'.",
+  "routing_note": "End screen -> 'Sitar for Nervous System Healing' (hero routing).",
+  "gate_overrides": "Documented 2026-12-06 (user lock): Surbahar x anxiety x 1.5hr is UNTESTED (n=0); soft clone flag vs 'Night Anxiety Relief | Surbahar' (2026-11-27). Third consecutive anxiety-lane ship accepted (no tested option passes in another lane)."
+}
