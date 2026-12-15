@@ -1,0 +1,80 @@
+{
+  "status": "APPROVED",
+  "locked": true,
+  "created_at": "2026-12-15",
+  "spent": false,
+  "measurement_note": "Day-7 read (2026-12-26): views in 3 and 7 days against the last four Saturday 3-hour flute ships (542 / 581 / 593 / 958 in 3 days), watch-minutes, AVD% at matched age (3hr ~17%), views after day 6, title test result, and views from US, GB, CA, AU, DE.",
+  "ab_design": "TITLE test, one fixed thumbnail. A = short permission lead ('Close Your Eyes Now'); B = long title on a different lead ('Sleep Music for Overthinkers').",
+  "runtime_note": "180 min.",
+  "pending": [
+    "USER: generate the music to the music_direction spec",
+    "USER: generate the thumbnail with the text \"SLEEP PEACEFULLY\" (image style not specified at lock - see thumbnail_style)",
+    "Run tools/claim_check.py on the Bansuri clips before render",
+    "Launch Test & compare at publish: TITLE A vs TITLE B, one fixed thumbnail",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description before publishing (VIDEO_ID placeholder)",
+    "End screen + playlist slot per routing_note",
+    "Log both Test & compare arms to ab_raw_data.csv at publish",
+    "d7 read 2026-12-26"
+  ],
+  "id": "v_2026-12-19_close_your_eyes_now_bansuri_3hr",
+  "planned_date": "2026-12-19",
+  "planned_slot": "19:00 IST PM · Sat",
+  "hypothesis_id": "",
+  "lane": "sleep",
+  "daypart": "night",
+  "instrument": "Bansuri",
+  "raga": "Darbari",
+  "title_variants": {
+    "A": "Close Your Eyes Now | Soft Flute | 3 Hours",
+    "B": "Sleep Music for Overthinkers 🌙 Soft Flute to Quiet Your Thoughts and Sleep All Night | 3 Hours"
+  },
+  "title_note": "Locked by user 2026-12-15. Both leads lead_prescreen FRESH 2026-12-12 and again 2026-12-15; VidIQ unscored.",
+  "validated_keywords": [
+    "Lead A 'Close Your Eyes Now' - prescreened 2026-12-15, unscored",
+    "Lead B 'Sleep Music for Overthinkers' - prescreened 2026-12-15, unscored"
+  ],
+  "thumbnail_text_main": "SLEEP PEACEFULLY",
+  "thumbnail_text_variants": [
+    {
+      "label": "Single thumbnail",
+      "text": "SLEEP PEACEFULLY",
+      "strategy": "Text given and locked by user 2026-12-15; prescreen FRESH, unused on any earlier thumbnail or test."
+    }
+  ],
+  "thumbnail_prompt": "Draft (image not locked by user - text only): 16:9 YouTube thumbnail in the usual Raga Focus painted miniature look, deep blue night palette. A single person asleep in bed, face relaxed, moonlight through a window, a bamboo flute on the bedside table, not played. Text: \"SLEEP PEACEFULLY\".",
+  "playlists": [
+    "Sleep Music"
+  ],
+  "music_direction": "Bansuri in Raga Darbari: deep, grave, slow night feel; very slow low-register phrases with long silences, low tanpura drone, no percussion, 50-54 BPM. Delta 2 Hz binaural at -22 dB. Build the 3hr from <= 3 long unique segments with crossfaded seams. Sound from 0:00, no fade-in.",
+  "suno_prompt": "Instrumental only, no vocals, no humming - very soft Indian bansuri bamboo flute in Raga Darbari, deep low-register breathy tone with long sustained notes and long silences, steady low tanpura drone, no percussion, 52 BPM, delta 2 Hz binaural at -22 dB, thoughts going quiet into deep sleep, seamless loop.",
+  "experiment": "wk_2026-12-14: no new hypothesis; standing Saturday flute sleep slot.",
+  "production_spec": {
+    "duration_minutes": 180,
+    "format": "3hr",
+    "publish": "2026-12-19 19:00 IST",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "slot_note": "19:00 IST. Week (user 2026-12-15): Mon morning, Tue evening, Wed skipped, Thu + Sat evening, Fri skipped.",
+  "tags": [
+    "sleep music for overthinkers",
+    "music to fall asleep",
+    "deep sleep relaxation",
+    "soft flute music",
+    "sleep flute",
+    "bedtime music",
+    "calming night music",
+    "relaxing sleep instrumental",
+    "insomnia relief",
+    "bamboo flute music",
+    "peaceful night music",
+    "raga focus"
+  ],
+  "title": "Close Your Eyes Now | Soft Flute | 3 Hours",
+  "thumbnail_style": "NOT SPECIFIED at lock (user locked text only, 2026-12-15). Draft assumes the usual painted look, showing the sleeper.",
+  "playlist_placement": "Sleep Music: directly after 'Bansuri for Sound Sleep'.",
+  "routing_note": "End screen -> 'Bansuri for Sound Sleep' (same instrument, hero routing).",
+  "gate_overrides": "Documented 2026-12-15 (user lock): structural repeat of the Saturday Bansuri sleep 3hr slot (standing slot). Bansuri x sleep x 3hr trips the 28-day FLOP flag (median 901 views); overridden on matched-age evidence - best 3-day launches of any group since Oct 19, 13-45K watch-minutes per ship, and the only uploads still gaining views after day 6. Run claim_check before render. brief_check 2026-12-15: 'soft flute' descriptor reused (standing Saturday descriptor, accepted); thumbnail text 'SLEEP PEACEFULLY' is reported by brief_check as already used on the channel (exact video not pinned down) - user's own text, flagged to user.",
+  "description": "Close Your Eyes Now | Soft Flute | 3 Hours\n\nThe day is finished and nothing more is being asked of you. Close your eyes now.\n\nThree hours of very soft flute music for deep sleep: slow, breathy phrases with long silences, made to quiet a busy mind and fade into the background as you fall asleep.\n\n▶ Keep going - the full Sleep Music playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199mx7da__pC4JseKqY856ABr\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for overthinking at bedtime, falling asleep, sleeping through the night, deep rest.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Bansuri and tanpura drone\nRaga: Darbari\nStyle: Indian instrumental, meditative\nMood: Soft, deep, weightless\nAtmosphere: Moonlight, a quiet room, slow breathing\nDuration: 3 hours\n\n⏱ CHAPTERS\n0:00 Arriving\n18:00 Slow breath\n36:00 Shoulders drop\n54:00 Settling\n1:12:00 Deep exhale\n1:30:00 Quiet mind\n1:48:00 Held\n2:06:00 Calm body\n2:24:00 Drifting\n2:42:00 Stillness\n\n⏱ BEST FOR\n• Overthinking at bedtime\n• Falling asleep\n• Sleeping through the night\n• Deep rest\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#DeepSleep #SleepFlute #BedtimeMusic #FallAsleep #RelaxingMusic"
+}

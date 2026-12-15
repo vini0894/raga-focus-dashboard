@@ -1,0 +1,73 @@
+{
+ "week_id": "wk_2026-12-14",
+ "week_start": "2026-12-14",
+ "week_end": "2026-12-20",
+ "created": "2026-12-15",
+ "status": "LOCKED 2026-12-15 (user) - Thu + Sat only; Mon and Tue shipped by the user outside this file; Wed and Fri skipped",
+ "notes": "Dec 15 read of 41 uploads since Oct 19 (Analytics API): 3-hour flute sleep uploads have the best 3-day launches (542/581/593/958), 2-7 times the watch-minutes of a 1.5-hour upload and are the only uploads still gaining views after day 6. Every 1.5-hour upload lands at 300-700 views in 3 days whatever the instrument. Since Nov 16 neither title style (permission 438 vs plain 456) nor slot (morning 458 vs evening 446) changed the launch. Thursday/Friday uploads opened at a median near 685 in four-upload weeks and near 462 in six-upload weeks.",
+ "hypothesis": {
+  "ids": [],
+  "one_line": "No new experiment this week. Secondary read: Thursday carries no instrument in the title.",
+  "reads": {
+   "thu_d7": "2026-12-24",
+   "sat_d7": "2026-12-26"
+  }
+ },
+ "ships": [
+  {
+   "date": "2026-12-14",
+   "type": "shipped_by_user",
+   "slot": "06:45",
+   "instrument": "Sitar",
+   "lane": "morning",
+   "runtime_min": 90,
+   "title_direction": "Monday Morning Raga | Calm Sitar Music to Start the Week Focused | 1.5 Hours (live title as read from the API on 2026-12-15)",
+   "status": "SHIPPED"
+  },
+  {
+   "date": "2026-12-15",
+   "type": "shipped_by_user",
+   "slot": "19:00",
+   "status": "USER SHIP - details not on file (not yet public when read on 2026-12-15)"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "standard",
+   "slot": "19:00",
+   "instrument": "Tanpura",
+   "lane": "anxiety",
+   "runtime_min": 90,
+   "title_direction": "Breathe Easier | 1.5 Hours  ||  B: Music for Panic and Worry 🌿 Deep Indian Drone to Slow Your Breath and Feel Calm Again | 1.5 Hours",
+   "thumb_text": "CAN'T CALM DOWN?",
+   "hypothesis": "",
+   "suno_prompt_rule": "Instrumental only, no vocals, no humming - deep continuous Indian tanpura drone in Raga Bageshri, four-string resonance with long overlapping shimmering sustain and gentle slow harmonic swells, occasional faint sustained note above the drone, no melody line, no percussion, 54 BPM, theta 6 Hz binaural at -20 dB, a tight chest slowly loosening, tender late evening, seamless loop.",
+   "status": "LOCKED",
+   "brief": "v_2026-12-17_breathe_easier_tanpura"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "standard",
+   "slot": "19:00",
+   "instrument": "Bansuri",
+   "lane": "sleep",
+   "runtime_min": 180,
+   "title_direction": "Close Your Eyes Now | Soft Flute | 3 Hours  ||  B: Sleep Music for Overthinkers 🌙 Soft Flute to Quiet Your Thoughts and Sleep All Night | 3 Hours",
+   "thumb_text": "SLEEP PEACEFULLY",
+   "hypothesis": "",
+   "suno_prompt_rule": "Instrumental only, no vocals, no humming - very soft Indian bansuri bamboo flute in Raga Darbari, deep low-register breathy tone with long sustained notes and long silences, steady low tanpura drone, no percussion, 52 BPM, delta 2 Hz binaural at -22 dB, thoughts going quiet into deep sleep, seamless loop.",
+   "status": "LOCKED",
+   "brief": "v_2026-12-19_close_your_eyes_now_bansuri_3hr"
+  }
+ ],
+ "week_level_decisions": [
+  "Four uploads this week: Mon, Tue, Thu, Sat (user 2026-12-15).",
+  "Thursday title carries no instrument name (user 2026-12-15).",
+  "One fixed thumbnail per video; thumbnail text given by user. Image style not specified.",
+  "No edits to working videos; routing is by playlist placement."
+ ],
+ "preflight_pending": [
+  "Thumbnail image style for Thu and Sat not specified (text only locked).",
+  "VidIQ scores absent for all four leads.",
+  "Check Tuesday's live title does not overlap Thursday's or Saturday's leads."
+ ]
+}

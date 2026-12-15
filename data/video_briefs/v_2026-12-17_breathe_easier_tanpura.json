@@ -1,0 +1,80 @@
+{
+  "status": "APPROVED",
+  "locked": true,
+  "created_at": "2026-12-15",
+  "spent": false,
+  "measurement_note": "Day-7 read (2026-12-24): views in the first 3 and 7 days against the 1.5-hour range since mid-November (300-700 in 3 days), AVD% at matched age (~20%), title test result, and views from US, GB, CA, AU, DE (Analytics API). Also the first no-instrument title since Dec 2: compare with the 'Slow Sitar / Gentle Santoor' titles of wk_2026-11-30 and wk_2026-12-07.",
+  "ab_design": "TITLE test, one fixed thumbnail. A = short body-outcome lead with no instrument; B = long title on a different lead ('Music for Panic and Worry').",
+  "runtime_note": "90 min.",
+  "pending": [
+    "USER: generate the music to the music_direction spec",
+    "USER: generate the thumbnail with the text \"CAN'T CALM DOWN?\" (image style not specified at lock - see thumbnail_style)",
+    "Launch Test & compare at publish: TITLE A vs TITLE B, one fixed thumbnail",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description before publishing (VIDEO_ID placeholder)",
+    "End screen + playlist slot per routing_note",
+    "Log both Test & compare arms to ab_raw_data.csv at publish",
+    "d7 read 2026-12-24"
+  ],
+  "id": "v_2026-12-17_breathe_easier_tanpura",
+  "planned_date": "2026-12-17",
+  "planned_slot": "19:00 IST PM · Thu",
+  "hypothesis_id": "",
+  "lane": "anxiety",
+  "daypart": "evening",
+  "instrument": "Tanpura",
+  "raga": "Bageshri",
+  "title_variants": {
+    "A": "Breathe Easier | 1.5 Hours",
+    "B": "Music for Panic and Worry 🌿 Deep Indian Drone to Slow Your Breath and Feel Calm Again | 1.5 Hours"
+  },
+  "title_note": "Locked by user 2026-12-15. No instrument in either title (user question 2026-12-15: 'Tanpura' is not a word Western viewers search). Both leads lead_prescreen FRESH 2026-12-15; VidIQ unscored. 'Breathe Easier' won thumbnail test #53 and has never been a title.",
+  "validated_keywords": [
+    "Lead A 'Breathe Easier' - prescreened 2026-12-15, unscored",
+    "Lead B 'Music for Panic and Worry' - prescreened 2026-12-15, unscored"
+  ],
+  "thumbnail_text_main": "CAN'T CALM DOWN?",
+  "thumbnail_text_variants": [
+    {
+      "label": "Single thumbnail",
+      "text": "CAN'T CALM DOWN?",
+      "strategy": "Text locked by user 2026-12-15; prescreen FRESH, unused on any earlier thumbnail or test. Question format; anxiety lane is a tie between question and imperative text."
+    }
+  ],
+  "thumbnail_prompt": "Draft (image not locked by user - text only): 16:9 YouTube thumbnail in the usual Raga Focus painted miniature look. A single person, the listener not a musician, lying back on a sofa in warm evening light, eyes closed, one hand resting on the stomach. No instrument being played. Text: \"CAN'T CALM DOWN?\".",
+  "playlists": [
+    "Healing & Anxiety Relief",
+    "Meditation"
+  ],
+  "music_direction": "Tanpura drone in Raga Bageshri tuning: deep, continuous, warm low resonance with slow harmonic swells, an occasional faint sustained note above the drone, no melody line, no percussion, 52-56 BPM feel. Theta 6 Hz binaural at -20 dB. Genuinely calm - nothing bright or energetic. Sound from 0:00.",
+  "suno_prompt": "Instrumental only, no vocals, no humming - deep continuous Indian tanpura drone in Raga Bageshri, four-string resonance with long overlapping shimmering sustain and gentle slow harmonic swells, occasional faint sustained note above the drone, no melody line, no percussion, 54 BPM, theta 6 Hz binaural at -20 dB, a tight chest slowly loosening, tender late evening, seamless loop.",
+  "experiment": "wk_2026-12-14: no new hypothesis. Secondary read: no-instrument title vs the instrument-in-title pattern of the previous two weeks.",
+  "production_spec": {
+    "duration_minutes": 90,
+    "format": "1.5hr",
+    "publish": "2026-12-17 19:00 IST",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "slot_note": "19:00 IST. Week (user 2026-12-15): Mon morning, Tue evening, Wed skipped, Thu + Sat evening, Fri skipped.",
+  "tags": [
+    "anxiety relief music",
+    "music for panic and worry",
+    "calming music",
+    "slow breathing music",
+    "tanpura drone",
+    "indian classical music",
+    "deep relaxation music",
+    "music to calm down",
+    "relaxing instrumental music",
+    "stress relief music",
+    "peaceful music",
+    "raga focus"
+  ],
+  "title": "Breathe Easier | 1.5 Hours",
+  "thumbnail_style": "NOT SPECIFIED at lock (user locked text only, 2026-12-15). Draft assumes the usual painted look, showing the listener.",
+  "playlist_placement": "Healing & Anxiety Relief: upper half. Meditation: mid-list. Never next to 'Morning Energy Music'.",
+  "routing_note": "End screen -> 'Sitar for Nervous System Healing' (hero routing).",
+  "gate_overrides": "Documented 2026-12-15 (user lock): Tanpura x anxiety x 1.5hr is UNTESTED (n=0); it was recommend_slot's top survivor for 2026-12-17 (Sarangi, Santoor, Surbahar blocked as 6-8 day repeats).",
+  "description": "Breathe Easier | 1.5 Hours\n\nYou don't have to calm down all at once. Just let the next breath be a little slower.\n\nNinety minutes of deep, steady drone music: warm, continuous and unhurried, made to slow your breathing, loosen a tight chest and help a worried mind feel calm again.\n\n▶ Keep going - the full Healing & Anxiety Relief playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199k-_9PNqaU2-Z_KhRN_X1hF\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for panic and worry, a racing mind, slow breathing, evening calm.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Tanpura drone\nRaga: Bageshri\nStyle: Indian classical instrumental, meditative\nMood: Deep, warm, steadying\nAtmosphere: Evening light, a slow exhale, a loosening chest\nDuration: 1 hour 30 minutes\n\n⏱ CHAPTERS\n0:00 Arriving\n9:00 Slow breath\n18:00 Shoulders drop\n27:00 Settling\n36:00 Deep exhale\n45:00 Quiet mind\n54:00 Held\n1:03:00 Calm body\n1:12:00 Resting\n1:21:00 Stillness\n\n⏱ BEST FOR\n• Panic and worry\n• A racing mind\n• Slow breathing\n• Evening calm\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#AnxietyRelief #CalmingMusic #BreathingMusic #IndianClassicalMusic #RelaxingMusic"
+}
