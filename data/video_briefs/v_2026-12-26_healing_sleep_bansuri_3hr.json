@@ -1,6 +1,6 @@
 {
-  "status": "PENDING_REVIEW",
-  "locked": false,
+  "status": "APPROVED",
+  "locked": true,
   "created_at": "2026-12-20",
   "spent": false,
   "id": "v_2026-12-26_healing_sleep_bansuri_3hr",
@@ -57,7 +57,7 @@
   "gate_overrides": "Standing Saturday Bansuri sleep 3hr slot. The combination trips the 28-day FLOP flag (n=10, median 901 views); kept because these have been the best 3-day launches and the only uploads still gaining views after day 6.",
   "measurement_note": "Day-7 read (2027-01-02): views in 3 and 7 days against recent Saturday 3-hour flute uploads (542 / 581 / 593 / 958 in 3 days), watch-minutes, AVD% at matched age (3hr ~17%), views after day 6, title test result, and views from US, GB, CA, AU, DE.",
   "pending": [
-    "USER: confirm thumbnail style/image, then generate it (text locked: DEEP HEALING SLEEP)",
+    "USER: thumbnail design, done separately by user (text locked: DEEP HEALING SLEEP)",
     "USER: generate the music to the music_direction spec",
     "Run tools/claim_check.py on the Bansuri clips before render",
     "Launch Test & compare at publish: TITLE A vs TITLE B, one fixed thumbnail",
