@@ -22,12 +22,12 @@
     "Lead B 'hopeful music' - VidIQ 79, competition 16, scored 2026-12-20, FRESH"
   ],
   "ab_design": "TITLE test, one fixed thumbnail. A = short positive-affirmation lead with search volume; B = long title on a different lead ('Hopeful Music').",
-  "thumbnail_text_main": "TODAY IS YOURS",
+  "thumbnail_text_main": "GOOD ENERGY ONLY",
   "thumbnail_text_variants": [
     {
-      "label": "Draft main",
-      "text": "TODAY IS YOURS",
-      "strategy": "DRAFT - NOT locked by user. Affirmation voice moved from the title to the thumbnail (2026-12-20 discussion). Prescreen FRESH, unused on any earlier thumbnail or test."
+      "label": "Main (locked)",
+      "text": "GOOD ENERGY ONLY",
+      "strategy": "LOCKED by user 2026-12-20. Short mood phrase, the format that won past positivity/day-start thumbnail tests (vibes phrases beat questions and hard imperatives). No time of day. Prescreen FRESH."
     },
     {
       "label": "Alternate",
@@ -40,7 +40,7 @@
       "strategy": "DRAFT alternate. Prescreen FRESH."
     }
   ],
-  "thumbnail_prompt": "Draft (text and image not locked by user): 16:9 YouTube thumbnail in the usual Raga Focus painted miniature look. A single person, the listener not a musician, at an open window or terrace at sunrise, mid-stretch or holding a warm cup, eyes closed, gentle smile. Calm tone to match soft music, not an energetic pose. No instrument being played. Text: \"TODAY IS YOURS\".",
+  "thumbnail_prompt": "Draft (text locked: GOOD ENERGY ONLY; image not locked by user): 16:9 YouTube thumbnail in the usual Raga Focus painted miniature look. A single person, the listener not a musician, at an open window or terrace at sunrise, mid-stretch or holding a warm cup, eyes closed, gentle smile. Calm tone to match soft music, not an energetic pose. No instrument being played. Text: \"GOOD ENERGY ONLY\".",
   "thumbnail_style": "NOT SPECIFIED (user locked titles only, 2026-12-20). Draft assumes the usual painted look, showing the listener.",
   "playlists": [
     "Morning Energy",
@@ -63,7 +63,7 @@
   "gate_overrides": "Documented 2026-12-20 (user decision to keep four uploads): recommend_slot rejects Sitar x morning x 1.5hr as FLOP (n=13, median 180 views, trailing-28d basis, Dec 5 snapshot) and marks the morning lane killed for untested instruments. Shipped as a hero instrument on a peak day.",
   "measurement_note": "Day-7 read (2026-12-28): views in the first 3 and 7 days against the 1.5-hour range since mid-November (300-700 in 3 days), AVD% at matched age (~20%), title test result, search views, and views from US, GB, CA, AU, DE (Analytics API).",
   "pending": [
-    "USER: confirm thumbnail text (draft: TODAY IS YOURS) and style, then generate it",
+    "USER: confirm thumbnail style/image, then generate it (text locked: GOOD ENERGY ONLY)",
     "USER: generate the music to the music_direction spec",
     "Launch Test & compare at publish: TITLE A vs TITLE B, one fixed thumbnail",
     "AI-disclosure toggle",
