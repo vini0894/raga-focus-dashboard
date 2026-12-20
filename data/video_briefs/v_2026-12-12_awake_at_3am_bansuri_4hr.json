@@ -1,5 +1,5 @@
 {
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "locked": true,
   "created_at": "2026-12-05",
   "spent": false,
@@ -82,5 +82,7 @@
   "thumbnail_style": "dark_photographic_vs_current",
   "playlist_placement": "Sleep Music: directly after 'Bansuri for Sound Sleep'.",
   "routing_note": "End screen -> 'Bansuri for Sound Sleep' (same instrument, hero routing).",
-  "gate_overrides": "Documented 2026-12-05 (user): Bansuri x sleep 3hr 28d FLOP flag overridden (lifetime caveat; standing Sat Bansuri sleep slot). 240 min is a one-off outside the 90 / 180 rule; brief_gate has no 4hr format mapping. Raga Malkauns repeats 'Fall Back Asleep' (2026-11-21) on purpose. Run claim_check before render."
+  "gate_overrides": "Documented 2026-12-05 (user): Bansuri x sleep 3hr 28d FLOP flag overridden (lifetime caveat; standing Sat Bansuri sleep slot). 240 min is a one-off outside the 90 / 180 rule; brief_gate has no 4hr format mapping. Raga Malkauns repeats 'Fall Back Asleep' (2026-11-21) on purpose. Run claim_check before render.",
+  "video_id": "0a7a7sdlElc",
+  "date_shipped": "2026-12-12"
 }

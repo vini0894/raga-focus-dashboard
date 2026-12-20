@@ -1,5 +1,5 @@
 {
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "locked": true,
   "created_at": "2026-12-06",
   "spent": false,
@@ -77,5 +77,7 @@
   "thumbnail_style": "dark_glowing_illustrated",
   "playlist_placement": "Meditation Music and Peaceful Music: directly after 'Sitar for Dopamine Reset' (the hit leads both). Never next to 'Morning Energy Music'.",
   "routing_note": "Playlists are the routing surface: the ledger measured end screens at about 101 views a month channel-wide. This ship's own end screen -> 'Sitar for Dopamine Reset'. Changing the hit's end screen is the user's call and is NOT assumed here.",
-  "gate_overrides": "Documented 2026-12-06 (user lock): track_record Sitar x cognitive x 1.5hr reads FLOP on 28d medians (n=4, lifetime caveat). 'dopamine reset' is USED (the hit; 2026-11-06 remake) - kept in title B body on purpose. packaging_clone FAIL: 3 days after 'You've Been Carrying Too Much | Slow Sitar' (2026-12-04, same instrument + format) - accepted for the Monday hero slot."
+  "gate_overrides": "Documented 2026-12-06 (user lock): track_record Sitar x cognitive x 1.5hr reads FLOP on 28d medians (n=4, lifetime caveat). 'dopamine reset' is USED (the hit; 2026-11-06 remake) - kept in title B body on purpose. packaging_clone FAIL: 3 days after 'You've Been Carrying Too Much | Slow Sitar' (2026-12-04, same instrument + format) - accepted for the Monday hero slot.",
+  "video_id": "9jF6i5Ay4ew",
+  "date_shipped": "2026-12-07"
 }

@@ -1,5 +1,5 @@
 {
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "locked": true,
   "created_at": "2026-11-28",
   "spent": false,
@@ -79,5 +79,7 @@
   "thumbnail_style": "evolved_look_vs_current (dark indigo)",
   "playlist_placement": "Sleep Music: directly after 'Bansuri for Sound Sleep'.",
   "routing_note": "End screen -> 'Bansuri for Sound Sleep' (same instrument, hero routing).",
-  "gate_overrides": "Documented 2026-11-28: structural clone vs last two Saturday Bansuri sleep 3hr ships (standing Sat slot; series-style exemption). Bansuri x sleep 3hr 28d FLOP flag (lifetime caveat). 'sleep music' / 'to sleep' deliberately avoided in the title (USED 19d). Arm A has no text; Arm B (current look) carries 'YOU CAN SLEEP NOW' - so this one test varies text as well as look. Run claim_check before render."
+  "gate_overrides": "Documented 2026-11-28: structural clone vs last two Saturday Bansuri sleep 3hr ships (standing Sat slot; series-style exemption). Bansuri x sleep 3hr 28d FLOP flag (lifetime caveat). 'sleep music' / 'to sleep' deliberately avoided in the title (USED 19d). Arm A has no text; Arm B (current look) carries 'YOU CAN SLEEP NOW' - so this one test varies text as well as look. Run claim_check before render.",
+  "video_id": "bikehMjJc8E",
+  "date_shipped": "2026-12-05"
 }

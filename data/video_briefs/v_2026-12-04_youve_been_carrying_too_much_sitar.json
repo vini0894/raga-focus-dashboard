@@ -1,5 +1,5 @@
 {
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "locked": true,
   "created_at": "2026-11-28",
   "spent": false,
@@ -79,5 +79,7 @@
   "thumbnail_style": "evolved_look_vs_current (terracotta)",
   "playlist_placement": "Healing & Anxiety Relief: upper half, not adjacent to Monday's ship. Meditation: mid-list. Never next to 'Morning Energy Music'.",
   "routing_note": "End screen -> 'Sitar for Dopamine Reset' (same instrument, hero routing).",
-  "gate_overrides": "Documented 2026-11-28: second Sitar of the week (Mon + Fri, 4 days apart, different lane and raga). Sitar x anxiety 1.5hr is FLOP on the 28d table only (lifetime caveat). 'release music' deliberately not used (USED 12d)."
+  "gate_overrides": "Documented 2026-11-28: second Sitar of the week (Mon + Fri, 4 days apart, different lane and raga). Sitar x anxiety 1.5hr is FLOP on the 28d table only (lifetime caveat). 'release music' deliberately not used (USED 12d).",
+  "video_id": "GGVV38q5NJM",
+  "date_shipped": "2026-12-04"
 }

@@ -1,0 +1,94 @@
+{
+  "status": "PENDING_REVIEW",
+  "locked": false,
+  "created_at": "2026-12-20",
+  "spent": false,
+  "id": "v_2026-12-21_attract_positive_energy_sitar",
+  "planned_date": "2026-12-21",
+  "planned_slot": "06:30 IST AM · Mon (NOT CONFIRMED - 19:00 IST offered as the US-morning alternative)",
+  "hypothesis_id": "",
+  "lane": "morning",
+  "daypart": "morning",
+  "instrument": "Sitar",
+  "raga": "Bilawal",
+  "title": "Attract Positive Energy | Gentle Sitar | 1.5 Hours",
+  "title_variants": {
+    "A": "Attract Positive Energy | Gentle Sitar | 1.5 Hours",
+    "B": "Hopeful Music ☀️ Gentle Sitar to Begin the Day Feeling Light and Ready | 1.5 Hours"
+  },
+  "title_note": "Both titles locked by user 2026-12-20. A reuses the lead of 'Attract Positive Energy | Indian Classical Music | 1.5 Hours' (Tanpura, 2026-08-17, about 1,000 views in its best 28 days): prescreen REPEAT, past-lock 125 days, outside the 20-day lock. B lead 'Hopeful Music' prescreen FRESH. Both pass brief_check 2026-12-20.",
+  "validated_keywords": [
+    "Lead A 'attract positive energy' - VidIQ 61 (banked 2026-05-11), REPEAT 125d",
+    "Lead B 'hopeful music' - VidIQ 79, competition 16, scored 2026-12-20, FRESH"
+  ],
+  "ab_design": "TITLE test, one fixed thumbnail. A = short positive-affirmation lead with search volume; B = long title on a different lead ('Hopeful Music').",
+  "thumbnail_text_main": "TODAY IS YOURS",
+  "thumbnail_text_variants": [
+    {
+      "label": "Draft main",
+      "text": "TODAY IS YOURS",
+      "strategy": "DRAFT - NOT locked by user. Affirmation voice moved from the title to the thumbnail (2026-12-20 discussion). Prescreen FRESH, unused on any earlier thumbnail or test."
+    },
+    {
+      "label": "Alternate",
+      "text": "A GOOD DAY BEGINS",
+      "strategy": "DRAFT alternate. Prescreen FRESH."
+    },
+    {
+      "label": "Alternate",
+      "text": "FEEL LIGHTER TODAY",
+      "strategy": "DRAFT alternate. Prescreen FRESH."
+    }
+  ],
+  "thumbnail_prompt": "Draft (text and image not locked by user): 16:9 YouTube thumbnail in the usual Raga Focus painted miniature look. A single person, the listener not a musician, at an open window or terrace at sunrise, mid-stretch or holding a warm cup, eyes closed, gentle smile. Calm tone to match soft music, not an energetic pose. No instrument being played. Text: \"TODAY IS YOURS\".",
+  "thumbnail_style": "NOT SPECIFIED (user locked titles only, 2026-12-20). Draft assumes the usual painted look, showing the listener.",
+  "playlists": [
+    "Morning Energy",
+    "Meditation"
+  ],
+  "playlist_placement": "Morning Energy playlist: lower half, never adjacent to 'Morning Energy Music'. Meditation: mid-list.",
+  "routing_note": "End screen -> 'Sitar Music to Start Your Morning Right' (morning hero routing; NOT 'Morning Energy Music').",
+  "music_direction": "Sitar in Raga Bilawal: all-natural intervals, bright, open and hopeful; warm plucked tone with gliding meend phrases and space between them, soft light tabla low in the mix, tanpura drone, 64-68 BPM. Calm and warm, not driving. Melody present within 15 seconds, sound from 0:00, no drone-only opening.",
+  "suno_prompt": "Instrumental only, no vocals, no humming - gentle Indian classical sitar in Raga Bilawal, warm plucked tone with gliding meend phrases and space between them, soft light tabla low in the mix, steady tanpura drone, 66 BPM, bright open hopeful morning, seamless loop.",
+  "experiment": "wk_2026-12-21: no new hypothesis on this upload. Secondary read: positive-theme searchable lead (A) against a fresh high-score lead (B).",
+  "production_spec": {
+    "duration_minutes": 90,
+    "format": "1.5hr",
+    "publish": "2026-12-21 06:30 IST (not confirmed)",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "runtime_note": "90 min.",
+  "slot_note": "06:30 IST is the standing Monday slot. 19:00 IST (8:30 am New York) was offered on 2026-12-20 so a morning title launches into a US morning; user has not answered.",
+  "gate_overrides": "Documented 2026-12-20 (user decision to keep four uploads): recommend_slot rejects Sitar x morning x 1.5hr as FLOP (n=13, median 180 views, trailing-28d basis, Dec 5 snapshot) and marks the morning lane killed for untested instruments. Shipped as a hero instrument on a peak day.",
+  "measurement_note": "Day-7 read (2026-12-28): views in the first 3 and 7 days against the 1.5-hour range since mid-November (300-700 in 3 days), AVD% at matched age (~20%), title test result, search views, and views from US, GB, CA, AU, DE (Analytics API).",
+  "pending": [
+    "USER: confirm publish slot (06:30 or 19:00 IST)",
+    "USER: confirm thumbnail text (draft: TODAY IS YOURS) and style, then generate it",
+    "USER: generate the music to the music_direction spec",
+    "Launch Test & compare at publish: TITLE A vs TITLE B, one fixed thumbnail",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description before publishing (VIDEO_ID placeholder)",
+    "End screen + playlist slot per routing_note",
+    "Log both Test & compare arms to ab_raw_data.csv at publish",
+    "d7 read 2026-12-28"
+  ],
+  "tags": [
+    "attract positive energy",
+    "positive energy music",
+    "hopeful music",
+    "morning music",
+    "sitar music",
+    "sitar instrumental",
+    "morning sitar music",
+    "uplifting instrumental music",
+    "positive morning music",
+    "indian classical music",
+    "raga bilawal",
+    "peaceful morning music",
+    "music for a good day",
+    "calm morning music",
+    "raga focus"
+  ],
+  "description": "Attract Positive Energy | Gentle Sitar | 1.5 Hours\n\nA new day, and nothing heavy to carry into it yet.\n\nNinety minutes of gentle morning sitar with soft tabla and a steady tanpura drone: bright, warm and unhurried, made to lift your mood, clear the air and begin the day feeling light and ready.\n\n▶ Keep going - the full Meditation Music playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199nvhUBCx5L9ROrDP44H4JzN\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for a positive start, morning tea or coffee, stretching and yoga, journaling and setting intentions.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Sitar with soft tabla and tanpura drone\nRaga: Bilawal\nStyle: Indian classical instrumental, uplifting\nMood: Bright, warm, hopeful\nAtmosphere: First light, an open window, a fresh start\nDuration: 1 hour 30 minutes\n\n⏱ CHAPTERS\n0:00 First light\n9:00 Open window\n18:00 Easy breath\n27:00 Warming up\n36:00 Clear air\n45:00 Bright mind\n54:00 Steady\n1:03:00 Light and ready\n1:12:00 Good day\n1:21:00 Carry it with you\n\n⏱ BEST FOR\n• A positive start to the day\n• Morning tea or coffee\n• Stretching and yoga\n• Journaling and setting intentions\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#PositiveEnergy #MorningMusic #SitarMusic #HopefulMusic #IndianClassicalMusic"
+}

@@ -1,5 +1,5 @@
 {
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "locked": true,
   "created_at": "2026-12-06",
   "spent": false,
@@ -76,5 +76,7 @@
   "thumbnail_style": "PENDING - style to be decided after titles are logged (user 2026-12-06)",
   "playlist_placement": "Healing & Anxiety Relief: upper half, after 'Sitar for Nervous System Healing'. Meditation: mid-list. Never next to 'Morning Energy Music'.",
   "routing_note": "End screen -> 'Sitar for Nervous System Healing' (hero routing).",
-  "gate_overrides": "Documented 2026-12-06 (user lock): Sarangi x anxiety is THIN (n=1, 555 views); soft clone flag vs 'Calm Your Overthinking | Sarangi' (2026-11-26, different lane)."
+  "gate_overrides": "Documented 2026-12-06 (user lock): Sarangi x anxiety is THIN (n=1, 555 views); soft clone flag vs 'Calm Your Overthinking | Sarangi' (2026-11-26, different lane).",
+  "video_id": "-2jDO0GhKps",
+  "date_shipped": "2026-12-09"
 }

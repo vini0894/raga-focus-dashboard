@@ -1,5 +1,5 @@
 {
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "locked": true,
   "created_at": "2026-12-06",
   "spent": false,
@@ -76,5 +76,7 @@
   "thumbnail_style": "PENDING - style to be decided after titles are logged (user 2026-12-06)",
   "playlist_placement": "Morning Energy playlist: lower half, never adjacent to 'Morning Energy Music'. Meditation: mid-list.",
   "routing_note": "End screen -> 'Sitar Music to Start Your Morning Right' (morning hero routing; NOT 'Morning Energy Music').",
-  "gate_overrides": "Documented 2026-12-06 (user lock): Bansuri x morning x 1.5hr reads FLOP on 28d medians (n=14, med 76) - user's standing Tuesday Bansuri rule. Bansuri also ships Sat 2026-12-12 (two per week, as per rule)."
+  "gate_overrides": "Documented 2026-12-06 (user lock): Bansuri x morning x 1.5hr reads FLOP on 28d medians (n=14, med 76) - user's standing Tuesday Bansuri rule. Bansuri also ships Sat 2026-12-12 (two per week, as per rule).",
+  "video_id": "H-0P_yTwGBo",
+  "date_shipped": "2026-12-08"
 }

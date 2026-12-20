@@ -1,5 +1,5 @@
 {
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "locked": true,
   "created_at": "2026-12-06",
   "spent": false,
@@ -76,5 +76,7 @@
   "thumbnail_style": "PENDING - style to be decided after titles are logged (user 2026-12-06)",
   "playlist_placement": "Healing & Anxiety Relief: mid-list, not adjacent to Wednesday's or Thursday's ship. Meditation: mid-list. Never next to 'Morning Energy Music'.",
   "routing_note": "End screen -> 'Sitar for Nervous System Healing' (hero routing).",
-  "gate_overrides": "Documented 2026-12-06 (user lock): Surbahar x anxiety x 1.5hr is UNTESTED (n=0); soft clone flag vs 'Night Anxiety Relief | Surbahar' (2026-11-27). Third consecutive anxiety-lane ship accepted (no tested option passes in another lane)."
+  "gate_overrides": "Documented 2026-12-06 (user lock): Surbahar x anxiety x 1.5hr is UNTESTED (n=0); soft clone flag vs 'Night Anxiety Relief | Surbahar' (2026-11-27). Third consecutive anxiety-lane ship accepted (no tested option passes in another lane).",
+  "video_id": "0-Cf8TIvEiU",
+  "date_shipped": "2026-12-11"
 }
