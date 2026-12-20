@@ -5,7 +5,7 @@
   "spent": false,
   "id": "v_2026-12-21_attract_positive_energy_sitar",
   "planned_date": "2026-12-21",
-  "planned_slot": "06:30 IST AM · Mon (NOT CONFIRMED - 19:00 IST offered as the US-morning alternative)",
+  "planned_slot": "19:00 IST PM · Mon",
   "hypothesis_id": "",
   "lane": "morning",
   "daypart": "morning",
@@ -54,16 +54,15 @@
   "production_spec": {
     "duration_minutes": 90,
     "format": "1.5hr",
-    "publish": "2026-12-21 06:30 IST (not confirmed)",
+    "publish": "2026-12-21 19:00 IST",
     "opening_rule": "sound present from 0:00, no fade-in",
     "tuning": "A440"
   },
   "runtime_note": "90 min.",
-  "slot_note": "06:30 IST is the standing Monday slot. 19:00 IST (8:30 am New York) was offered on 2026-12-20 so a morning title launches into a US morning; user has not answered.",
+  "slot_note": "19:00 IST (8:30 am New York) confirmed by user 2026-12-20. Reason: keeps the launch out of the 7-9 am IST Home-feed window where 'Morning Energy Music' is spiking, and lands in a US morning. One-week decision.",
   "gate_overrides": "Documented 2026-12-20 (user decision to keep four uploads): recommend_slot rejects Sitar x morning x 1.5hr as FLOP (n=13, median 180 views, trailing-28d basis, Dec 5 snapshot) and marks the morning lane killed for untested instruments. Shipped as a hero instrument on a peak day.",
   "measurement_note": "Day-7 read (2026-12-28): views in the first 3 and 7 days against the 1.5-hour range since mid-November (300-700 in 3 days), AVD% at matched age (~20%), title test result, search views, and views from US, GB, CA, AU, DE (Analytics API).",
   "pending": [
-    "USER: confirm publish slot (06:30 or 19:00 IST)",
     "USER: confirm thumbnail text (draft: TODAY IS YOURS) and style, then generate it",
     "USER: generate the music to the music_direction spec",
     "Launch Test & compare at publish: TITLE A vs TITLE B, one fixed thumbnail",
