@@ -1,0 +1,89 @@
+{
+  "status": "PENDING_REVIEW",
+  "locked": false,
+  "created_at": "2026-12-20",
+  "spent": false,
+  "id": "v_2026-12-22_calm_music_esraj",
+  "planned_date": "2026-12-22",
+  "planned_slot": "19:00 IST PM · Tue",
+  "hypothesis_id": "",
+  "lane": "calm_relax",
+  "daypart": "evening",
+  "instrument": "Esraj",
+  "raga": "Yaman",
+  "title": "Calm Music | Slow Peaceful Strings | 1.5 Hours",
+  "title_variants": {
+    "A": "Calm Music | Slow Peaceful Strings | 1.5 Hours",
+    "B": "Peaceful Music 🌿 Slow Strings to Calm Your Mind and Rest | 1.5 Hours"
+  },
+  "title_note": "Both titles locked by user 2026-12-20. Instrument deliberately NOT named in either title (user). Both leads are reused plain search terms: 'calm music' past-lock 223 days (won A/B #9), 'peaceful music' past-lock 228 days. Both titles pass brief_check 2026-12-20.",
+  "validated_keywords": [
+    "Lead A 'calm music' - VidIQ 74 (banked), REPEAT 223d",
+    "Lead B 'peaceful music' - VidIQ 72 (banked), REPEAT 228d"
+  ],
+  "ab_design": "TITLE test, one fixed thumbnail. A = short title on 'calm music'; B = long title on a different lead ('peaceful music').",
+  "thumbnail_text_main": "MIND STILL RACING?",
+  "thumbnail_text_variants": [
+    {
+      "label": "Main (locked)",
+      "text": "MIND STILL RACING?",
+      "strategy": "LOCKED by user 2026-12-20 (question style requested). In calm/relaxation tests questions have one win, two ties and one inconclusive, no clear loss. Prescreen FRESH."
+    },
+    {
+      "label": "Alternate",
+      "text": "HEAD TOO FULL?",
+      "strategy": "DRAFT alternate. Prescreen FRESH."
+    },
+    {
+      "label": "Alternate",
+      "text": "NEED SOME QUIET?",
+      "strategy": "DRAFT alternate. Prescreen FRESH."
+    }
+  ],
+  "thumbnail_prompt": "Draft (text locked: MIND STILL RACING?; image not locked by user): 16:9 YouTube thumbnail in the usual Raga Focus painted miniature look. A single person, the listener not a musician, sitting still by a window or lamp in soft evening light, eyes closed, one hand resting on the chest, shoulders easing down. Quiet, uncluttered background, calm tone to match soft music. No instrument being played. Text: \"MIND STILL RACING?\".",
+  "thumbnail_style": "NOT SPECIFIED (user locked titles and text only, 2026-12-20). Draft assumes the usual painted look, showing the listener.",
+  "playlists": [
+    "Meditation"
+  ],
+  "playlist_placement": "Meditation: mid-list. Not adjacent to Monday's upload.",
+  "routing_note": "DRAFT: end screen -> 'Sitar for Nervous System Healing' (steady calm hero; not 'Morning Energy Music').",
+  "music_direction": "Esraj (bowed strings) in Raga Yaman: raised 4th, expansive, serene evening character; long singing bow strokes with space between phrases, no tabla, steady tanpura drone, about 66 BPM. Calm, not sleepy. Melody present within 15 seconds, sound from 0:00, no drone-only opening.",
+  "suno_prompt": "Instrumental only, no vocals, no humming - gentle Indian classical esraj in Raga Yaman, warm bowed strings with long singing strokes and space between phrases, no percussion, steady tanpura drone, 66 BPM, calm unhurried evening mood, seamless loop.",
+  "experiment": "wk_2026-12-21: no new hypothesis. Secondary read: plain search-term titles on an instrument with almost no history here.",
+  "production_spec": {
+    "duration_minutes": 90,
+    "format": "1.5hr",
+    "publish": "2026-12-22 19:00 IST",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "runtime_note": "90 min.",
+  "slot_note": "19:00 IST (8:30 am New York) confirmed by user 2026-12-20; keeps the launch out of the 7-9 am IST window where 'Morning Energy Music' is spiking. One-week decision.",
+  "gate_overrides": "Instrument history: one earlier Esraj upload only ('Overcome Procrastination | Esraj Music', 2026-04-10, a focus title from before the repositioning), so calm x Esraj is untested.",
+  "measurement_note": "Day-7 read (2026-12-29): views in the first 3 and 7 days against the 1.5-hour range since mid-November (300-700 in 3 days), AVD% at matched age (~20%), title test result, search views, and views from US, GB, CA, AU, DE (Analytics API).",
+  "pending": [
+    "USER: confirm thumbnail style/image, then generate it (text locked: MIND STILL RACING?)",
+    "USER: generate the music to the music_direction spec",
+    "Launch Test & compare at publish: TITLE A vs TITLE B, one fixed thumbnail",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description before publishing (VIDEO_ID placeholder)",
+    "End screen + playlist slot per routing_note",
+    "Log both Test & compare arms to ab_raw_data.csv at publish",
+    "d7 read 2026-12-29"
+  ],
+  "tags": [
+    "calm music",
+    "peaceful music",
+    "calm your mind",
+    "relaxing music",
+    "calming music",
+    "peaceful strings",
+    "indian classical music",
+    "esraj",
+    "raga yaman",
+    "music for overthinking",
+    "instrumental music",
+    "raga focus"
+  ],
+  "description": "Calm Music | Slow Peaceful Strings | 1.5 Hours\n\nWhen your mind is still racing, give it something slow to follow.\n\nNinety minutes of calm, peaceful strings over a steady tanpura drone: long, warm notes with space between them, made to quiet busy thoughts, ease the body and help you rest.\n\n▶ Keep going - the full Meditation Music playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199nvhUBCx5L9ROrDP44H4JzN\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for calming a busy mind, meditation, gentle stretching, reading and quiet time at home.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Esraj (Indian bowed strings) with tanpura drone\nRaga: Yaman\nStyle: Indian classical instrumental, calming\nMood: Peaceful, warm, unhurried\nAtmosphere: Soft light, a quiet room, nowhere to be\nDuration: 1 hour 30 minutes\n\n⏱ CHAPTERS\n0:00 Soft light\n9:00 Settling in\n18:00 Long breath\n27:00 Quiet room\n36:00 Thoughts slow down\n45:00 Loosening\n54:00 Still water\n1:03:00 Nothing to hurry\n1:12:00 At ease\n1:21:00 Rest here\n\n⏱ BEST FOR\n• Calming a busy mind\n• Meditation and breathing practice\n• Gentle stretching\n• Reading and quiet time\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#CalmMusic #PeacefulMusic #CalmYourMind #RelaxingMusic #IndianClassicalMusic"
+}
