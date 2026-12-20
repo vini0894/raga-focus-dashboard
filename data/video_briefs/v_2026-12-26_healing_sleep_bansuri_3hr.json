@@ -1,0 +1,85 @@
+{
+  "status": "PENDING_REVIEW",
+  "locked": false,
+  "created_at": "2026-12-20",
+  "spent": false,
+  "id": "v_2026-12-26_healing_sleep_bansuri_3hr",
+  "planned_date": "2026-12-26",
+  "planned_slot": "19:00 IST PM · Sat",
+  "hypothesis_id": "",
+  "lane": "sleep",
+  "daypart": "night",
+  "instrument": "Bansuri",
+  "raga": "Bageshri",
+  "title": "Healing Sleep Music | Deep Bansuri | 3 Hours",
+  "title_variants": {
+    "A": "Healing Sleep Music | Deep Bansuri | 3 Hours",
+    "B": "Fall Into Sleep Instantly 🌙 Deep Indian Flute to Rest Deeply Until Morning | 3 Hours"
+  },
+  "title_note": "Titles locked by user 2026-12-20. 'Bansuri Flute' removed as redundant (user): A says Bansuri, B says Indian Flute. Both leads prescreen FRESH, both pass brief_check 2026-12-20.",
+  "validated_keywords": [
+    "Lead A 'healing sleep music' - VidIQ 70, scored 2026-12-20, FRESH",
+    "Lead B 'fall into sleep instantly' - VidIQ 69, scored 2026-12-20, FRESH"
+  ],
+  "ab_design": "TITLE test, one fixed thumbnail. A = short title on 'healing sleep music'; B = long title on 'fall into sleep instantly'.",
+  "thumbnail_text_main": "DEEP HEALING SLEEP",
+  "thumbnail_text_variants": [
+    {
+      "label": "Main (locked)",
+      "text": "DEEP HEALING SLEEP",
+      "strategy": "LOCKED by user 2026-12-20. Direct outcome wording. Prescreen FRESH."
+    },
+    {
+      "label": "Alternate",
+      "text": "SLEEP DEEPER",
+      "strategy": "DRAFT alternate. Prescreen FRESH."
+    }
+  ],
+  "thumbnail_prompt": "Draft (text locked: DEEP HEALING SLEEP; image not locked by user): 16:9 YouTube thumbnail in the usual Raga Focus painted miniature look, deep blue night palette. A single person asleep on their side under a warm blanket, face relaxed, moonlight and a few stars through an open window. Composition clearly different from the Dec 19 thumbnail. No instrument being played. Text: \"DEEP HEALING SLEEP\".",
+  "thumbnail_style": "NOT SPECIFIED (user locked titles and text only, 2026-12-20). Draft assumes the usual painted look, showing the listener.",
+  "playlists": [
+    "Sleep Music"
+  ],
+  "playlist_placement": "Sleep Music: mid-list, not adjacent to the Dec 19 upload.",
+  "routing_note": "DRAFT: end screen -> 'Bansuri for Sound Sleep' (same instrument, hero routing).",
+  "music_direction": "Bansuri in Raga Bageshri: tender late-night character; very slow low-register phrases with long silences, low tanpura drone, no percussion, 50-54 BPM. Delta 2 Hz binaural at -22 dB. Build the 3hr from <= 3 long unique segments with crossfaded seams. Sound from 0:00, no fade-in.",
+  "suno_prompt": "Instrumental only, no vocals, no humming - very soft Indian bansuri bamboo flute in Raga Bageshri, deep low-register breathy tone with long sustained notes and long silences, steady low tanpura drone, no percussion, 52 BPM, tender late-night mood, seamless loop.",
+  "experiment": "wk_2026-12-21: standing Saturday 3-hour slot. US-only promotion test was proposed for this upload; NOT approved by user.",
+  "production_spec": {
+    "duration_minutes": 180,
+    "format": "3hr",
+    "publish": "2026-12-26 19:00 IST",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "runtime_note": "180 min.",
+  "slot_note": "19:00 IST confirmed by user 2026-12-20.",
+  "gate_overrides": "Standing Saturday Bansuri sleep 3hr slot. The combination trips the 28-day FLOP flag (n=10, median 901 views); kept because these have been the best 3-day launches and the only uploads still gaining views after day 6.",
+  "measurement_note": "Day-7 read (2027-01-02): views in 3 and 7 days against recent Saturday 3-hour flute uploads (542 / 581 / 593 / 958 in 3 days), watch-minutes, AVD% at matched age (3hr ~17%), views after day 6, title test result, and views from US, GB, CA, AU, DE.",
+  "pending": [
+    "USER: confirm thumbnail style/image, then generate it (text locked: DEEP HEALING SLEEP)",
+    "USER: generate the music to the music_direction spec",
+    "Run tools/claim_check.py on the Bansuri clips before render",
+    "Launch Test & compare at publish: TITLE A vs TITLE B, one fixed thumbnail",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description before publishing (VIDEO_ID placeholder)",
+    "End screen + playlist slot per routing_note",
+    "Log both Test & compare arms to ab_raw_data.csv at publish",
+    "d7 read 2027-01-02"
+  ],
+  "tags": [
+    "healing sleep music",
+    "fall into sleep instantly",
+    "deep sleep music",
+    "sleep music",
+    "sleep flute music",
+    "indian flute music",
+    "bansuri",
+    "bamboo flute music",
+    "insomnia relief",
+    "calming music for sleep",
+    "raga bageshri",
+    "raga focus"
+  ],
+  "description": "Healing Sleep Music | Deep Bansuri | 3 Hours\n\nLet the day go quiet, and let your body do its resting.\n\nThree hours of very soft bansuri, the Indian bamboo flute, for deep sleep: slow, low, breathy notes with long silences, made to help you drift off and stay asleep through the night.\n\n▶ Keep going - the full Sleep Music playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199mx7da__pC4JseKqY856ABr\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for falling asleep, staying asleep, restless nights and deep rest.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Bansuri (Indian bamboo flute) with tanpura drone\nRaga: Bageshri\nStyle: Indian classical instrumental, meditative\nMood: Tender, deep, weightless\nAtmosphere: Moonlight, an open window, slow breathing\nDuration: 3 hours\n\n⏱ CHAPTERS\n0:00 Lights low\n18:00 Slow breath\n36:00 Body heavy\n54:00 Drifting\n1:12:00 Moonlight\n1:30:00 Deep rest\n1:48:00 Far away\n2:06:00 Still night\n2:24:00 Held\n2:42:00 Until morning\n\n⏱ BEST FOR\n• Falling asleep\n• Staying asleep\n• Restless nights\n• Deep rest\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#HealingSleep #DeepSleep #SleepMusic #IndianFlute #Bansuri"
+}

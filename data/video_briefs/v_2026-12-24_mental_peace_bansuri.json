@@ -1,0 +1,85 @@
+{
+  "status": "PENDING_REVIEW",
+  "locked": false,
+  "created_at": "2026-12-20",
+  "spent": false,
+  "id": "v_2026-12-24_mental_peace_bansuri",
+  "planned_date": "2026-12-24",
+  "planned_slot": "06:30 IST AM · Thu",
+  "hypothesis_id": "",
+  "lane": "anxiety",
+  "daypart": "morning",
+  "instrument": "Bansuri",
+  "raga": "Bhupali",
+  "title": "Mental Peace Music | Gentle Bansuri | 1.5 Hours",
+  "title_variants": {
+    "A": "Mental Peace Music | Gentle Bansuri | 1.5 Hours",
+    "B": "Calming Music for Anxiety 🌿 Gentle Indian Flute to Ease Stress and Breathe Easy | 1.5 Hours"
+  },
+  "title_note": "Titles locked by user 2026-12-20. 'Bansuri Flute' removed as redundant (user): A says Bansuri, B says Indian Flute. B reuses the lead of an older Bansuri video ('Calming Music for Anxiety | Slow Bansuri', 201 days ago). Both pass brief_check 2026-12-20.",
+  "validated_keywords": [
+    "Lead A 'mental peace music' - VidIQ 63 (banked), FRESH",
+    "Lead B 'calming music for anxiety' - VidIQ 72 (banked), REPEAT 201d"
+  ],
+  "ab_design": "TITLE test, one fixed thumbnail. A = short title on a general lead ('mental peace music'); B = long title on a specific problem ('calming music for anxiety').",
+  "thumbnail_text_main": "ANXIOUS MIND?",
+  "thumbnail_text_variants": [
+    {
+      "label": "Main (locked)",
+      "text": "ANXIOUS MIND?",
+      "strategy": "LOCKED by user 2026-12-20 (question style). Anxiety/stress question tests are mixed. Prescreen FRESH."
+    },
+    {
+      "label": "Alternate",
+      "text": "STRESS MELTS AWAY",
+      "strategy": "DRAFT alternate. Prescreen FRESH."
+    }
+  ],
+  "thumbnail_prompt": "Draft (text locked: ANXIOUS MIND?; image not locked by user): 16:9 YouTube thumbnail in the usual Raga Focus painted miniature look. A single person, the listener not a musician, seated in a quiet garden or courtyard in soft natural daylight, eyes closed, one hand on the chest, face beginning to relax. Uncluttered background, clearly different setting from Tuesday's indoor lamp scene. No instrument being played. Text: \"ANXIOUS MIND?\".",
+  "thumbnail_style": "NOT SPECIFIED (user locked titles and text only, 2026-12-20). Draft assumes the usual painted look, showing the listener.",
+  "playlists": [
+    "Meditation"
+  ],
+  "playlist_placement": "Meditation: mid-list, not adjacent to Monday's or Tuesday's upload.",
+  "routing_note": "DRAFT: end screen -> 'Sitar for Nervous System Healing' (steady calm hero; not 'Morning Energy Music').",
+  "music_direction": "Bansuri in Raga Bhupali: pentatonic, open and serene; warm breathy mid-register tone, long flowing phrases with space between them, steady tanpura drone, no percussion, about 66 BPM. Calm, not sleepy. Melody present within 15 seconds, sound from 0:00, no drone-only opening.",
+  "suno_prompt": "Instrumental only, no vocals, no humming - gentle Indian classical bansuri bamboo flute in Raga Bhupali, warm breathy mid-register tone with long flowing phrases and space between them, no percussion, steady tanpura drone, 66 BPM, calm open reassuring mood, seamless loop.",
+  "experiment": "wk_2026-12-21: no new hypothesis. Secondary read: general lead (A) against a specific-problem lead (B).",
+  "production_spec": {
+    "duration_minutes": 90,
+    "format": "1.5hr",
+    "publish": "2026-12-24 06:30 IST",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "runtime_note": "90 min.",
+  "slot_note": "06:30 IST confirmed by user 2026-12-20. The one upload this week inside the 7-9 am IST window where 'Morning Energy Music' is spiking; flagged to user. One-week decision.",
+  "gate_overrides": "Bansuri x anxiety x 1.5hr trips the FLOP flag (n=5, median 120 views, trailing-28d basis, which understates older videos; best 28-day windows for Bansuri stress/anxiety titles run about 900-3,800 views). Thumbnail text ANXIOUS MIND? is reported by brief_check as already used on the channel; user's own text. Both flagged to user 2026-12-20, brief stays PENDING_REVIEW.",
+  "measurement_note": "Day-7 read (2026-12-31): views in the first 3 and 7 days against the 1.5-hour range since mid-November (300-700 in 3 days), AVD% at matched age (~20%), title test result, search views, and views from US, GB, CA, AU, DE (Analytics API).",
+  "pending": [
+    "USER: confirm thumbnail style/image, then generate it (text locked: ANXIOUS MIND?)",
+    "USER: generate the music to the music_direction spec",
+    "Run tools/claim_check.py on the Bansuri clips before render",
+    "Launch Test & compare at publish: TITLE A vs TITLE B, one fixed thumbnail",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description before publishing (VIDEO_ID placeholder)",
+    "End screen + playlist slot per routing_note",
+    "Log both Test & compare arms to ab_raw_data.csv at publish",
+    "d7 read 2026-12-31"
+  ],
+  "tags": [
+    "mental peace music",
+    "calming music for anxiety",
+    "music for anxiety",
+    "stress relief music",
+    "calm your mind",
+    "bansuri",
+    "indian flute music",
+    "bamboo flute music",
+    "raga bhupali",
+    "indian classical music",
+    "relaxing flute music",
+    "raga focus"
+  ],
+  "description": "Mental Peace Music | Gentle Bansuri | 1.5 Hours\n\nWhen your mind will not stop worrying, give it something gentle to rest on.\n\nNinety minutes of gentle bansuri, the Indian bamboo flute, over a steady tanpura drone: warm, open phrases with room to breathe, made to ease stress, soften anxious thoughts and bring you back to calm.\n\n▶ Keep going - the full Meditation Music playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199nvhUBCx5L9ROrDP44H4JzN\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for anxious moments, stressful days, breathing practice, meditation and quiet breaks.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Bansuri (Indian bamboo flute) with tanpura drone\nRaga: Bhupali\nStyle: Indian classical instrumental, calming\nMood: Open, warm, reassuring\nAtmosphere: Soft daylight, a quiet garden, an easy breath\nDuration: 1 hour 30 minutes\n\n⏱ CHAPTERS\n0:00 Arriving\n9:00 Easy breath\n18:00 Shoulders drop\n27:00 Open air\n36:00 Softer thoughts\n45:00 Steady ground\n54:00 Quiet garden\n1:03:00 Letting go\n1:12:00 At peace\n1:21:00 Stay a while\n\n⏱ BEST FOR\n• Anxious moments\n• Stressful days\n• Breathing practice and meditation\n• Quiet breaks\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#MentalPeace #CalmingMusic #AnxietyRelief #IndianFlute #Bansuri"
+}
