@@ -28,7 +28,7 @@
     {
       "label": "Main (locked)",
       "text": "EASE INTO THE DAY",
-      "strategy": "LOCKED by user 2026-12-27. Plain positive morning/day text, the style that won the morning-lane thumbnail tests. Not used before on the channel."
+      "strategy": "LOCKED by user 2026-12-27. Plain positive morning/day text, the style that won the morning-lane thumbnail tests. Not used before on the channel. Small second line 'Morning Bansuri' approved by user 2026-12-27."
     },
     {
       "label": "Alternate",
@@ -36,8 +36,8 @@
       "strategy": "DRAFT alternate, only if the locked main text is dropped. Not used before on the channel."
     }
   ],
-  "thumbnail_prompt": "Draft (text locked: EASE INTO THE DAY; image not locked by user): 16:9 YouTube thumbnail in the usual Raga Focus painted miniature look. Early morning light through a window, a single person, the listener not a musician, sitting with a cup of tea and looking out at the sunrise, a phone lying face down and untouched on the table beside them. Calm, uncluttered, warm gold and soft blue. No instrument being played. Clearly different composition from the Short's thumbnail. Text: \"EASE INTO THE DAY\".",
-  "thumbnail_style": "NOT SPECIFIED by user (text only locked 2026-12-27). Draft assumes the usual painted look, showing the listener.",
+  "thumbnail_prompt": "16:9 YouTube thumbnail, painted Indian miniature style. One man in a cream kurta sits on stone lakeside steps on the left, large in frame, eyes closed, playing a bamboo bansuri. A big soft sun rises behind him over misty hills and still water. Peach, cream and pale gold, uncluttered. The right half is pale open sky with large dark green serif text: \"EASE INTO THE DAY\". Small line below: \"Morning Bansuri\". Thin floral border.",
+  "thumbnail_style": "Prompt approved by user 2026-12-27: painted miniature look, one large figure playing the bansuri, low sunrise, dark text on a pale area. Layout reference only, do not copy the artwork: Soulful Breathscape 'Morning Cortisol Calm' thumbnail (https://www.youtube.com/watch?v=cjNH2q4aBYc, 1.7M views, 158x its channel norm). Keep it clearly different from the phone Short's cover (woman with tea on a terrace).",
   "playlists": [
     "Morning Energy",
     "Meditation"
@@ -61,7 +61,7 @@
   "context_note": "2026-12-27 data review: surge since Dec 20 is Browse on 'Morning Energy Music' and 'Sitar for Dopamine Reset'; 95% of views are from non-subscribers; December long uploads total about 12.4K views. 10 short-vs-long title tests: 8 undecided, 2 won by short commands ('Breathe Easier', 'Close Your Eyes Now'). Competitors (vidIQ outliers, Dec 2026): morning bansuri is the breakout format - Shunya SoundScapes 'Morning in a Whisper' 30.6K views (25x its channel norm), 'Morning Raga Hour' 15K (11x), 'Morning Cortisol Calm' 13K (10x); Soulful Breathscape 'Morning Cortisol Reset' 106K (9.4x). Those run 42-78 minutes with long outcome-led titles.",
   "pending": [
     "USER: decide on the brief_gate packaging-clone FAIL (Bansuri 1.5hr on Dec 24); track-record FAIL rechecked and not valid as stated - see gate_overrides",
-    "USER: thumbnail design (text locked: EASE INTO THE DAY)",
+    "USER: generate the thumbnail image from thumbnail_prompt (text locked: EASE INTO THE DAY, small line: Morning Bansuri)",
     "USER: confirm raga (draft: Ahir Bhairav) and generate the music to the music_direction spec",
     "Run tools/claim_check.py on the Bansuri clips before render",
     "Launch Test & compare at publish: TITLE A vs TITLE B, one fixed thumbnail",
