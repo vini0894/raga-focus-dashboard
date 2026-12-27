@@ -1,5 +1,5 @@
 {
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "locked": true,
   "created_at": "2026-11-22",
   "spent": false,
@@ -89,5 +89,8 @@
       "path": "data/thumbnails/wk_2026-10-12/mon_variant1_new_style.jpg"
     }
   ],
-  "gate_overrides": "Documented 2026-11-22: B title deliberately REPEATS our past-lock 'Morning Cortisol Reset' (Sep 29 series, 54d) to match the hottest competitor title. Packaging clone vs Nov 18 'Slow Living Music | Bansuri' (6d, same instrument + morning) - user-approved in the Nov 22 plan; incumbent is last week's best (0.99x). Bansuri x morning 28d FLOP (lifetime caveat). Tue is the weakest weekday (0.72x) - kept on Tue per the hero-instrument rule. B contains 'morning cortisol' (Nov 10 Tanpura ship, 12d) - deliberate, matches the competitor title family."
+  "gate_overrides": "Documented 2026-11-22: B title deliberately REPEATS our past-lock 'Morning Cortisol Reset' (Sep 29 series, 54d) to match the hottest competitor title. Packaging clone vs Nov 18 'Slow Living Music | Bansuri' (6d, same instrument + morning) - user-approved in the Nov 22 plan; incumbent is last week's best (0.99x). Bansuri x morning 28d FLOP (lifetime caveat). Tue is the weakest weekday (0.72x) - kept on Tue per the hero-instrument rule. B contains 'morning cortisol' (Nov 10 Tanpura ship, 12d) - deliberate, matches the competitor title family.",
+  "video_id": "D9HtlD8eQ8U",
+  "date_shipped": "2026-11-24",
+  "shipped_note": "Went live as 'Quiet Mind Morning | Sitar 432 Hz | 1.5 Hours': sitar, not the bansuri in this brief (matched 2026-12-27 on date and description)."
 }

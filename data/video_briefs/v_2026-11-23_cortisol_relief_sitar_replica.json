@@ -1,5 +1,5 @@
 {
-  "status": "APPROVED",
+  "status": "PARKED",
   "locked": true,
   "created_at": "2026-11-22",
   "spent": false,
@@ -88,5 +88,6 @@
       "path": "data/thumbnails/wk_2026-10-12/mon_variant1_new_style.jpg"
     }
   ],
-  "gate_overrides": "Documented 2026-11-22: Sitar is the strongest first-week instrument since Sep (1.25x peers, n=8). Lane 'stress' for Sitar is a 28d FLOP n=3 (lifetime caveat; 'Calm Music | Sitar for Cortisol Reset' is a top-value catalogue video). Soft clone flag vs 'Journaling Music | Sitar' (Nov 19) possible - different lane."
+  "gate_overrides": "Documented 2026-11-22: Sitar is the strongest first-week instrument since Sep (1.25x peers, n=8). Lane 'stress' for Sitar is a 28d FLOP n=3 (lifetime caveat; 'Calm Music | Sitar for Cortisol Reset' is a top-value catalogue video). Soft clone flag vs 'Journaling Music | Sitar' (Nov 19) possible - different lane.",
+  "parked_note": "Never went live: the Nov 23 slot was filled by 'Morning Cortisol Calm | Bansuri Instrumental Music' (f-nT0bB4uOM). Parked 2026-12-27 in the user's dashboard clean-up."
 }

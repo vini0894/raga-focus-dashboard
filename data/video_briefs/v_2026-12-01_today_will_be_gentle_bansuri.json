@@ -1,5 +1,5 @@
 {
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "locked": true,
   "created_at": "2026-11-28",
   "spent": false,
@@ -80,5 +80,8 @@
   "thumbnail_style": "evolved_look_vs_current (dawn blue)",
   "playlist_placement": "Morning Energy playlist: lower half, never adjacent to 'Morning Energy Music'. Meditation: mid-list.",
   "routing_note": "End screen -> 'Sitar Music to Start Your Morning Right' (morning hero routing; NOT 'Morning Energy Music').",
-  "gate_overrides": "Documented 2026-11-28: Bansuri is inside the tool cooldown (free from Dec 3) - user's standing Tue + Sat Bansuri rule kept, as in past weeks. Bansuri x morning is FLOP on the 28d table only (lifetime caveat). No 'Morning Energy' words; not routed to or placed next to 'Morning Energy Music'. Run claim_check before render."
+  "gate_overrides": "Documented 2026-11-28: Bansuri is inside the tool cooldown (free from Dec 3) - user's standing Tue + Sat Bansuri rule kept, as in past weeks. Bansuri x morning is FLOP on the 28d table only (lifetime caveat). No 'Morning Energy' words; not routed to or placed next to 'Morning Energy Music'. Run claim_check before render.",
+  "video_id": "tgcjUg40MlU",
+  "date_shipped": "2026-12-01",
+  "shipped_note": "Went live as 'Start your Morning Without Worry | Soft Flute | 1.5 Hours' (matched 2026-12-27 on date and description)."
 }
