@@ -23,20 +23,20 @@
     "Keyword bank not consulted for 'morning flute music' / 'morning bansuri music'"
   ],
   "ab_design": "TITLE test, one fixed thumbnail. A = short command hook first, then a searchable phrase; B = plain searchable title in the style of the hero videos, no hook. Not a short-vs-long test (both are similar length). Known confound: A says Flute, B says Bansuri, so a win for either cannot be pinned on the hook alone.",
-  "thumbnail_text_main": "PHONE CAN WAIT",
+  "thumbnail_text_main": "EASE INTO THE DAY",
   "thumbnail_text_variants": [
     {
       "label": "Main (draft)",
-      "text": "PHONE CAN WAIT",
-      "strategy": "DRAFT, not locked by user. Carries the hook so the thumbnail and title A say one thing. Must look clearly different from the Short 'Play This Before You Check Your Phone' (same home-feed surface)."
+      "text": "EASE INTO THE DAY",
+      "strategy": "DRAFT, not locked by user. 'PHONE CAN WAIT' dropped 2026-12-27 (user does not want it). Morning-lane thumbnail tests were won by plain positive morning/day texts (CALM MORNING VIBES, START YOUR DAY STRONG, FRESH START, WAKE UP PEACEFULLY, POSITIVE MORNING VIBES); question texts lost. Not used before on the channel."
     },
     {
       "label": "Alternate",
-      "text": "SLOW MORNING",
-      "strategy": "DRAFT alternate with no phone reference, fits title B."
+      "text": "NO RUSH THIS MORNING",
+      "strategy": "DRAFT alternate. Not used before on the channel."
     }
   ],
-  "thumbnail_prompt": "Draft (text and image not locked by user): 16:9 YouTube thumbnail in the usual Raga Focus painted miniature look. Early morning light through a window, a single person, the listener not a musician, sitting with a cup of tea and looking out at the sunrise, a phone lying face down and untouched on the table beside them. Calm, uncluttered, warm gold and soft blue. No instrument being played. Clearly different composition from the Short's thumbnail. Text: \"PHONE CAN WAIT\".",
+  "thumbnail_prompt": "Draft (text and image not locked by user): 16:9 YouTube thumbnail in the usual Raga Focus painted miniature look. Early morning light through a window, a single person, the listener not a musician, sitting with a cup of tea and looking out at the sunrise, a phone lying face down and untouched on the table beside them. Calm, uncluttered, warm gold and soft blue. No instrument being played. Clearly different composition from the Short's thumbnail. Text: \"EASE INTO THE DAY\".",
   "thumbnail_style": "NOT SPECIFIED by user. Draft assumes the usual painted look, showing the listener.",
   "playlists": [
     "Morning Energy",
@@ -44,7 +44,7 @@
   ],
   "playlist_placement": "Morning Energy playlist: lower half, never adjacent to 'Morning Energy Music'. Meditation: mid-list.",
   "routing_note": "DRAFT: end screen -> 'Sitar Music to Start Your Morning Right' (morning hero routing; NOT 'Morning Energy Music'). After publish: repoint the related video on the Short 'Play This Before You Check Your Phone | Morning Bansuri' from 'Gratitude Music' to this video (that link drew 4 views through Dec 24).",
-  "music_direction": "Bansuri in Raga Ahir Bhairav: early-morning raga, calm and gently awakening, with its characteristic komal re and komal ni; warm breathy low-to-mid register, slow unhurried phrases with space between them, steady tanpura drone, no percussion, about 60 BPM. Awake but not energetic. Melody present within 15 seconds, sound from 0:00, no drone-only opening. Raga is a draft choice (Bilawal used Dec 8, Bhupali Dec 24).",
+  "music_direction": "Bansuri in Raga Ahir Bhairav: early-morning raga, calm and gently awakening, with its characteristic komal re and komal ni; warm breathy low-to-mid register, slow unhurried phrases with space between them, steady tanpura drone, no percussion, about 60 BPM. Awake but not energetic. Melody present within 15 seconds, sound from 0:00, no drone-only opening. Raga is a draft choice (Bilawal used Dec 8, Bhupali Dec 24). Ahir Bhairav was used once before on a morning Bansuri video ('Morning Stress Reset', 858 lifetime views).",
   "suno_prompt": "Instrumental only, no vocals, no humming - gentle Indian classical bansuri bamboo flute in Raga Ahir Bhairav, warm breathy low-to-mid register with slow unhurried phrases and space between them, steady tanpura drone, no percussion, 60 BPM, calm early-morning sunrise mood, seamless loop.",
   "experiment": "wk_2026-12-28: no new hypothesis. Built on the Short 'Play This Before You Check Your Phone' (8.0K views in 3 days, best December upload). Secondary read: hook-first title (A) against a plain searchable title (B).",
   "production_spec": {
@@ -56,13 +56,13 @@
   },
   "runtime_note": "90 min.",
   "slot_note": "Mon 06:30 IST finalised by user 2026-12-27. Matches the channel's usual Monday morning slot; no Sunday upload. Rest of the week is decided after this video.",
-  "gate_overrides": "NOT YET APPROVED BY USER. brief_gate 2026-12-27 verdict FAIL on two checks: (1) packaging_clone - same instrument and format 4 days after 'Mental Peace Music | Gentle Bansuri | 1.5 Hours' (2026-12-24); (2) track_record FLOP - Bansuri x morning x 1.5hr: n=14, median 76 views, CTR 3.86%, AVD 28.5% (trailing-28d basis, which understates older videos). Warning: lead B overlaps in concept with a live morning-focus video from 258 days ago. brief_check is clean (no reuse or saturation). Counter-evidence: the morning bansuri Short has 8.0K views in 3 days, and morning bansuri is the breakout format on competitor channels in Dec 2026. Needs the user's decision before approval.",
+  "gate_overrides": "NOT YET APPROVED BY USER. brief_gate 2026-12-27 verdict FAIL on two checks. (1) packaging_clone - same instrument and format 4 days after 'Mental Peace Music | Gentle Bansuri | 1.5 Hours' (2026-12-24). Still stands. (2) track_record FLOP - Bansuri x morning x 1.5hr: n=14, median 76 views. RECHECKED 2026-12-27 and NOT VALID AS STATED: the warehouse snapshot is from 2026-12-05 and its views column is a trailing-28-day figure, not lifetime. Lifetime views for the same 14 videos (Analytics API, 2026-12-27): median 2,090 (range 513 to 89,760), which is MODEST on the gate's own thresholds (weak 1,500, good 8,000). On engaged views the median is 774. The five most recent morning Bansuri 1.5-hour uploads (Oct 26 to Dec 24) have 372 to 1,153 views, the same range as every other recent 1.5-hour upload. Warning: lead B overlaps in concept with a live morning-focus video from 258 days ago. brief_check is clean. Needs the user's decision before approval.",
   "measurement_note": "Day-7 read (2027-01-04): impressions and thumbnail click-through since publish (recent 1.5-hour uploads: 6-8K impressions at 2.5-2.8% CTR; target 15K impressions and 4% CTR), views in the first 3 and 7 days against the 1.5-hour range since mid-November (300-700 in 3 days), AVD% at matched age (16-18% on recent uploads), title test result, search views, views arriving from the Short's related-video link.",
   "context_note": "2026-12-27 data review: surge since Dec 20 is Browse on 'Morning Energy Music' and 'Sitar for Dopamine Reset'; 95% of views are from non-subscribers; December long uploads total about 12.4K views. 10 short-vs-long title tests: 8 undecided, 2 won by short commands ('Breathe Easier', 'Close Your Eyes Now'). Competitors (vidIQ outliers, Dec 2026): morning bansuri is the breakout format - Shunya SoundScapes 'Morning in a Whisper' 30.6K views (25x its channel norm), 'Morning Raga Hour' 15K (11x), 'Morning Cortisol Calm' 13K (10x); Soulful Breathscape 'Morning Cortisol Reset' 106K (9.4x). Those run 42-78 minutes with long outcome-led titles.",
   "pending": [
-    "USER: decide on the two brief_gate FAILs (packaging clone of Dec 24, Bansuri x morning x 1.5hr track record) - see gate_overrides",
+    "USER: decide on the brief_gate packaging-clone FAIL (Bansuri 1.5hr on Dec 24); track-record FAIL rechecked and not valid as stated - see gate_overrides",
     "USER: confirm title B wording",
-    "USER: thumbnail design and text (draft text: PHONE CAN WAIT)",
+    "USER: thumbnail design and text (draft text: EASE INTO THE DAY)",
     "USER: confirm raga (draft: Ahir Bhairav) and generate the music to the music_direction spec",
     "Run tools/claim_check.py on the Bansuri clips before render",
     "Launch Test & compare at publish: TITLE A vs TITLE B, one fixed thumbnail",
