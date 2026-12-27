@@ -1,0 +1,88 @@
+{
+  "status": "PENDING_REVIEW",
+  "locked": false,
+  "created_at": "2026-12-27",
+  "spent": false,
+  "id": "v_2026-12-30_thankful_morning_sitar",
+  "planned_date": "2026-12-30",
+  "planned_slot": "06:30 IST AM · Wed",
+  "hypothesis_id": "",
+  "lane": "morning",
+  "daypart": "morning",
+  "instrument": "Sitar",
+  "raga": "Deshkar",
+  "title": "Thankful Morning Music | Gentle Sitar | 1.5 Hours",
+  "title_variants": {
+    "A": "Thankful Morning Music | Gentle Sitar | 1.5 Hours",
+    "B": "Abundance Music | Gentle Sitar | 1.5 Hours"
+  },
+  "title_note": "Theme pair agreed with user 2026-12-27 after the user rejected two gratitude titles against each other (A/B must differ by idea, not wording). Only the opening phrase differs. Exact titles proposed by Claude; user chose the B thumbnail text to go with them.",
+  "validated_keywords": [
+    "Title A - VidIQ title score 79 (2026-12-27); 'thankful morning music' itself not keyword-scored, related 'morning gratitude music' 60 (banked 2026-06-17)",
+    "Title B - VidIQ title score 79 (2026-12-27)",
+    "Lead B 'abundance music' - VidIQ 74, about 102K searches/month, competition 28, US 29% of searches, demand -39% (2026-12-27)"
+  ],
+  "ab_design": "TITLE + THUMBNAIL test, two matched packages. A = gratitude (Thankful Morning Music / THANKFUL FOR TODAY); B = affirmation (Abundance Music / ATTRACT ABUNDANCE). Same instrument, format, length and image; only the opening title phrase and thumbnail text change. Reads which THEME wins; cannot separate title from thumbnail text.",
+  "thumbnail_text_main": "THANKFUL FOR TODAY",
+  "thumbnail_text_variants": [
+    {
+      "label": "A (gratitude)",
+      "text": "THANKFUL FOR TODAY",
+      "strategy": "Goes with title A. User asked for a text related to 'grateful today'; 'GRATEFUL TODAY' itself is on the Dec 8 gratitude video. No earlier use found in the repo."
+    },
+    {
+      "label": "B (affirmation)",
+      "text": "ATTRACT ABUNDANCE",
+      "strategy": "Goes with title B. Chosen by user 2026-12-27. No earlier use found in the repo. Risk: may read as money/manifestation."
+    }
+  ],
+  "thumbnail_prompt": "IMAGE (make once, use for both arms; only the text changes). A: 16:9 YouTube thumbnail, painted Indian miniature style. An older man in a white kurta and shawl stands on a rooftop terrace on the left, large in frame, hands folded, eyes closed, facing a low golden sunrise over quiet old-city rooftops. A sitar rests beside him against a low wall. Warm gold, cream and soft blue, uncluttered. The right half is pale open sky with large dark green serif text on two lines: \"THANKFUL FOR TODAY\". Thin floral border. || B: identical image, text replaced with: \"ATTRACT ABUNDANCE\".",
+  "thumbnail_style": "Draft image, not yet confirmed by user. Usual painted look, but NOT a woman in a sari seated on the left with flowers: 'Morning Gratitude Music', 'Wake Up Grateful' and 'Gratitude Music' all use that. Keep clearly different from Monday's lakeside bansuri player.",
+  "playlists": [
+    "Morning Energy",
+    "Meditation"
+  ],
+  "playlist_placement": "Morning Energy playlist: lower half, never adjacent to 'Morning Energy Music'. Meditation: mid-list, not adjacent to Monday's upload.",
+  "routing_note": "DRAFT: end screen -> 'Morning Gratitude Music | Indian Classical | 1.5 Hours' (same theme, rising: about 22 to 72 views/day between Dec 10-14 and Dec 20-24). Tuesday's gratitude Short should link here once this is live.",
+  "music_direction": "Sitar in Raga Deshkar: a bright, open morning raga; clear warm sitar tone, gentle flowing phrases with space between them, steady tanpura drone, no percussion, about 66 BPM. Thankful and hopeful, not energetic, not sleepy. Melody present within 15 seconds, sound from 0:00, no drone-only opening. Raga is a draft choice (Deshkar used once before, on the Nov 17 Santoor yoga video; Ahir Bhairav is Monday; Bilawal was the Dec 21 sitar).",
+  "suno_prompt": "Instrumental only, no vocals, no humming - gentle Indian classical sitar in Raga Deshkar, clear warm tone with flowing phrases and space between them, steady tanpura drone, no percussion, 66 BPM, bright thankful hopeful sunrise mood, seamless loop.",
+  "experiment": "wk_2026-12-28: no new hypothesis. Question: does gratitude or affirmation/abundance pull better while the May catalogue videos are surging?",
+  "production_spec": {
+    "duration_minutes": 90,
+    "format": "1.5hr",
+    "publish": "2026-12-30 06:30 IST",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "runtime_note": "90 min.",
+  "slot_note": "Wed 06:30 IST chosen by user 2026-12-27 over Tue 19:00. Last Wednesday-morning long upload was Nov 25.",
+  "gate_overrides": "NOT YET APPROVED BY USER. brief_gate 2026-12-27 verdict FAIL on two checks. (1) packaging_clone - same instrument and format 9 days after 'Attract Positive Energy | Gentle Sitar | 1.5 Hours' (2026-12-21). Stands; theme B is also close to it. (2) track_record FLOP - Sitar x morning x 1.5hr: n=13, median 180 views. NOT VALID AS STATED: based on the stale 2026-12-05 trailing-28-day snapshot. Lifetime views for the same 13 videos (Analytics API, 2026-12-27): median 1,865 (range 994 to 3,432,476), MODEST on the gate's thresholds. brief_check is clean. Needs the user's decision before approval.",
+  "measurement_note": "Day-7 read (2027-01-06): impressions and click-through (recent 1.5-hour uploads: 6-8K impressions at 2.5-2.8% CTR; target 15K and 4%), first-7-day views against the recent morning median of 702, A/B result, search views on 'abundance', and whether 'Morning Gratitude Music' keeps rising.",
+  "context_note": "Lifetime views 2026-12-27: 'Morning Gratitude Music' 12,309 (RPM $9.39, highest of 17 gratitude/peace/positivity videos checked), 'Wake Up Grateful | Sitar' 3,510, 'Gratitude Music | Soft Morning Flute' 1,153, 'Inner Peace Music' 2,134 (Sarangi) and 1,540 (Flute & Sitar).",
+  "pending": [
+    "USER: accept or reject the brief_gate packaging-clone FAIL (Sitar 1.5hr on Dec 21) - see gate_overrides",
+    "USER: confirm the thumbnail image idea, then generate one image with two text versions",
+    "USER: confirm raga (draft: Deshkar) and generate the music to the music_direction spec",
+    "Launch Test & compare at publish: title + thumbnail, A package vs B package",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description before publishing (VIDEO_ID placeholder)",
+    "End screen + playlist slot per routing_note",
+    "Log both Test & compare arms to ab_raw_data.csv at publish",
+    "d7 read 2027-01-06"
+  ],
+  "tags": [
+    "thankful morning music",
+    "morning gratitude music",
+    "abundance music",
+    "gratitude music",
+    "positive morning music",
+    "sitar music",
+    "sitar instrumental",
+    "morning sitar",
+    "raga deshkar",
+    "indian classical music",
+    "morning meditation music",
+    "raga focus"
+  ],
+  "description": "Thankful Morning Music | Gentle Sitar | 1.5 Hours\n\nBefore the day asks for anything, take a moment to be thankful for it.\n\nNinety minutes of gentle sitar over a steady tanpura drone: bright, open phrases with room to breathe, made for a grateful, hopeful start and a feeling of abundance that stays with you through the day.\n\n▶ Keep going - the full Meditation Music playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199nvhUBCx5L9ROrDP44H4JzN\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for gratitude practice, positive affirmations, journaling, meditation and a calm start to the day.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Sitar with tanpura drone\nRaga: Deshkar\nStyle: Indian classical instrumental, gentle and bright\nMood: Thankful, hopeful, open\nAtmosphere: Sunrise, a quiet rooftop, folded hands\nDuration: 1 hour 30 minutes\n\n⏱ CHAPTERS\n0:00 First light\n9:00 A quiet thank you\n18:00 Open sky\n27:00 Warm sun\n36:00 Enough for today\n45:00 Good thoughts\n54:00 Steady heart\n1:03:00 Room to grow\n1:12:00 Hopeful\n1:21:00 Carry it with you\n\n⏱ BEST FOR\n• Gratitude practice and journaling\n• Positive affirmations\n• Morning meditation and yoga\n• A calm, hopeful start to the day\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#Gratitude #MorningMusic #Abundance #SitarMusic #IndianClassicalMusic"
+}
