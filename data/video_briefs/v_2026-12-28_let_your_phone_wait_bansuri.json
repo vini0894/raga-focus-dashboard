@@ -1,0 +1,91 @@
+{
+  "status": "PENDING_REVIEW",
+  "locked": false,
+  "created_at": "2026-12-27",
+  "spent": false,
+  "id": "v_2026-12-28_let_your_phone_wait_bansuri",
+  "planned_date": "2026-12-28",
+  "planned_slot": "06:30 IST AM · Mon",
+  "hypothesis_id": "",
+  "lane": "morning",
+  "daypart": "morning",
+  "instrument": "Bansuri",
+  "raga": "Ahir Bhairav",
+  "title": "Let Your Phone Wait | Morning Flute Music | 1.5 Hours",
+  "title_variants": {
+    "A": "Let Your Phone Wait | Morning Flute Music | 1.5 Hours",
+    "B": "Morning Bansuri Music | A Calm, Slow Start to the Day | 1.5 Hours"
+  },
+  "title_note": "Title A given by user 2026-12-27. Title B drafted 2026-12-27 after the user asked for 'Bansuri' in place of 'Flute' in B; B is NOT yet confirmed by the user. Rule (user, 2026-12-27 and 2026-12-20): Bansuri and Flute are the same instrument, never both in one title. Neither title reuses a hero-video lead ('Morning Energy Music', 'Sitar Music to Start Your Morning Right').",
+  "validated_keywords": [
+    "Title A - VidIQ title score not run on the final wording; near variants 'Let Your Phone Wait | Soft Bansuri' 95 and \"Don't Check Your Phone Yet | Soft Morning Flute\" 92 (2026-12-27)",
+    "Title B - VidIQ title score 92 (2026-12-27)",
+    "Keyword bank not consulted for 'morning flute music' / 'morning bansuri music'"
+  ],
+  "ab_design": "TITLE test, one fixed thumbnail. A = short command hook first, then a searchable phrase; B = plain searchable title in the style of the hero videos, no hook. Not a short-vs-long test (both are similar length). Known confound: A says Flute, B says Bansuri, so a win for either cannot be pinned on the hook alone.",
+  "thumbnail_text_main": "PHONE CAN WAIT",
+  "thumbnail_text_variants": [
+    {
+      "label": "Main (draft)",
+      "text": "PHONE CAN WAIT",
+      "strategy": "DRAFT, not locked by user. Carries the hook so the thumbnail and title A say one thing. Must look clearly different from the Short 'Play This Before You Check Your Phone' (same home-feed surface)."
+    },
+    {
+      "label": "Alternate",
+      "text": "SLOW MORNING",
+      "strategy": "DRAFT alternate with no phone reference, fits title B."
+    }
+  ],
+  "thumbnail_prompt": "Draft (text and image not locked by user): 16:9 YouTube thumbnail in the usual Raga Focus painted miniature look. Early morning light through a window, a single person, the listener not a musician, sitting with a cup of tea and looking out at the sunrise, a phone lying face down and untouched on the table beside them. Calm, uncluttered, warm gold and soft blue. No instrument being played. Clearly different composition from the Short's thumbnail. Text: \"PHONE CAN WAIT\".",
+  "thumbnail_style": "NOT SPECIFIED by user. Draft assumes the usual painted look, showing the listener.",
+  "playlists": [
+    "Morning Energy",
+    "Meditation"
+  ],
+  "playlist_placement": "Morning Energy playlist: lower half, never adjacent to 'Morning Energy Music'. Meditation: mid-list.",
+  "routing_note": "DRAFT: end screen -> 'Sitar Music to Start Your Morning Right' (morning hero routing; NOT 'Morning Energy Music'). After publish: repoint the related video on the Short 'Play This Before You Check Your Phone | Morning Bansuri' from 'Gratitude Music' to this video (that link drew 4 views through Dec 24).",
+  "music_direction": "Bansuri in Raga Ahir Bhairav: early-morning raga, calm and gently awakening, with its characteristic komal re and komal ni; warm breathy low-to-mid register, slow unhurried phrases with space between them, steady tanpura drone, no percussion, about 60 BPM. Awake but not energetic. Melody present within 15 seconds, sound from 0:00, no drone-only opening. Raga is a draft choice (Bilawal used Dec 8, Bhupali Dec 24).",
+  "suno_prompt": "Instrumental only, no vocals, no humming - gentle Indian classical bansuri bamboo flute in Raga Ahir Bhairav, warm breathy low-to-mid register with slow unhurried phrases and space between them, steady tanpura drone, no percussion, 60 BPM, calm early-morning sunrise mood, seamless loop.",
+  "experiment": "wk_2026-12-28: no new hypothesis. Built on the Short 'Play This Before You Check Your Phone' (8.0K views in 3 days, best December upload). Secondary read: hook-first title (A) against a plain searchable title (B).",
+  "production_spec": {
+    "duration_minutes": 90,
+    "format": "1.5hr",
+    "publish": "2026-12-28 06:30 IST",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "runtime_note": "90 min.",
+  "slot_note": "Mon 06:30 IST finalised by user 2026-12-27. Matches the channel's usual Monday morning slot; no Sunday upload. Rest of the week is decided after this video.",
+  "gate_overrides": "NOT YET APPROVED BY USER. brief_gate 2026-12-27 verdict FAIL on two checks: (1) packaging_clone - same instrument and format 4 days after 'Mental Peace Music | Gentle Bansuri | 1.5 Hours' (2026-12-24); (2) track_record FLOP - Bansuri x morning x 1.5hr: n=14, median 76 views, CTR 3.86%, AVD 28.5% (trailing-28d basis, which understates older videos). Warning: lead B overlaps in concept with a live morning-focus video from 258 days ago. brief_check is clean (no reuse or saturation). Counter-evidence: the morning bansuri Short has 8.0K views in 3 days, and morning bansuri is the breakout format on competitor channels in Dec 2026. Needs the user's decision before approval.",
+  "measurement_note": "Day-7 read (2027-01-04): impressions and thumbnail click-through since publish (recent 1.5-hour uploads: 6-8K impressions at 2.5-2.8% CTR; target 15K impressions and 4% CTR), views in the first 3 and 7 days against the 1.5-hour range since mid-November (300-700 in 3 days), AVD% at matched age (16-18% on recent uploads), title test result, search views, views arriving from the Short's related-video link.",
+  "context_note": "2026-12-27 data review: surge since Dec 20 is Browse on 'Morning Energy Music' and 'Sitar for Dopamine Reset'; 95% of views are from non-subscribers; December long uploads total about 12.4K views. 10 short-vs-long title tests: 8 undecided, 2 won by short commands ('Breathe Easier', 'Close Your Eyes Now'). Competitors (vidIQ outliers, Dec 2026): morning bansuri is the breakout format - Shunya SoundScapes 'Morning in a Whisper' 30.6K views (25x its channel norm), 'Morning Raga Hour' 15K (11x), 'Morning Cortisol Calm' 13K (10x); Soulful Breathscape 'Morning Cortisol Reset' 106K (9.4x). Those run 42-78 minutes with long outcome-led titles.",
+  "pending": [
+    "USER: decide on the two brief_gate FAILs (packaging clone of Dec 24, Bansuri x morning x 1.5hr track record) - see gate_overrides",
+    "USER: confirm title B wording",
+    "USER: thumbnail design and text (draft text: PHONE CAN WAIT)",
+    "USER: confirm raga (draft: Ahir Bhairav) and generate the music to the music_direction spec",
+    "Run tools/claim_check.py on the Bansuri clips before render",
+    "Launch Test & compare at publish: TITLE A vs TITLE B, one fixed thumbnail",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description before publishing (VIDEO_ID placeholder)",
+    "End screen + playlist slot per routing_note",
+    "After publish: repoint the Short's related video to this video",
+    "Log both Test & compare arms to ab_raw_data.csv at publish",
+    "d7 read 2027-01-04"
+  ],
+  "tags": [
+    "morning flute music",
+    "morning bansuri music",
+    "calm morning music",
+    "slow morning music",
+    "morning meditation music",
+    "bansuri",
+    "indian flute music",
+    "bamboo flute music",
+    "raga ahir bhairav",
+    "indian classical music",
+    "relaxing flute music",
+    "raga focus"
+  ],
+  "description": "Let Your Phone Wait | Morning Flute Music | 1.5 Hours\n\nBefore the messages, the news and the noise: give yourself a quiet start.\n\nNinety minutes of soft bansuri, the Indian bamboo flute, over a steady tanpura drone: slow, warm phrases with room to breathe, made for a calm, unhurried morning before you pick up your phone.\n\n▶ Keep going - the full Meditation Music playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199nvhUBCx5L9ROrDP44H4JzN\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for a slow morning, morning tea or coffee, stretching, journaling and a calm start to the day.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Bansuri (Indian bamboo flute) with tanpura drone\nRaga: Ahir Bhairav\nStyle: Indian classical instrumental, calming\nMood: Calm, warm, gently awake\nAtmosphere: First light, a warm cup, a quiet room\nDuration: 1 hour 30 minutes\n\n⏱ CHAPTERS\n0:00 First light\n9:00 Slow breath\n18:00 Waking gently\n27:00 A warm cup\n36:00 Open window\n45:00 Quiet mind\n54:00 Steady ground\n1:03:00 Clear head\n1:12:00 Ready\n1:21:00 Stay a while\n\n⏱ BEST FOR\n• A slow, phone-free morning\n• Morning tea or coffee\n• Stretching, yoga and breathing practice\n• Journaling and morning pages\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#MorningMusic #FluteMusic #Bansuri #IndianClassicalMusic #CalmMorning"
+}
