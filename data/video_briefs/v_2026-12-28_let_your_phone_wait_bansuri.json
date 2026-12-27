@@ -14,12 +14,12 @@
   "title": "Let Your Phone Wait | Morning Flute Music | 1.5 Hours",
   "title_variants": {
     "A": "Let Your Phone Wait | Morning Flute Music | 1.5 Hours",
-    "B": "Morning Cortisol Reset | Calm Bansuri Music | 1.5 Hours"
+    "B": "Morning Cortisol Reset Music | Calm Bansuri Instrumental | 1.5 Hours"
   },
-  "title_note": "Title A given by user 2026-12-27. Title B changed 2026-12-27 to carry the cortisol keyword after the user asked for one; exact B wording drafted by Claude and NOT yet confirmed by the user. Rule (user, 2026-12-27 and 2026-12-20): Bansuri and Flute are the same instrument, never both in one title. Neither title reuses a hero-video lead. Channel has used cortisol leads before without a breakout ('Morning Cortisol Reset 🌿 Bansuri Therapy' 2,410 lifetime views, 'Lower Your Cortisol | Sitar' 1,059, 'Morning Cortisol Detox | Tanpura' 962, 'Morning Cortisol Calm | Bansuri' 730); brief_check 2026-12-27 reports B clean against the live catalogue.",
+  "title_note": "Title A given by user 2026-12-27. Title B set by user 2026-12-27 ('Morning Cortisol Reset Music | Calm Bansuri Instrumental'; '| 1.5 Hours' kept to match title A and the channel's format). Rule (user, 2026-12-27 and 2026-12-20): Bansuri and Flute are the same instrument, never both in one title. Neither title reuses a hero-video lead. Cortisol titles on the channel, lifetime views 2026-12-27: 'Calm Music | Sitar for Cortisol Reset' 32,816; 'Cortisol Detox Music | Bansuri & Tanpura' 4,536; 'Morning Cortisol Reset 🌿 Bansuri Therapy' 2,410; 'Sitar for Cortisol Reset' 1,833; 'Cortisol Detox Music | Bansuri Raga Bhairavi' 1,686; 'Lower Your Cortisol | Sitar' 1,059; 'Morning Cortisol Detox | Tanpura' 962; 'Morning Cortisol Calm | Bansuri' 730. brief_check 2026-12-27 reports B clean against the live catalogue.",
   "validated_keywords": [
     "Title A - VidIQ title score not run on the final wording; near variants 'Let Your Phone Wait | Soft Bansuri' 95 and \"Don't Check Your Phone Yet | Soft Morning Flute\" 92 (2026-12-27)",
-    "Title B - VidIQ title score 83 (2026-12-27)",
+    "Title B - VidIQ title score 81 (2026-12-27)",
     "Lead B 'cortisol reset' - VidIQ 61 (banked 2026-05-11); 'cortisol' 65 (banked 2026-05-03)"
   ],
   "ab_design": "TITLE test, one fixed thumbnail. A = short command hook first, then a searchable phrase; B = the 'morning cortisol reset' keyword that is breaking out on competitor channels (Soulful Breathscape 106K, Shunya SoundScapes 13K, Dec 2026), no hook. Known confound: A says Flute, B says Bansuri.",
@@ -62,7 +62,6 @@
   "pending": [
     "USER: decide on the brief_gate packaging-clone FAIL (Bansuri 1.5hr on Dec 24); track-record FAIL rechecked and not valid as stated - see gate_overrides",
     "USER: thumbnail design (text locked: EASE INTO THE DAY)",
-    "USER: confirm title B wording (Morning Cortisol Reset | Calm Bansuri Music | 1.5 Hours)",
     "USER: confirm raga (draft: Ahir Bhairav) and generate the music to the music_direction spec",
     "Run tools/claim_check.py on the Bansuri clips before render",
     "Launch Test & compare at publish: TITLE A vs TITLE B, one fixed thumbnail",
