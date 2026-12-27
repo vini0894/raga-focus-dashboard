@@ -11,18 +11,18 @@
   "daypart": "morning",
   "instrument": "Bansuri",
   "raga": "Ahir Bhairav",
-  "title": "Let Your Phone Wait | Morning Flute Music | 1.5 Hours",
+  "title": "Morning Cortisol Reset Music | Calm Bansuri Instrumental | 1.5 Hours",
   "title_variants": {
-    "A": "Let Your Phone Wait | Morning Flute Music | 1.5 Hours",
-    "B": "Morning Cortisol Reset Music | Calm Bansuri Instrumental | 1.5 Hours"
+    "A": "Morning Cortisol Reset Music | Calm Bansuri Instrumental | 1.5 Hours",
+    "B": "Let Your Phone Wait | Morning Flute Music | 1.5 Hours"
   },
-  "title_note": "Title A given by user 2026-12-27. Title B set by user 2026-12-27 ('Morning Cortisol Reset Music | Calm Bansuri Instrumental'; '| 1.5 Hours' kept to match title A and the channel's format). Rule (user, 2026-12-27 and 2026-12-20): Bansuri and Flute are the same instrument, never both in one title. Neither title reuses a hero-video lead. Cortisol titles on the channel, lifetime views 2026-12-27: 'Calm Music | Sitar for Cortisol Reset' 32,816; 'Cortisol Detox Music | Bansuri & Tanpura' 4,536; 'Morning Cortisol Reset 🌿 Bansuri Therapy' 2,410; 'Sitar for Cortisol Reset' 1,833; 'Cortisol Detox Music | Bansuri Raga Bhairavi' 1,686; 'Lower Your Cortisol | Sitar' 1,059; 'Morning Cortisol Detox | Tanpura' 962; 'Morning Cortisol Calm | Bansuri' 730. brief_check 2026-12-27 reports B clean against the live catalogue.",
+  "title_note": "Both titles set by user 2026-12-27; A and B swapped by user the same day, so the cortisol title is now A (the live title) and the phone-hook title is B. '| 1.5 Hours' kept on both to match the channel's format. Brief id still carries the earlier A ('let_your_phone_wait') and was not renamed. Rule (user, 2026-12-27 and 2026-12-20): Bansuri and Flute are the same instrument, never both in one title. Neither title reuses a hero-video lead. Cortisol titles on the channel, lifetime views 2026-12-27: 'Calm Music | Sitar for Cortisol Reset' 32,816; 'Cortisol Detox Music | Bansuri & Tanpura' 4,536; 'Morning Cortisol Reset 🌿 Bansuri Therapy' 2,410; 'Sitar for Cortisol Reset' 1,833; 'Cortisol Detox Music | Bansuri Raga Bhairavi' 1,686; 'Lower Your Cortisol | Sitar' 1,059; 'Morning Cortisol Detox | Tanpura' 962; 'Morning Cortisol Calm | Bansuri' 730. brief_check 2026-12-27 reports both titles clean against the live catalogue.",
   "validated_keywords": [
-    "Title A - VidIQ title score not run on the final wording; near variants 'Let Your Phone Wait | Soft Bansuri' 95 and \"Don't Check Your Phone Yet | Soft Morning Flute\" 92 (2026-12-27)",
-    "Title B - VidIQ title score 81 (2026-12-27)",
-    "Lead B 'cortisol reset' - VidIQ 61 (banked 2026-05-11); 'cortisol' 65 (banked 2026-05-03)"
+    "Title A - VidIQ title score 81 (2026-12-27)",
+    "Lead A 'cortisol reset' - VidIQ 61 (banked 2026-05-11); 'cortisol' 65 (banked 2026-05-03)",
+    "Title B - VidIQ title score not run on the final wording; near variants 'Let Your Phone Wait | Soft Bansuri' 95 and \"Don't Check Your Phone Yet | Soft Morning Flute\" 92 (2026-12-27)"
   ],
-  "ab_design": "TITLE test, one fixed thumbnail. A = short command hook first, then a searchable phrase; B = the 'morning cortisol reset' keyword that is breaking out on competitor channels (Soulful Breathscape 106K, Shunya SoundScapes 13K, Dec 2026), no hook. Known confound: A says Flute, B says Bansuri.",
+  "ab_design": "TITLE test, one fixed thumbnail. A = the 'morning cortisol reset' keyword that is breaking out on competitor channels (Soulful Breathscape 106K, Shunya SoundScapes 13K, Dec 2026), no hook; B = short command hook first, then a searchable phrase. Known confound: A says Bansuri, B says Flute.",
   "thumbnail_text_main": "EASE INTO THE DAY",
   "thumbnail_text_variants": [
     {
@@ -46,7 +46,7 @@
   "routing_note": "DRAFT: end screen -> 'Sitar Music to Start Your Morning Right' (morning hero routing; NOT 'Morning Energy Music'). After publish: repoint the related video on the Short 'Play This Before You Check Your Phone | Morning Bansuri' from 'Gratitude Music' to this video (that link drew 4 views through Dec 24).",
   "music_direction": "Bansuri in Raga Ahir Bhairav: early-morning raga, calm and gently awakening, with its characteristic komal re and komal ni; warm breathy low-to-mid register, slow unhurried phrases with space between them, steady tanpura drone, no percussion, about 60 BPM. Awake but not energetic. Melody present within 15 seconds, sound from 0:00, no drone-only opening. Raga is a draft choice (Bilawal used Dec 8, Bhupali Dec 24). Ahir Bhairav was used once before on a morning Bansuri video ('Morning Stress Reset', 858 lifetime views).",
   "suno_prompt": "Instrumental only, no vocals, no humming - gentle Indian classical bansuri bamboo flute in Raga Ahir Bhairav, warm breathy low-to-mid register with slow unhurried phrases and space between them, steady tanpura drone, no percussion, 60 BPM, calm early-morning sunrise mood, seamless loop.",
-  "experiment": "wk_2026-12-28: no new hypothesis. Built on the Short 'Play This Before You Check Your Phone' (8.0K views in 3 days, best December upload). Secondary read: hook-first title (A) against the competitor 'morning cortisol reset' keyword (B).",
+  "experiment": "wk_2026-12-28: no new hypothesis. Secondary read: the competitor 'morning cortisol reset' keyword (A) against a hook-first title built on the Short 'Play This Before You Check Your Phone' (B; the Short has 8.0K views in 3 days, best December upload).",
   "production_spec": {
     "duration_minutes": 90,
     "format": "1.5hr",
@@ -56,7 +56,7 @@
   },
   "runtime_note": "90 min.",
   "slot_note": "Mon 06:30 IST finalised by user 2026-12-27. Matches the channel's usual Monday morning slot; no Sunday upload. Rest of the week is decided after this video.",
-  "gate_overrides": "NOT YET APPROVED BY USER. brief_gate 2026-12-27 verdict FAIL on two checks. (1) packaging_clone - same instrument and format 4 days after 'Mental Peace Music | Gentle Bansuri | 1.5 Hours' (2026-12-24). Still stands. (2) track_record FLOP - Bansuri x morning x 1.5hr: n=14, median 76 views. RECHECKED 2026-12-27 and NOT VALID AS STATED: the warehouse snapshot is from 2026-12-05 and its views column is a trailing-28-day figure, not lifetime. Lifetime views for the same 14 videos (Analytics API, 2026-12-27): median 2,090 (range 513 to 89,760), which is MODEST on the gate's own thresholds (weak 1,500, good 8,000). On engaged views the median is 774. The five most recent morning Bansuri 1.5-hour uploads (Oct 26 to Dec 24) have 372 to 1,153 views, the same range as every other recent 1.5-hour upload. Warning (gate re-run on final titles 2026-12-27): lead B is the same concept as the live 'Morning Cortisol Reset 🌿 Bansuri Therapy...' published 89 days ago (2,410 lifetime views). brief_check is clean. Needs the user's decision before approval.",
+  "gate_overrides": "NOT YET APPROVED BY USER. brief_gate 2026-12-27 verdict FAIL on two checks. (1) packaging_clone - same instrument and format 4 days after 'Mental Peace Music | Gentle Bansuri | 1.5 Hours' (2026-12-24). Still stands. (2) track_record FLOP - Bansuri x morning x 1.5hr: n=14, median 76 views. RECHECKED 2026-12-27 and NOT VALID AS STATED: the warehouse snapshot is from 2026-12-05 and its views column is a trailing-28-day figure, not lifetime. Lifetime views for the same 14 videos (Analytics API, 2026-12-27): median 2,090 (range 513 to 89,760), which is MODEST on the gate's own thresholds (weak 1,500, good 8,000). On engaged views the median is 774. The five most recent morning Bansuri 1.5-hour uploads (Oct 26 to Dec 24) have 372 to 1,153 views, the same range as every other recent 1.5-hour upload. Warning (gate re-run on final titles 2026-12-27): lead A (the cortisol title, was B before the swap) is the same concept as the live 'Morning Cortisol Reset 🌿 Bansuri Therapy...' published 89 days ago (2,410 lifetime views). brief_check is clean. Needs the user's decision before approval.",
   "measurement_note": "Day-7 read (2027-01-04): impressions and thumbnail click-through since publish (recent 1.5-hour uploads: 6-8K impressions at 2.5-2.8% CTR; target 15K impressions and 4% CTR), views in the first 3 and 7 days against the 1.5-hour range since mid-November (300-700 in 3 days), AVD% at matched age (16-18% on recent uploads), title test result, search views, views arriving from the Short's related-video link.",
   "context_note": "2026-12-27 data review: surge since Dec 20 is Browse on 'Morning Energy Music' and 'Sitar for Dopamine Reset'; 95% of views are from non-subscribers; December long uploads total about 12.4K views. 10 short-vs-long title tests: 8 undecided, 2 won by short commands ('Breathe Easier', 'Close Your Eyes Now'). Competitors (vidIQ outliers, Dec 2026): morning bansuri is the breakout format - Shunya SoundScapes 'Morning in a Whisper' 30.6K views (25x its channel norm), 'Morning Raga Hour' 15K (11x), 'Morning Cortisol Calm' 13K (10x); Soulful Breathscape 'Morning Cortisol Reset' 106K (9.4x). Those run 42-78 minutes with long outcome-led titles.",
   "pending": [
@@ -73,10 +73,10 @@
     "d7 read 2027-01-04"
   ],
   "tags": [
+    "morning cortisol reset",
+    "cortisol reset music",
     "morning flute music",
     "morning bansuri music",
-    "cortisol reset music",
-    "morning cortisol reset",
     "calm morning music",
     "calm bansuri instrumental",
     "morning meditation music",
@@ -88,5 +88,5 @@
     "relaxing flute music",
     "raga focus"
   ],
-  "description": "Let Your Phone Wait | Morning Flute Music | 1.5 Hours\n\nBefore the messages, the news and the noise: give yourself a quiet start.\n\nNinety minutes of soft bansuri, the Indian bamboo flute, over a steady tanpura drone: slow, warm phrases with room to breathe, made for a calm, unhurried morning before you pick up your phone. A gentle morning cortisol reset: slow music, slow breath, no rush.\n\n▶ Keep going - the full Meditation Music playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199nvhUBCx5L9ROrDP44H4JzN\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for a slow morning, morning tea or coffee, stretching, journaling and a calm start to the day.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Bansuri (Indian bamboo flute) with tanpura drone\nRaga: Ahir Bhairav\nStyle: Indian classical instrumental, calm bansuri\nMood: Calm, warm, gently awake\nAtmosphere: First light, a warm cup, a quiet room\nDuration: 1 hour 30 minutes\n\n⏱ CHAPTERS\n0:00 First light\n9:00 Slow breath\n18:00 Waking gently\n27:00 A warm cup\n36:00 Open window\n45:00 Quiet mind\n54:00 Steady ground\n1:03:00 Clear head\n1:12:00 Ready\n1:21:00 Stay a while\n\n⏱ BEST FOR\n• A slow, phone-free morning\n• A morning cortisol reset routine\n• Morning tea or coffee\n• Stretching, yoga and breathing practice\n• Journaling and morning pages\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#MorningMusic #CortisolReset #Bansuri #IndianClassicalMusic #CalmMorning"
+  "description": "Morning Cortisol Reset Music | Calm Bansuri Instrumental | 1.5 Hours\n\nA gentle morning cortisol reset: slow music, slow breath, no rush.\n\nNinety minutes of calm bansuri, the Indian bamboo flute, over a steady tanpura drone: slow, warm phrases with room to breathe, made for an unhurried start before the messages, the news and the noise. Let your phone wait.\n\n▶ Keep going - the full Meditation Music playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199nvhUBCx5L9ROrDP44H4JzN\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for a slow morning, morning tea or coffee, stretching, journaling and a calm start to the day.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Bansuri (Indian bamboo flute) with tanpura drone\nRaga: Ahir Bhairav\nStyle: Indian classical instrumental, calm bansuri\nMood: Calm, warm, gently awake\nAtmosphere: First light, a warm cup, a quiet room\nDuration: 1 hour 30 minutes\n\n⏱ CHAPTERS\n0:00 First light\n9:00 Slow breath\n18:00 Waking gently\n27:00 A warm cup\n36:00 Open window\n45:00 Quiet mind\n54:00 Steady ground\n1:03:00 Clear head\n1:12:00 Ready\n1:21:00 Stay a while\n\n⏱ BEST FOR\n• A morning cortisol reset routine\n• A slow, phone-free morning\n• Morning tea or coffee\n• Stretching, yoga and breathing practice\n• Journaling and morning pages\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#MorningMusic #CortisolReset #Bansuri #IndianClassicalMusic #CalmMorning"
 }
