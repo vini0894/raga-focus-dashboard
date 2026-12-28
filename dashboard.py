@@ -1631,6 +1631,10 @@ with tab_briefs:
         "as a parallel view until this one is fully validated."
     )
 
+    # Daily Shorts test: shows through 2027-01-16 (IST), then disappears.
+    if (pd.Timestamp.now(tz="Asia/Kolkata").strftime("%Y-%m-%d")) <= "2027-01-16":
+        st.info("📱 **One Short every day** · around 9 PM IST · Dec 28 to Jan 16")
+
     # ---- Weekly Tentative Plan (reads data/weekly_plans/wk_*.json) ----
     _plan = load_active_weekly_plan()
     if _plan:
