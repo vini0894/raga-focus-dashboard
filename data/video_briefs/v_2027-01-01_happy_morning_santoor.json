@@ -1,0 +1,88 @@
+{
+  "status": "DRAFT",
+  "locked": false,
+  "created_at": "2026-12-28",
+  "spent": false,
+  "id": "v_2027-01-01_happy_morning_santoor",
+  "planned_date": "2027-01-01",
+  "planned_slot": "06:30 IST AM · Fri (conditional)",
+  "hypothesis_id": "",
+  "lane": "morning",
+  "daypart": "morning",
+  "instrument": "Santoor",
+  "raga": "Hamsadhwani",
+  "title": "Happy Morning Music | Bright Instrumental | 1.5 Hours",
+  "title_variants": {
+    "A": "Happy Morning Music | Bright Instrumental | 1.5 Hours",
+    "B": "First Light Music | Soft Instrumental | 1.5 Hours"
+  },
+  "title_note": "Both titles locked by user 2026-12-28. Instrument left out of the titles on purpose (user's question): the Oct 27 test 'Music for Nervous System Regulation' (no instrument) vs 'Nervous System Regulation Music | Santoor Instrumental' ended 51.1% / 48.9%, a tie; word order also differed. Dropped: 'Hopeful Morning Music' ('Hopeful Music' is the B title on the Dec 21 video), 'Good Days Ahead' (too close in meaning to Wednesday's ATTRACT ABUNDANCE).",
+  "validated_keywords": [
+    "Lead A 'happy morning music' - VidIQ 75, about 271K searches/month, competition 33, India 43% / US 10% of searches (2026-12-28)",
+    "Lead B 'first light music' - not keyword-scored; aimed at the Home feed"
+  ],
+  "publish_gate": {
+    "rule": "PUBLISH ONLY IF Thursday's numbers pass. Decide Thu 2026-12-31 at 20:00 IST, from YouTube Studio 'since published' figures.",
+    "monday_total": "Morning Cortisol Reset Music (RKKD_Unx72Q): 1,200 or more views in total",
+    "monday_last_24h": "Same video: 150 or more views in the last 24 hours",
+    "wednesday_total": "Thankful Morning Music / Abundance Music: 600 or more views in total",
+    "decision": "Both Monday checks pass = publish. Only one passes = Wednesday decides. Neither passes = skip and keep the video for another morning.",
+    "basis": "Uploads Nov 30 to Dec 24 (Analytics API, 2026-12-28): best December first four days about 1,000 views; every one under 100 views/day by day four; median about 400 views over the first two days."
+  },
+  "ab_design": "TITLE-ONLY test: one identical thumbnail for both titles. A = a mood people search for (happy morning); B = a quiet dawn feeling aimed at the Home feed. 'Bright' vs 'Soft' differs as well. Reads which IDEA wins.",
+  "thumbnail_text_main": "WAKE UP SMILING",
+  "thumbnail_text_variants": [
+    {
+      "label": "Both titles (same image)",
+      "text": "WAKE UP SMILING",
+      "strategy": "Locked by user 2026-12-28. No earlier use found in the repo. Avoids 'today' / 'the day', which Monday's and Wednesday's thumbnails use."
+    }
+  ],
+  "thumbnail_prompt": "16:9 YouTube thumbnail, 1920x1080, hand-painted traditional Indian miniature style with an ornate floral border on all four sides and warm cream paper texture. On the RIGHT, large in frame (about 45% of the width), an Indian woman in her late twenties has just pushed open the carved wooden shutters of a window. She is shown from the waist up, leaning into the first sunlight with a wide, natural, joyful smile, eyes open and bright. Loose, slightly tousled dark hair, small red bindi, simple coral-pink cotton kurta. Soft pink bougainvillea around the window, two small birds on the sill. Fresh morning palette: clear sky blue, coral pink, cream and soft sunlight. The left half is plain pale-blue morning sky with very large, heavy deep navy serif capitals on three lines: \"WAKE / UP / SMILING\". Keep the bottom-right corner free of important detail for the video length label. AVOID: men, instruments, lake, sun disc, marigolds, folded hands, closed eyes, yellow or green sari, extra text, logos, exaggerated teeth, plastic-looking skin.",
+  "thumbnail_style": "Painted, bordered look, as in Monday's winning package. Blue and coral, open eyes and figure on the right keep it apart from Monday (seated flute player by a lake) and Wednesday (standing, folded hands, marigold). Image not yet approved by user.",
+  "playlists": [
+    "Morning Energy"
+  ],
+  "playlist_placement": "Morning Energy playlist: lower half, never adjacent to 'Morning Energy Music' or Wednesday's upload.",
+  "routing_note": "DRAFT: end screen -> 'Joyful Music | Positive Vibes Music with Santoor | 1 Hour' (same mood and instrument, 50,800 lifetime views). Not yet confirmed by user.",
+  "music_direction": "Santoor in Raga Hamsadhwani: bright and joyful but gentle. Melody within 15 seconds, sound from 0:00. If the tabla sounds busy, regenerate with 'no percussion' in its place (title B promises 'Soft'). Hamsadhwani is traditionally an evening raga: do not call it a morning raga. Last used Sep 23 ('Clear the Mental Clutter', 3,197 views).",
+  "suno_prompt": "Instrumental only, no vocals, no humming - bright gentle Indian classical santoor in Raga Hamsadhwani, soft hammered-dulcimer attack with warm resonant sustain, flowing joyful phrases, steady tanpura drone, very light soft tabla, 78 BPM, sunny happy morning, seamless loop.",
+  "experiment": "PUBLISH ONLY IF Thursday's numbers pass (decide Dec 31, 8 pm IST). Tests a searched mood (Happy Morning) against a Home-feed feeling (First Light).",
+  "production_spec": {
+    "duration_minutes": 90,
+    "format": "1.5hr",
+    "publish": "2027-01-01 06:30 IST, only if publish_gate passes",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "runtime_note": "90 min.",
+  "slot_note": "Fri 06:30 IST, New Year's Day. Conditional slot agreed with user 2026-12-28.",
+  "gate_overrides": "NOT YET OVERRIDDEN. brief_gate 2026-12-28 verdict FAIL on track_record only: Santoor x morning x 1.5hr, n=6, median 228 views. That uses the 2026-12-05 trailing-28-day snapshot. Lifetime views of six santoor morning/uplift uploads picked by hand (may differ from the gate's six): 1,228 / 2,234 / 3,047 / 3,479 / 8,716 / 50,800, with the newest (Nov 2) the lowest. User was told of the flag; publishing depends on publish_gate. lead_fresh[A] warning is this brief matching itself. packaging_clone and brief_check pass.",
+  "measurement_note": "If published, day-7 read 2027-01-08: impressions, click-through, first-7-day views against the recent morning median of 702, and the title test result.",
+  "context_note": "Competitor read 2026-12-28: recent winners are mostly bansuri mornings; few santoor or sitar hits found, so the instrument is a risk.",
+  "pending": [
+    "DECISION: Thu 2026-12-31 20:00 IST, publish or skip per publish_gate",
+    "USER: generate the music (ready by Thursday afternoon)",
+    "USER: generate one thumbnail, used for both titles (ready by Thursday afternoon)",
+    "USER: confirm end screen target",
+    "Launch Test & compare at publish: title only",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description (VIDEO_ID placeholder)",
+    "Log both test arms to ab_raw_data.csv at publish"
+  ],
+  "tags": [
+    "happy morning music",
+    "morning music",
+    "happy instrumental music",
+    "positive morning music",
+    "first light music",
+    "uplifting music",
+    "feel good morning music",
+    "santoor music",
+    "santoor instrumental",
+    "raga hamsadhwani",
+    "indian classical music",
+    "raga focus"
+  ],
+  "description": "Happy Morning Music | Bright Instrumental | 1.5 Hours\n\nA bright, happy start, before the day gets busy.\n\nNinety minutes of gentle Indian santoor over a steady tanpura drone, with a very light touch of tabla: clear, joyful phrases to help you wake up in a good mood and keep it.\n\n▶ Keep going - the full Morning Energy Music playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199l9NGQ0ig-jCkqp0iwI3c7m\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for waking up, morning tea or coffee, breakfast, stretching, getting ready and a cheerful start to the day.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Santoor (Indian hammered dulcimer) with tanpura drone and light tabla\nRaga: Hamsadhwani\nStyle: Indian classical instrumental, bright and gentle\nMood: Happy, light, fresh\nAtmosphere: First light, an open window, a real smile\nDuration: 1 hour 30 minutes\n\n⏱ CHAPTERS\n0:00 First light\n9:00 Open window\n18:00 A small smile\n27:00 Warm sun\n36:00 Light steps\n45:00 Birdsong hour\n54:00 Bright and easy\n1:03:00 Good company\n1:12:00 Glad heart\n1:21:00 Carry it with you\n\n⏱ BEST FOR\n• Waking up in a good mood\n• Morning tea, coffee and breakfast\n• Light stretching and getting ready\n• A cheerful background while you work\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#HappyMusic #MorningMusic #InstrumentalMusic #Santoor #IndianClassicalMusic"
+}
