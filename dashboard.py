@@ -1637,7 +1637,8 @@ with tab_briefs:
 
     # ---- Weekly Tentative Plan (reads data/weekly_plans/wk_*.json) ----
     _plan = load_active_weekly_plan()
-    if _plan:
+    # Hide a plan once its week has ended (IST); the file stays on disk as history.
+    if _plan and _plan.get("week_end", "9999") >= pd.Timestamp.now(tz="Asia/Kolkata").strftime("%Y-%m-%d"):
         _week_id = _plan.get("week_id", "?")
         _start = _plan.get("week_start", "?")
         _end = _plan.get("week_end", "?")
