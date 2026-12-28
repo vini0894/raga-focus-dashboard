@@ -43,8 +43,8 @@
   "playlists": [
     "Morning Energy"
   ],
-  "playlist_placement": "Morning Energy playlist: lower half, never adjacent to 'Morning Energy Music' or Wednesday's upload.",
-  "routing_note": "DRAFT: end screen -> 'Joyful Music | Positive Vibes Music with Santoor | 1 Hour' (same mood and instrument, 50,800 lifetime views). Not yet confirmed by user.",
+  "playlist_placement": "CONFIRMED by user 2026-12-28. Morning Energy playlist: lower half, never adjacent to 'Morning Energy Music' or Wednesday's upload.",
+  "routing_note": "CONFIRMED by user 2026-12-28: end screen -> 'Joyful Music | Positive Vibes Music with Santoor | 1 Hour' (same mood and instrument, 50,800 lifetime views).",
   "music_direction": "Santoor in Raga Hamsadhwani: bright and joyful but gentle. Melody within 15 seconds, sound from 0:00. If the tabla sounds busy, regenerate with 'no percussion' in its place (title B promises 'Soft'). Hamsadhwani is traditionally an evening raga: do not call it a morning raga. Last used Sep 23 ('Clear the Mental Clutter', 3,197 views).",
   "suno_prompt": "Instrumental only, no vocals, no humming - bright gentle Indian classical santoor in Raga Hamsadhwani, soft hammered-dulcimer attack with warm resonant sustain, flowing joyful phrases, steady tanpura drone, very light soft tabla, 78 BPM, sunny happy morning, seamless loop.",
   "experiment": "PUBLISH ONLY IF Thursday's numbers pass (decide Dec 31, 8 pm IST). Tests a searched mood (Happy Morning) against a Home-feed feeling (First Light).",
@@ -64,7 +64,7 @@
     "DECISION: Thu 2026-12-31 20:00 IST, publish or skip per publish_gate",
     "USER: generate the music (ready by Thursday afternoon)",
     "USER: generate one thumbnail, used for both titles (ready by Thursday afternoon)",
-    "USER: confirm end screen target",
+    "Set end screen and playlist slot per routing_note / playlist_placement",
     "Launch Test & compare at publish: title only",
     "AI-disclosure toggle",
     "Paste this video's id into the playlist link in the description (VIDEO_ID placeholder)",
