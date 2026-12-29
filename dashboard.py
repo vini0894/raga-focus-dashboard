@@ -1702,6 +1702,13 @@ with tab_briefs:
         if _hidden_old:
             st.caption(f"📦 {_hidden_old} briefs dated before {BRIEFS_HIDE_BEFORE} are hidden from this view.")
 
+        # Published briefs are not shown here (user rule 2026-12-29). Files stay on disk:
+        # the planning gates read them to catch reused titles and thumbnail text.
+        shipped_statuses = {"PUBLISHED", "COMPLETE"}
+        # A video_id also counts as published, in case the status was never updated.
+        briefs = [b for b in briefs
+                  if b.get("status", "DRAFT") not in shipped_statuses and not b.get("video_id")]
+
         # Compact status strip (single line, only non-zero counts shown bold)
         counts = {}
         for _b in briefs:
@@ -1709,6 +1716,8 @@ with tab_briefs:
             counts[_s] = counts.get(_s, 0) + 1
         _bits = []
         for status in BRIEF_STATUS_VALUES:
+            if status in shipped_statuses:
+                continue
             n = counts.get(status, 0)
             label = status.replace("_", " ").title()
             if n > 0:
@@ -1718,23 +1727,16 @@ with tab_briefs:
         st.markdown("📊 " + "  ·  ".join(_bits), unsafe_allow_html=True)
         st.divider()
 
-        # Split into active vs parked vs shipped
-        shipped_statuses = {"PUBLISHED", "COMPLETE"}
+        # Split into active vs parked
         parked_briefs  = [b for b in briefs if b.get("status") == "PARKED"]
-        active_briefs  = [b for b in briefs if b.get("status", "DRAFT") not in shipped_statuses and b.get("status") != "PARKED"]
-        shipped_briefs = [b for b in briefs if b.get("status", "DRAFT") in shipped_statuses]
+        active_briefs  = [b for b in briefs if b.get("status") != "PARKED"]
 
         # Sort active by planned_date ascending (next-up at top), missing dates last.
-        # Sort shipped by date_shipped descending (most recent first), then planned_date.
         def _sort_key_active(b):
             d = b.get("planned_date") or "9999-12-31"
             return d
-        def _sort_key_shipped(b):
-            d = b.get("date_shipped") or b.get("planned_date") or "0000-01-01"
-            return d
         active_briefs.sort(key=_sort_key_active)
         parked_briefs.sort(key=lambda b: b.get("created_at") or "0000-01-01", reverse=True)
-        shipped_briefs.sort(key=_sort_key_shipped, reverse=True)
 
         def _render_brief_row(b, show_shipped_date=False, is_next=False):
             with st.container():
@@ -2011,19 +2013,6 @@ with tab_briefs:
             with st.expander(f"🅿️ Parked ({len(parked_briefs)}) — off-calendar, saved for later", expanded=False):
                 for b in parked_briefs:
                     _render_brief_row(b)
-
-        # Shipped briefs (collapsed) — only show last 5 days; older are hidden
-        if shipped_briefs:
-            from datetime import date as _date, timedelta as _td
-            _cutoff = (_date.today() - _td(days=5)).isoformat()
-            shipped_recent = [b for b in shipped_briefs if (b.get("date_shipped") or b.get("planned_date") or "0000-01-01") >= _cutoff]
-            shipped_hidden_count = len(shipped_briefs) - len(shipped_recent)
-            if shipped_recent:
-                with st.expander(f"✅ Shipped — last 5 days ({len(shipped_recent)})", expanded=False):
-                    for b in shipped_recent:
-                        _render_brief_row(b, show_shipped_date=True)
-            if shipped_hidden_count:
-                st.caption(f"📦 {shipped_hidden_count} older shipped briefs hidden (>5 days)")
 
     st.divider()
     st.caption(

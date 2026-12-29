@@ -1,0 +1,80 @@
+{
+  "status": "DRAFT",
+  "locked": false,
+  "created_at": "2026-12-29",
+  "spent": false,
+  "id": "v_2027-01-02_stay_asleep_bansuri_3hr",
+  "planned_date": "2027-01-02",
+  "planned_slot": "19:00 IST PM · Sat",
+  "hypothesis_id": "",
+  "lane": "sleep",
+  "daypart": "night",
+  "instrument": "Bansuri",
+  "raga": "Kedar",
+  "title": "Stay Asleep Tonight | Soft Flute | 3 Hours",
+  "title_variants": {
+    "A": "Stay Asleep Tonight | Soft Flute | 3 Hours",
+    "B": "Relaxing Sleep Music | Soft Flute | 3 Hours"
+  },
+  "title_note": "Both titles and the thumbnail text locked by user 2026-12-29. Titles say 'Flute' only, never 'Bansuri' as well. 'Softly to Sleep' was a title option and became the thumbnail text.",
+  "validated_keywords": [
+    "Lead A 'stay asleep tonight' - not keyword-scored; one specific need, prescreen FRESH",
+    "Lead B 'relaxing sleep music' - VidIQ 73 in the keyword bank (2026-05-03); the reordered 'sleep music relaxing' scored 76, about 1.09M searches/month (2026-12-28). Prescreen flags it as the same concept as an April tanpura video"
+  ],
+  "ab_design": "TITLE-ONLY test: one identical thumbnail, both titles short. A = a specific need (staying asleep); B = a widely searched phrase. Reads which IDEA wins.",
+  "thumbnail_text_main": "SOFTLY TO SLEEP",
+  "thumbnail_text_variants": [
+    {
+      "label": "Both titles (same image)",
+      "text": "SOFTLY TO SLEEP",
+      "strategy": "Locked by user 2026-12-29. No earlier use found in the repo. Nearest: SLEEP PEACEFULLY (Dec 19)."
+    }
+  ],
+  "thumbnail_prompt": "16:9 YouTube thumbnail, 1920x1080, hand-painted traditional Indian miniature style with a thin ornate floral border on all four sides. A moonlit garden veranda at night. An Indian woman in her late twenties sleeps peacefully on her side on a low carved wooden daybed, stretched across the lower half of the frame, large and clear. Her head is on the left on a soft cream pillow, her face turned to the viewer, relaxed, eyes closed, with a faint smile. Loose dark hair, simple ivory cotton clothes, a soft lavender shawl over her. Sheer white curtains drift gently on both sides, white jasmine climbs the pillars, and one small brass lamp casts a warm glow on her face. A bamboo flute lies beside the pillow, not being played. Palette: deep teal-blue night, silver moonlight, ivory and lavender, with warm gold on her face. The upper half is plain deep teal night sky with a few tiny stars and very large, heavy warm-cream serif capitals on two lines: \"SOFTLY / TO SLEEP\". Keep the bottom-right corner free of important detail for the video length label. AVOID: men, bedroom, window, quilt, cat, large moon, lake, sun, marigolds, sitting pose, extra text, logos, plastic-looking skin.",
+  "thumbnail_style": "Painted, bordered look. Outdoor veranda, sleeper across the lower half, text above: different from the recent bedroom-and-window sleep designs and from this week's Mon, Wed and Fri images. Prompt accepted by user 2026-12-29; image not yet made.",
+  "playlists": [
+    "Sleep Music"
+  ],
+  "playlist_placement": "DRAFT, not confirmed by user: Sleep Music, mid-list, not adjacent to the Dec 19 or Dec 26 uploads.",
+  "routing_note": "DRAFT, not confirmed by user: end screen -> 'Bansuri for Sound Sleep | Deep Sleep Music | 1 Hour' (same instrument and purpose; most-viewed video in the last-week sleep read).",
+  "music_direction": "Bansuri in Raga Kedar: calm and settled, very slow low-register phrases, low tanpura drone, no percussion, about 50 BPM. Keep volume even: reject clips with sudden high or loud notes, because title A promises staying asleep. Build the 3 hours from no more than 3 long unique segments with crossfaded seams. Sound from 0:00, no fade-in. Kedar last used on flute Oct 16 (Sleep Therapy Bansuri, 4,138 views by 2026-12-28).",
+  "suno_prompt": "Instrumental only, no vocals, no humming - very soft Indian bansuri bamboo flute in Raga Kedar, deep low-register breathy tone, very slow long notes with gentle pauses, steady low tanpura drone from the first second, no percussion, even volume, 50 BPM, peaceful moonlit sleep, seamless loop.",
+  "experiment": "Standing Saturday 3-hour flute sleep slot. Tests a specific need (Stay Asleep Tonight) against a big search phrase (Relaxing Sleep Music).",
+  "production_spec": {
+    "duration_minutes": 180,
+    "format": "3hr",
+    "publish": "2027-01-02 19:00 IST",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "runtime_note": "180 min.",
+  "slot_note": "Sat 19:00 IST.",
+  "gate_overrides": "NOT YET OVERRIDDEN. brief_gate 2026-12-29 verdict FAIL on track_record only: Bansuri x sleep x 3hr, n=10, median 901 views, from the 2026-12-05 trailing-28-day snapshot, which understates older videos. Previous Saturday briefs in this standing slot were kept despite the same flag. lead_fresh[A] warning is this brief matching itself; lead_fresh[B] is a concept overlap with an April tanpura video. packaging_clone, ab_leads and brief_check pass.",
+  "measurement_note": "Day-7 read 2027-01-09: views in 3 and 7 days against recent Saturday 3-hour flute uploads, average view duration at matched age (3hr about 17%), views after day 6, and the title test result.",
+  "context_note": "Studio test reports read 2026-12-28: 'Fall Back Asleep' beat its long title 63.5/36.5 (thumbnail also differed); 'Close Your Eyes Now' beat its long title 70.8/29.2 (title only).",
+  "pending": [
+    "USER: generate the music",
+    "Run tools/claim_check.py on the raw Bansuri clips; must be CLEAN before render",
+    "USER: generate one thumbnail, used for both titles",
+    "Confirm end screen and playlist slot",
+    "Launch Test & compare at publish: title only",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description (VIDEO_ID placeholder)",
+    "Log both test arms to ab_raw_data.csv at publish"
+  ],
+  "tags": [
+    "stay asleep",
+    "relaxing sleep music",
+    "sleep music",
+    "deep sleep music",
+    "sleep flute music",
+    "indian flute music",
+    "bansuri",
+    "bamboo flute music",
+    "calm sleep music",
+    "night sleep music",
+    "raga kedar",
+    "raga focus"
+  ],
+  "description": "Stay Asleep Tonight | Soft Flute | 3 Hours\n\nDrift off softly, and let the night carry you through.\n\nThree hours of relaxing sleep music on the bansuri, the Indian bamboo flute: slow, low, breathy notes over a steady tanpura drone, kept soft and even with no drums, so you can fall asleep and stay asleep.\n\n▶ Keep going - the full Sleep Music playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199mx7da__pC4JseKqY856ABr\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for falling asleep, light sleepers, waking in the night and slow evenings before bed.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Bansuri (Indian bamboo flute) with tanpura drone\nRaga: Kedar, a traditional night raga\nStyle: Indian classical instrumental, slow and soft\nMood: Calm, settled, gentle\nAtmosphere: A moonlit garden, jasmine, slow breathing\nDuration: 3 hours\n\n⏱ CHAPTERS\n0:00 Lights low\n18:00 Slow breath\n36:00 Quiet garden\n54:00 Drifting\n1:12:00 Moonlight\n1:30:00 Deep rest\n1:48:00 Still air\n2:06:00 Far from the day\n2:24:00 Night jasmine\n2:42:00 Until morning\n\n⏱ BEST FOR\n• Falling asleep\n• Staying asleep\n• Going back to sleep after waking\n• Winding down before bed\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#SleepMusic #RelaxingMusic #DeepSleep #IndianFlute #Bansuri"
+}

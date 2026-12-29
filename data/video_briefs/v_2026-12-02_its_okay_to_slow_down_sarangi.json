@@ -1,5 +1,7 @@
 {
-  "status": "APPROVED",
+  "status": "PUBLISHED",
+  "video_id": "vGE8o9H-ZlI",
+  "date_shipped": "2026-12-02",
   "locked": true,
   "created_at": "2026-11-28",
   "spent": false,
