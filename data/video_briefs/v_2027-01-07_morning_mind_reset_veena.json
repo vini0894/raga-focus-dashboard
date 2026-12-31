@@ -1,0 +1,83 @@
+{
+  "status": "APPROVED",
+  "locked": true,
+  "created_at": "2026-12-31",
+  "spent": false,
+  "id": "v_2027-01-07_morning_mind_reset_veena",
+  "planned_date": "2027-01-07",
+  "planned_slot": "06:45 IST AM · Thu",
+  "hypothesis_id": "",
+  "lane": "cognitive",
+  "daypart": "morning",
+  "instrument": "Veena",
+  "raga": "Gunkali",
+  "title": "Morning Mind Reset Music | Gentle Veena | 1.5 Hours",
+  "title_variants": {
+    "A": "Morning Mind Reset Music | Gentle Veena | 1.5 Hours",
+    "B": "Vagus Nerve Music | Gentle Veena | 1.5 Hours"
+  },
+  "title_note": "Both titles locked by user 2026-12-31. Built from what competitors win with and what people search. 'Morning Mind Reset' was Soulful Breathscape's follow-up to its own Morning Cortisol Reset (25K views in 11 days, 6.5x its median views a day); 'Vagus Nerve' is a current winner for Meditational State. Vagus nerve appeared as the second part of a burnout title in May, never as a live opener. Own near neighbour: 'Morning Overthinking Reset' (Oct 13), about 1,000 views.",
+  "validated_keywords": [
+    "Lead B 'vagus nerve music' - VidIQ 57 (banked)",
+    "Lead A 'morning mind reset music' - not scored; related 'reset your mind' 65 (banked)",
+    "YouTube suggests 'mind reset music', 'morning reset music' and 'vagus nerve music' in the US and India (2026-12-31)"
+  ],
+  "ab_design": "TITLE-ONLY test, one thumbnail on both arms. A = morning mind reset (time of day, plain words); B = vagus nerve (body term, no time of day). Under 5 points apart = tie.",
+  "thumbnail_text_main": "MIND TOO BUSY?",
+  "thumbnail_text_variants": [
+    {
+      "label": "Both titles (same image)",
+      "text": "MIND TOO BUSY?",
+      "strategy": "Chosen by user 2026-12-31. A/B database: short questions about a mental state do best on mind videos (MENTALLY EXHAUSTED? 62%, BRAIN FOG? 62%, MIND FULL? 54%). Caution: questions are 0 ahead / 1 tie / 3 behind on morning videos, and the similar BUSY MIND? tied 50/50 in May. Watch-time share, not click rate."
+    }
+  ],
+  "thumbnail_prompt": "Loose suggestion only (the user designs the image): painted, bordered Indian miniature style; a woman by a window in early light, eyes closed, one hand at her temple, starting to relax; soft lilac and cream; text MIND TOO BUSY? large on the right.",
+  "thumbnail_style": "A woman, the viewer rather than a performer. Keep the scene and colours different from Monday's A LIGHTER MORNING image.",
+  "playlists": [
+    "Healing & Anxiety Relief",
+    "Meditation"
+  ],
+  "playlist_placement": "DRAFT, not confirmed by user: mid-list in both, not next to Monday's or Tuesday's upload.",
+  "routing_note": "DRAFT, not confirmed by user: end screen -> 'Morning Cortisol Reset Music | Calm Bansuri Instrumental | 1.5 Hours' (same morning-reset listener).",
+  "music_direction": "Veena in Raga Gunkali: a calm, serious early-morning raga with few notes. Warm, deep plucked veena with long resonance and gentle slides, steady tanpura drone, no percussion, about 64 BPM. Clearing and steady, not sad, not sleepy. Melody present within 15 seconds, sound from 0:00. Raga proposed to user 2026-12-31 without objection; first use on the channel's briefs.",
+  "suno_prompt": "Instrumental only, no vocals, no humming - gentle Indian classical Saraswati veena in Raga Gunkali, warm deep plucked strings with long resonant sustain and soft meend slides, steady tanpura drone, no percussion, 64 BPM, calm clear early-morning mood, seamless loop.",
+  "experiment": "wk_2027-01-04: do ideas that are winning for competitors now, and that people search, beat our own mood titles? Pass: 900+ views in 30 hours. Under 500 = fail.",
+  "production_spec": {
+    "duration_minutes": 90,
+    "format": "1.5hr",
+    "publish": "2027-01-07 06:45 IST",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "runtime_note": "90 min.",
+  "slot_note": "Thu 06:45 IST, shown to the user with the text options 2026-12-31.",
+  "gate_overrides": "",
+  "measurement_note": "30-hour read (2027-01-08 midday) against 900 / 500, day-3 views, share from Suggested and Search, search views on 'vagus nerve' and 'mind reset', A/B title result (tools/ab_db.py).",
+  "context_note": "Earlier Veena note: soft, soothing Veena titles failed; Veena needs a clinical or problem-led hook, which both titles have.",
+  "pending": [
+    "USER: make the thumbnail image with the text MIND TOO BUSY?",
+    "USER: generate the music to the music_direction spec",
+    "Check the Veena clips for copyright claims before the full render (an earlier Veena upload was claimed)",
+    "USER: confirm end screen and playlists",
+    "Launch Test & compare at publish: TITLE only, A vs B",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description (VIDEO_ID placeholder)",
+    "Add the test to the A/B database at publish",
+    "30-hour read 2027-01-08"
+  ],
+  "tags": [
+    "morning mind reset music",
+    "vagus nerve music",
+    "mind reset music",
+    "morning reset music",
+    "reset your mind",
+    "mental clarity music",
+    "calm mind music",
+    "veena music",
+    "veena instrumental",
+    "raga gunkali",
+    "indian classical music",
+    "raga focus"
+  ],
+  "description": "Morning Mind Reset Music | Gentle Veena | 1.5 Hours\n\nMind already busy before the day has started? Give it a quiet place to reset.\n\nNinety minutes of gentle veena over a steady tanpura drone: warm, deep notes with long pauses between them, made for slow breathing, a calmer nervous system and a clearer head this morning.\n\n▶ Keep going - the full Healing & Anxiety Relief playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199k-_9PNqaU2-Z_KhRN_X1hF\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for a quiet start, slow breathing, meditation, journaling and settling your mind before work.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Veena with tanpura drone\nRaga: Gunkali\nStyle: Indian classical instrumental, calm and spacious\nMood: Clear, steady, settled\nAtmosphere: Early light, a quiet room, one slow breath\nDuration: 1 hour 30 minutes\n\n⏱ CHAPTERS\n0:00 First breath\n9:00 Set it down\n18:00 Quiet room\n27:00 Slow exhale\n36:00 One thought at a time\n45:00 Space to think\n54:00 Steady\n1:03:00 Clearer now\n1:12:00 Settled\n1:21:00 Begin again\n\n⏱ BEST FOR\n• A busy or racing mind in the morning\n• Slow breathing and meditation\n• Journaling and planning the day\n• A calm start before work\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#MindReset #VagusNerve #MorningMusic #VeenaMusic #IndianClassicalMusic"
+}
