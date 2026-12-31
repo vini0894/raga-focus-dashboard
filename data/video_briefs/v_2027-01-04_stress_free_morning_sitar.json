@@ -1,0 +1,81 @@
+{
+  "status": "APPROVED",
+  "locked": true,
+  "created_at": "2026-12-31",
+  "spent": false,
+  "id": "v_2027-01-04_stress_free_morning_sitar",
+  "planned_date": "2027-01-04",
+  "planned_slot": "06:45 IST AM · Mon",
+  "hypothesis_id": "",
+  "lane": "morning",
+  "daypart": "morning",
+  "instrument": "Sitar",
+  "raga": "Nat Bhairav",
+  "title": "Stress Free Morning Music | Calm Sitar Instrumental | 1.5 Hours",
+  "title_variants": {
+    "A": "Stress Free Morning Music | Calm Sitar Instrumental | 1.5 Hours",
+    "B": "Relaxing Morning Music | Calm Sitar Instrumental | 1.5 Hours"
+  },
+  "title_note": "Both titles locked by user 2026-12-31. Both short at the user's request (short titles in both arms from now on). Same ending on both, so only the opening phrase differs: A has the stress word, B is the broad relaxing phrase. Neither opening phrase has led a title on the channel before; brief_check clean 2026-12-31. Similar videos before the December rise were modest: 'Morning Stress Reset' 860 views, 'Morning Anxiety Relief' 1,054, 'Start your Morning Without Worry' 526.",
+  "validated_keywords": [
+    "Lead B 'relaxing morning music' - VidIQ 77 (banked 2026-12-20)",
+    "Lead A 'stress free morning music' - not scored (no credits spent)"
+  ],
+  "ab_design": "TITLE-ONLY test, one thumbnail on both arms. A = stress word (Stress Free Morning Music); B = broad relaxing morning (Relaxing Morning Music). Reads whether the word 'stress' holds viewers better than a general calm-morning promise. Under 5 points apart = tie. The word 'stress' is kept OFF the thumbnail so the image does not blur the title test.",
+  "thumbnail_text_main": "A LIGHTER MORNING",
+  "thumbnail_text_variants": [
+    {
+      "label": "Both titles (same image)",
+      "text": "A LIGHTER MORNING",
+      "strategy": "Locked by user 2026-12-31. Calm mood phrase with the word 'morning', the style that wins on morning videos in the A/B database (ab_findings.md, 2026-12-31): questions 0 ahead / 1 tie / 3 behind; CALM MORNING VIBES beat BOOST YOUR ENERGY 53.8 to 46.2 (text only, YouTube-declared winner); WAKE UP PEACEFULLY beat RUSHED MORNING? 57.5 to 42.5. Not used before on the channel. Those tests measure watch-time share, not click rate."
+    }
+  ],
+  "thumbnail_prompt": "16:9 YouTube thumbnail, 1920x1080, hand-painted traditional Indian miniature style with an ornate floral border on all four sides and warm aged-cream paper texture. An Indian woman in her late twenties has just opened the carved wooden shutters of an arched window and stands in the morning light on the left, shown from the waist up and large in frame (about 45% of the width, nearly full height). Arms loosely raised in an easy stretch, shoulders dropped, eyes closed, a relaxed, relieved smile, as if a weight has just lifted. She wears a pale sea-green sari with a soft rose blouse, a small bindi, dark hair loose over one shoulder. Sheer curtains lift in a light breeze; two small birds cross a pale blue and soft-gold sunrise sky; a sitar rests against the wall beside her, not being played. Light, airy palette: pale blue, cream, sea green and soft rose, uncluttered. The right half is plain pale morning sky with very large, heavy dark teal serif capitals on two lines: \"A LIGHTER / MORNING\". Keep the bottom-right corner empty for the video length label. AVOID: men, flute, lake, tea cup, phone, folded hands, marigolds, seated pose, extra text, logos.",
+  "thumbnail_style": "User 2026-12-31: these image prompts are not really used; the user designs the image. Treat thumbnail_prompt as a loose suggestion only. Drafted by Claude 2026-12-31, not yet seen by user. A woman (never a man), the viewer living her morning, not a performer. Painted, bordered style as on 'Morning Cortisol Reset Music'. Kept clearly different from that video's image, from Dec 30 (standing on a rooftop, marigold sari, folded hands) and from Jan 1: window scene, stretch pose, pale blue and sea-green palette.",
+  "playlists": [
+    "Morning Energy",
+    "Meditation"
+  ],
+  "playlist_placement": "Approved with the brief 2026-12-31. Morning Energy playlist: lower half, never next to 'Morning Energy Music' or 'Morning Cortisol Reset Music'. Meditation: mid-list.",
+  "routing_note": "Approved with the brief 2026-12-31: end screen -> 'Morning Cortisol Reset Music | Calm Bansuri Instrumental | 1.5 Hours' (same morning listener; the user wants more videos pointing to it).",
+  "music_direction": "Sitar in Raga Nat Bhairav: a calm, hopeful early-morning raga. Warm plucked sitar with gentle slides and space between phrases, steady tanpura drone, very light tabla, about 66 BPM. Unhurried and reassuring, not energetic, not sleepy. Melody present within 15 seconds, sound from 0:00, no drone-only opening. Raga and light tabla approved with the brief by user 2026-12-31 (Dec 30 sitar had no percussion; the channel's best sitar videos had light tabla). Nat Bhairav keeps it apart from Ahir Bhairav (Dec 28) and Deshkar (Dec 30).",
+  "suno_prompt": "Instrumental only, no vocals, no humming - gentle Indian classical sitar in Raga Nat Bhairav, warm plucked tone with soft meend slides and space between phrases, steady tanpura drone, very light tabla, 66 BPM, calm unhurried hopeful early-morning mood, seamless loop.",
+  "experiment": "wk_2027-01-04: can 'Morning Cortisol Reset Music' be repeated? Second morning-stress video with a different keyword and instrument. Pass: 2,000+ views in the first 3 days. Under 900 = Morning Cortisol looks like a one-off. Pairs with Tuesday's evening test (not yet briefed).",
+  "production_spec": {
+    "duration_minutes": 90,
+    "format": "1.5hr",
+    "publish": "2027-01-04 06:45 IST",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "runtime_note": "90 min.",
+  "slot_note": "Mon 06:45 IST, approved with the brief by user 2026-12-31 (same slot as 'Morning Cortisol Reset Music' on Dec 28).",
+  "gate_overrides": "APPROVED by user 2026-12-31 ('everything looks good, push Monday'), accepting the packaging_clone flag. brief_gate 2026-12-31 verdict FAIL on two checks. (1) packaging_clone - same instrument and format 5 days after 'Thankful Morning Music | Gentle Sitar | 1.5 Hours' (2026-12-30). Stands; accepted by user. (2) track_record FLOP - Sitar x morning x 1.5hr: n=13, median 180 views. Not valid as stated: based on the stale 2026-12-05 trailing-28-day snapshot; lifetime median for the same videos was 1,865 on 2026-12-27. brief_check is clean.",
+  "measurement_note": "Day-3 read (2027-01-07): views against the 2,000 pass mark and the 900 fail mark; share of views from Suggested videos (target 20%+; Morning Cortisol had 24%); A/B title result. Log the test in ab_raw_data.csv with tools/ab_db.py at publish and again when it ends.",
+  "context_note": "Dec 31 read: 'Morning Cortisol Reset Music' about 5,400 views in 3 days, 47K impressions, 4.5% click rate, 24% of views from Suggested; other uploads since Dec 14 sit at 530-900. Channel 42-44K views a day.",
+  "pending": [
+    "USER: make the thumbnail image with the text A LIGHTER MORNING",
+    "USER: generate the music to the music_direction spec",
+    "Launch Test & compare at publish: TITLE only, A vs B",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description before publishing (VIDEO_ID placeholder)",
+    "End screen + playlist slot per routing_note",
+    "Add the test to the A/B database (tools/ab_db.py) at publish",
+    "d3 read 2027-01-07"
+  ],
+  "tags": [
+    "stress free morning music",
+    "relaxing morning music",
+    "morning stress relief music",
+    "calm morning music",
+    "stress relief music",
+    "sitar music",
+    "sitar instrumental",
+    "morning sitar",
+    "raga nat bhairav",
+    "indian classical music",
+    "morning meditation music",
+    "raga focus"
+  ],
+  "description": "Stress Free Morning Music | Calm Sitar Instrumental | 1.5 Hours\n\nA stress-free start: nothing to rush, nothing to fix yet.\n\nNinety minutes of calm sitar over a steady tanpura drone: warm, unhurried phrases with room to breathe, made to ease morning stress and let the day begin lighter.\n\n▶ Keep going - the full Meditation Music playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199nvhUBCx5L9ROrDP44H4JzN\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for a slow morning, morning tea or coffee, stretching, journaling, the commute, and a calm start before work.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Sitar with tanpura drone and very light tabla\nRaga: Nat Bhairav\nStyle: Indian classical instrumental, calm and warm\nMood: Unhurried, reassuring, hopeful\nAtmosphere: Early light, an open window, a deep breath\nDuration: 1 hour 30 minutes\n\n⏱ CHAPTERS\n0:00 Open the window\n9:00 Nothing to rush\n18:00 Shoulders down\n27:00 Soft light\n36:00 One thing at a time\n45:00 Easy breath\n54:00 Clear head\n1:03:00 Steady pace\n1:12:00 Lighter already\n1:21:00 Ready when you are\n\n⏱ BEST FOR\n• Easing morning stress\n• A calm start before work\n• Morning tea, stretching and journaling\n• Meditation and slow breathing\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#StressRelief #MorningMusic #RelaxingMusic #SitarMusic #IndianClassicalMusic"
+}
