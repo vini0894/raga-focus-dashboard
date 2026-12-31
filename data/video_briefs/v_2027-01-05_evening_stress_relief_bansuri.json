@@ -1,0 +1,87 @@
+{
+  "status": "APPROVED",
+  "locked": true,
+  "created_at": "2026-12-31",
+  "spent": false,
+  "id": "v_2027-01-05_evening_stress_relief_bansuri",
+  "planned_date": "2027-01-05",
+  "planned_slot": "17:30 IST PM · Tue",
+  "hypothesis_id": "",
+  "lane": "stress",
+  "daypart": "evening",
+  "instrument": "Bansuri",
+  "raga": "Maru Bihag",
+  "title": "Evening Stress Relief Music | Calm Bansuri Instrumental | 1.5 Hours",
+  "title_variants": {
+    "A": "Evening Stress Relief Music | Calm Bansuri Instrumental | 1.5 Hours",
+    "BACKUP TITLE (not in the test)": "Let Your Mind Rest | Calm Bansuri Instrumental | 1.5 Hours"
+  },
+  "title_note": "Live title = A, on both thumbnails. 'Let Your Mind Rest' is the BACKUP title and is NOT in the test (user decision 2026-12-31). Switch to it if the video is under 500 views at 30 hours; otherwise it can be tested once the thumbnail test ends. 'Stress' is repeated from Monday on purpose, so morning and evening can be compared.",
+  "validated_keywords": [
+    "'stress relief music' - VidIQ 77 (banked)",
+    "Lead B 'let your mind rest' - not scored"
+  ],
+  "ab_design": "THUMBNAIL TEXT test: same title and same image on both arms, only the words change. A = IT'S OKAY TO STOP (permission); B = STILL TENSE? (question). 'Let Your Mind Rest' is a backup title, not part of the test. Under 5 points apart = tie.",
+  "thumbnail_text_main": "IT'S OKAY TO STOP",
+  "thumbnail_text_variants": [
+    {
+      "label": "Thumbnail A",
+      "text": "IT'S OKAY TO STOP",
+      "strategy": "Permission. Best style on stress and rest videos (2 ahead / 1 tie / 0 behind); closest to IT'S OKAY TO REST (51.8% and 56.1%). Watch-time share, not click rate."
+    },
+    {
+      "label": "Thumbnail B",
+      "text": "STILL TENSE?",
+      "strategy": "Question naming a body feeling, new to the channel. Questions on stress and rest videos: 0 ahead / 5 ties / 0 behind. First text-only permission vs question test on a stress video; last finished text-only test was July 2026."
+    }
+  ],
+  "thumbnail_prompt": "Loose suggestion only (the user designs the image): painted, bordered Indian miniature style; a woman sitting back on a window seat at dusk, bag set down beside her, shoulders dropped; deep teal and warm lamp gold.",
+  "thumbnail_style": "A woman, the viewer rather than a performer.",
+  "playlists": [
+    "Healing & Anxiety Relief",
+    "Meditation"
+  ],
+  "playlist_placement": "DRAFT, not confirmed by user.",
+  "routing_note": "DRAFT, not confirmed by user: end screen -> 'Bansuri for Sound Sleep | Deep Sleep Music' (same instrument, natural next step in the evening).",
+  "music_direction": "Bansuri in Raga Maru Bihag: a warm, soothing evening raga. Soft breathy flute, long notes with pauses, steady tanpura drone, no percussion, about 60 BPM. Relieving, not sleepy. Melody within 15 seconds, sound from 0:00.",
+  "suno_prompt": "Instrumental only, no vocals, no humming - gentle Indian classical bansuri in Raga Maru Bihag, soft breathy bamboo flute with long sustained notes and natural breath pauses, steady tanpura drone, no percussion, 60 BPM, warm relieved evening mood, seamless loop.",
+  "experiment": "wk_2027-01-04: first evening-themed upload since the December rise began. Pass: 900+ views in 30 hours. Under 500 = fail. Compare with Monday's morning stress video.",
+  "production_spec": {
+    "duration_minutes": 90,
+    "format": "1.5hr",
+    "publish": "2027-01-05 17:30 IST",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "runtime_note": "90 min.",
+  "slot_note": "Tue 17:30 IST, shown to the user with the brief 2026-12-31. Just before the 6 to 10 pm activity peak.",
+  "gate_overrides": "packaging_clone: user accepted 2026-12-31 (Bansuri, 1.5hr, 8 days after Morning Cortisol Reset). This one is an evening video with a different-looking title.",
+  "measurement_note": "30-hour read (2027-01-06 night) against 900 / 500 and against Monday's video at the same age; thumbnail A/B result (tools/ab_db.py).",
+  "context_note": "Evening raga titles were weak before the rise: 'Evening Raga Yaman' (Dec 15) 527 views.",
+  "pending": [
+    "USER: make TWO thumbnails: same image, text IT'S OKAY TO STOP and text STILL TENSE?",
+    "USER: generate the music to the music_direction spec",
+    "Run claim_check on the bansuri clips before the full render",
+    "USER: confirm end screen and playlists",
+    "Launch Test & compare at publish: THUMBNAIL only, one title",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description",
+    "Add the test to the A/B database at publish",
+    "At 30 hours: under 500 views = switch to the backup title"
+  ],
+  "tags": [
+    "evening stress relief music",
+    "stress relief music",
+    "let your mind rest",
+    "after work music",
+    "evening relaxing music",
+    "calm mind music",
+    "bansuri music",
+    "bansuri instrumental",
+    "raga maru bihag",
+    "evening raga",
+    "indian classical music",
+    "raga focus"
+  ],
+  "description": "Evening Stress Relief Music | Calm Bansuri Instrumental | 1.5 Hours\n\nThe day asked a lot of you. Let your mind rest now.\n\nNinety minutes of calm bansuri over a steady tanpura drone: long, soft notes with room to breathe, made to ease the stress of the day and help you slow down this evening.\n\n▶ Keep going - the full Healing & Anxiety Relief playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199k-_9PNqaU2-Z_KhRN_X1hF\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for after work, the commute home, cooking, stretching, meditation and quiet evenings.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Bansuri with tanpura drone\nRaga: Maru Bihag\nStyle: Indian classical instrumental, soft and warm\nMood: Relieved, calm, unhurried\nAtmosphere: Dusk, a lamp by the window, a long exhale\nDuration: 1 hour 30 minutes\n\n⏱ CHAPTERS\n0:00 Set your bag down\n9:00 Shoulders drop\n18:00 Long exhale\n27:00 Nothing to answer\n36:00 Soft light\n45:00 Mind at rest\n54:00 Unhurried\n1:03:00 Lighter\n1:12:00 Home again\n1:21:00 Quiet evening\n\n⏱ BEST FOR\n• Easing stress after work\n• A busy mind that needs a rest\n• Evening meditation and stretching\n• Slowing down before the night\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#StressRelief #EveningMusic #BansuriMusic #RelaxingMusic #IndianClassicalMusic"
+}
