@@ -49,7 +49,7 @@
   },
   "runtime_note": "180 min.",
   "slot_note": "Sat 19:00 IST.",
-  "gate_overrides": "NOT YET OVERRIDDEN. brief_gate 2026-12-29 verdict FAIL on track_record only: Bansuri x sleep x 3hr, n=10, median 901 views, from the 2026-12-05 trailing-28-day snapshot, which understates older videos. Previous Saturday briefs in this standing slot were kept despite the same flag. lead_fresh[A] warning is this brief matching itself; lead_fresh[B] is a concept overlap with an April tanpura video. packaging_clone, ab_leads and brief_check pass.",
+  "gate_overrides": "track_record: user accepted 2027-01-01. brief_gate 2026-12-29 verdict FAIL on track_record only: Bansuri x sleep x 3hr, n=10, median 901 views, from the 2026-12-05 trailing-28-day snapshot, which understates older videos. Previous Saturday briefs in this standing slot were kept despite the same flag. lead_fresh[A] warning is this brief matching itself; lead_fresh[B] is a concept overlap with an April tanpura video. packaging_clone, ab_leads and brief_check pass.",
   "measurement_note": "Day-7 read 2027-01-09: views in 3 and 7 days against recent Saturday 3-hour flute uploads, average view duration at matched age (3hr about 17%), views after day 6, and the title test result.",
   "context_note": "Studio test reports read 2026-12-28: 'Fall Back Asleep' beat its long title 63.5/36.5 (thumbnail also differed); 'Close Your Eyes Now' beat its long title 70.8/29.2 (title only).",
   "pending": [
