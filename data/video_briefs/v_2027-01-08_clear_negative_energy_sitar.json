@@ -1,0 +1,86 @@
+{
+  "status": "APPROVED",
+  "locked": true,
+  "created_at": "2026-12-31",
+  "spent": false,
+  "id": "v_2027-01-08_clear_negative_energy_sitar",
+  "planned_date": "2027-01-08",
+  "planned_slot": "17:30 IST PM · Fri",
+  "hypothesis_id": "",
+  "lane": "emotional",
+  "daypart": "evening",
+  "instrument": "Sitar",
+  "raga": "Puriya Kalyan",
+  "title": "Clear Negative Energy | Slow Sitar | 1.5 Hours",
+  "title_variants": {
+    "A": "Clear Negative Energy | Slow Sitar | 1.5 Hours",
+    "BACKUP TITLE (not in the test)": "Emotional Release Music | Slow Sitar | 1.5 Hours"
+  },
+  "title_note": "Live title = A, on both thumbnails. 'Emotional Release Music' is the BACKUP title and is NOT in the test (user decision 2026-12-31). Switch to it if the video is under 500 views at 30 hours; otherwise it can be tested once the thumbnail test ends. Competitors: Healing Vibrations 'Clear NEGATIVE Energy & Restore Your Peace' 228K views (2.6x its median a day); Malte Marten 'Emotional Release' 974K (1.6x). Own near neighbours were modest: 'Break Negative Patterns' 2,229, 'Remove Negative Thoughts' 1,395, 'Clear Negative Thoughts' 1,044.",
+  "validated_keywords": [
+    "'emotional release' - VidIQ 64 (banked)",
+    "'clear negative energy' - not scored; YouTube suggests 'clear negative energy music' in the US and India (2026-12-31)"
+  ],
+  "ab_design": "THUMBNAIL TEXT test: same title and same image on both arms, only the words change. A = YOU CAN LET GO (permission); B = STILL HOLDING ON? (question). 'Emotional Release Music' is a backup title, not part of the test. Under 5 points apart = tie.",
+  "thumbnail_text_main": "YOU CAN LET GO",
+  "thumbnail_text_variants": [
+    {
+      "label": "Thumbnail A",
+      "text": "YOU CAN LET GO",
+      "strategy": "Permission. 2 ahead / 1 tie / 0 behind on stress and rest videos; never tested on an emotional video. Watch-time share, not click rate."
+    },
+    {
+      "label": "Thumbnail B",
+      "text": "STILL HOLDING ON?",
+      "strategy": "Question naming the feeling, new to the channel. Questions on emotional videos: 0 ahead / 2 ties / 0 behind. Repeats Tuesday's permission vs question test on a second video, so the two results can be read together."
+    }
+  ],
+  "thumbnail_prompt": "Loose suggestion only (the user designs the image): painted, bordered Indian miniature style; a woman on a terrace at dusk releasing a small lamp or petals into the air; deep blue and warm amber.",
+  "thumbnail_style": "A woman, the viewer rather than a performer.",
+  "playlists": [
+    "Healing & Anxiety Relief",
+    "Meditation"
+  ],
+  "playlist_placement": "DRAFT, not confirmed by user.",
+  "routing_note": "DRAFT, not confirmed by user: end screen -> 'Sitar for Nervous System Healing' (same instrument, steady calm hero).",
+  "music_direction": "Sitar in Raga Puriya Kalyan: a deep evening raga. Warm sitar with long slides and space between phrases, steady tanpura drone, very light tabla, about 58 BPM. Releasing and consoling, not dark. Melody within 15 seconds, sound from 0:00.",
+  "suno_prompt": "Instrumental only, no vocals, no humming - gentle Indian classical sitar in Raga Puriya Kalyan, warm plucked tone with long meend slides, steady tanpura drone, very light tabla, 58 BPM, deep releasing evening mood, seamless loop.",
+  "experiment": "wk_2027-01-04: competitor-proven, searched idea in an evening slot. Pass: 900+ views in 30 hours. Under 500 = fail.",
+  "production_spec": {
+    "duration_minutes": 90,
+    "format": "1.5hr",
+    "publish": "2027-01-08 17:30 IST",
+    "opening_rule": "sound present from 0:00, no fade-in",
+    "tuning": "A440"
+  },
+  "runtime_note": "90 min.",
+  "slot_note": "Fri 17:30 IST, shown to the user 2026-12-31. Viewers are most active on Friday from about 5 pm.",
+  "gate_overrides": "packaging_clone: user accepted 2026-12-31 (third Sitar 1.5hr in 10 days, 9 days after Thankful Morning Music).",
+  "measurement_note": "30-hour read (2027-01-09 night), day-3 views, thumbnail A/B result (tools/ab_db.py), read together with Tuesday Jan 5.",
+  "context_note": "'sitar music' is the channel's biggest search term: 37,090 views Oct 1 to Dec 30, 2026.",
+  "pending": [
+    "USER: make TWO thumbnails: same image, text YOU CAN LET GO and text STILL HOLDING ON?",
+    "USER: generate the music to the music_direction spec",
+    "USER: confirm end screen and playlists",
+    "Launch Test & compare at publish: THUMBNAIL only, one title",
+    "AI-disclosure toggle",
+    "Paste this video's id into the playlist link in the description",
+    "Add the test to the A/B database at publish",
+    "At 30 hours: under 500 views = switch to the backup title"
+  ],
+  "tags": [
+    "clear negative energy",
+    "emotional release music",
+    "clear negative energy music",
+    "emotional healing music",
+    "let go music",
+    "stress release music",
+    "sitar music",
+    "sitar instrumental",
+    "raga puriya kalyan",
+    "evening raga",
+    "indian classical music",
+    "raga focus"
+  ],
+  "description": "Clear Negative Energy | Slow Sitar | 1.5 Hours\n\nSome days leave something heavy behind. You can put it down here.\n\nNinety minutes of slow sitar over a steady tanpura drone: long, warm phrases made for letting go of a hard day, a hard week, or a feeling you have been carrying.\n\n▶ Keep going - the full Healing & Anxiety Relief playlist:\nhttps://www.youtube.com/watch?v=VIDEO_ID&list=PLeZN0byo199k-_9PNqaU2-Z_KhRN_X1hF\n(paste this video's own id in place of VIDEO_ID before publishing - it opens the playlist at this video so the next one plays automatically)\n\nPerfect for quiet evenings, emotional release, meditation, slow breathing and time alone.\n\n🎵 ABOUT THIS MUSIC\nInstrument: Sitar with tanpura drone and very light tabla\nRaga: Puriya Kalyan\nStyle: Indian classical instrumental, slow and warm\nMood: Releasing, consoling, open\nAtmosphere: Dusk, a quiet terrace, a long exhale\nDuration: 1 hour 30 minutes\n\n⏱ CHAPTERS\n0:00 Set it down\n9:00 The day ends\n18:00 Long exhale\n27:00 What you carried\n36:00 Let it move\n45:00 Softer now\n54:00 Open sky\n1:03:00 Room again\n1:12:00 Lighter\n1:21:00 At peace\n\n⏱ BEST FOR\n• Letting go of a hard day\n• Emotional release and quiet reflection\n• Evening meditation\n• Slow breathing\n\nIf this helped you, subscribe to Raga Focus for more calm instrumental music.\n\n#EmotionalRelease #NegativeEnergy #SitarMusic #HealingMusic #IndianClassicalMusic"
+}
